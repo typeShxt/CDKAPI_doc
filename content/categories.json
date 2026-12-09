@@ -1,0 +1,86 @@
+[
+ {
+  "locale": "zh",
+  "slug": "welcome",
+  "name": "欢迎使用",
+  "sort": 0
+ },
+ {
+  "locale": "en",
+  "slug": "welcome",
+  "name": "Welcome",
+  "sort": 0
+ },
+ {
+  "locale": "zh",
+  "slug": "quick-start",
+  "name": "快速开始",
+  "sort": 1
+ },
+ {
+  "locale": "en",
+  "slug": "quick-start",
+  "name": "Quick Start",
+  "sort": 1
+ },
+ {
+  "locale": "zh",
+  "slug": "ai-api",
+  "name": "AI 模型 API",
+  "sort": 2
+ },
+ {
+  "locale": "en",
+  "slug": "ai-api",
+  "name": "AI Model API",
+  "sort": 2
+ },
+ {
+  "locale": "zh",
+  "slug": "sdk",
+  "name": "SDK 接入",
+  "sort": 3
+ },
+ {
+  "locale": "en",
+  "slug": "sdk",
+  "name": "SDK",
+  "sort": 3
+ },
+ {
+  "locale": "zh",
+  "slug": "ai-tools",
+  "name": "AI 编程工具",
+  "sort": 4
+ },
+ {
+  "locale": "en",
+  "slug": "ai-tools",
+  "name": "AI Coding Tools",
+  "sort": 4
+ },
+ {
+  "locale": "zh",
+  "slug": "data-api",
+  "name": "数据 API",
+  "sort": 5
+ },
+ {
+  "locale": "en",
+  "slug": "data-api",
+  "name": "Data API",
+  "sort": 5
+ },
+ {
+  "locale": "zh",
+  "slug": "billing",
+  "name": "账户与计费",
+  "sort": 6
+ },
+ {
+  "locale": "en",
+  "slug": "billing",
+  "name": "Account & Billing",
+  "sort": 6
+ }
+]

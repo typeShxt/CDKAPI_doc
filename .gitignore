@@ -1,0 +1,7 @@
+node_modules
+dist
+cache
+.cache
+build.log
+.src
+.DS_Store

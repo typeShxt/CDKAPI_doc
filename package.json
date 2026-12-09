@@ -1,0 +1,14 @@
+{
+  "name": "cdkapi-doc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "contents": "node scripts/generate.mjs .src",
+    "dev": "node scripts/generate.mjs .src && vitepress dev",
+    "build": "node scripts/generate.mjs .src && vitepress build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
