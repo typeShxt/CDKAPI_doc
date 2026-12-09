@@ -19,6 +19,42 @@ const SITE = {
 }
 
 const SLUG = /^[a-z0-9][a-z0-9-]{0,63}$/
+
+// Sidebar icons come from lucide-static (the set docs.cubence.ai uses). Any
+// lucide icon name works in `icon:` frontmatter / categories.json.
+const ICON_DIR = path.join(docsiteRoot, 'node_modules', 'lucide-static', 'icons')
+const iconCache = new Map()
+function iconInner(name) {
+  if (!/^[a-z0-9-]+$/.test(name)) return ''
+  if (iconCache.has(name)) return iconCache.get(name)
+  const file = path.join(ICON_DIR, `${name}.svg`)
+  let inner = ''
+  if (fs.existsSync(file)) {
+    inner = fs.readFileSync(file, 'utf8')
+      .replace(/<!--[\s\S]*?-->/g, '')
+      .replace(/^[\s\S]*?<svg[^>]*>/, '')
+      .replace(/<\/svg>[\s\S]*$/, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+  } else {
+    console.warn(`unknown icon: ${name}`)
+  }
+  iconCache.set(name, inner)
+  return inner
+}
+
+const escapeHtml = (s) =>
+  String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+
+function iconSvg(name) {
+  const inner = iconInner(name)
+  if (!inner) return ''
+  return `<span class="cdk-nav-ico" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${inner}</svg></span>`
+}
+
+function sidebarText(icon, label) {
+  return `${iconSvg(icon)}<span class="cdk-nav-label">${escapeHtml(label)}</span>`
+}
 const categories = JSON.parse(fs.readFileSync(path.join(contentDir, 'categories.json'), 'utf8'))
 
 fs.rmSync(outDir, { recursive: true, force: true })
@@ -43,16 +79,20 @@ for (const locale of LOCALES) {
         const slug = f.replace(/\.md$/, '')
         if (!SLUG.test(slug)) throw new Error(`invalid document slug: ${locale}/${cat.slug}/${slug}`)
         const title = /^title: (.*)$/m.exec(text)?.[1]?.replace(/^"|"$/g, '') ?? slug
+        const icon = /^icon: (.*)$/m.exec(text)?.[1]?.replace(/^"|"$/g, '').trim() ?? ''
         const sort = Number(/^sort: (\d+)$/m.exec(text)?.[1] ?? 0)
-        return { slug, title, sort, text }
+        return { slug, title, icon, sort, text }
       })
       .sort((a, b) => a.sort - b.sort)
     if (docs.length === 0) continue
 
     sidebar[`/${locale}/`].push({
-      text: cat.name,
+      text: sidebarText(cat.icon, cat.name),
       collapsed: false,
-      items: docs.map((d) => ({ text: d.title, link: `/${locale}/${cat.slug}/${d.slug}` })),
+      items: docs.map((d) => ({
+        text: sidebarText(d.icon, d.title),
+        link: `/${locale}/${cat.slug}/${d.slug}`,
+      })),
     })
     nav[locale].push({ text: cat.name, link: `/${locale}/${cat.slug}/${docs[0].slug}` })
 
@@ -69,4 +109,30 @@ for (const locale of LOCALES) {
 fs.writeFileSync(path.join(outDir, '.generated', 'site.json'), JSON.stringify(site))
 fs.writeFileSync(path.join(outDir, '.generated', 'nav.json'), JSON.stringify(nav))
 fs.writeFileSync(path.join(outDir, '.generated', 'sidebar.json'), JSON.stringify(sidebar))
+
+// Static assets (logo, favicon) live outside the generated tree so a rebuild
+// can wipe .src safely. VitePress serves public assets from <srcDir>/public.
+const publicSrc = path.join(docsiteRoot, '.vitepress', 'public')
+if (fs.existsSync(publicSrc)) {
+  fs.cpSync(publicSrc, path.join(outDir, 'public'), { recursive: true })
+}
+
+// The site lives under /zh/ and /en/. Send the bare root to the default locale
+// instead of VitePress' fallback 404. `http-equiv` and `content` must be one
+// attribute object, otherwise the meta tag loses its target URL.
+fs.writeFileSync(
+  path.join(outDir, 'index.md'),
+  `---
+layout: false
+head:
+  - - meta
+    - 'http-equiv': refresh
+      content: '0; url=/zh/'
+---
+# Redirecting
+
+[Open the Chinese documentation](/zh/)
+`
+)
+
 console.log('generated VitePress source:', outDir)

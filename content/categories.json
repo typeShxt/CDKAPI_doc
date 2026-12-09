@@ -1,86 +1,114 @@
 [
  {
   "locale": "zh",
-  "slug": "welcome",
-  "name": "欢迎使用",
+  "slug": "start",
+  "name": "从这里开始",
+  "icon": "rocket",
   "sort": 0
  },
  {
   "locale": "en",
-  "slug": "welcome",
-  "name": "Welcome",
+  "slug": "start",
+  "name": "Getting Started",
+  "icon": "rocket",
   "sort": 0
  },
  {
   "locale": "zh",
-  "slug": "quick-start",
-  "name": "快速开始",
+  "slug": "cli",
+  "name": "CLI 工具配置",
+  "icon": "square-terminal",
   "sort": 1
  },
  {
   "locale": "en",
-  "slug": "quick-start",
-  "name": "Quick Start",
+  "slug": "cli",
+  "name": "CLI Tool Setup",
+  "icon": "square-terminal",
   "sort": 1
  },
  {
   "locale": "zh",
-  "slug": "ai-api",
-  "name": "AI 模型 API",
+  "slug": "desktop",
+  "name": "官方客户端",
+  "icon": "monitor",
   "sort": 2
  },
  {
   "locale": "en",
-  "slug": "ai-api",
-  "name": "AI Model API",
+  "slug": "desktop",
+  "name": "Official Clients",
+  "icon": "monitor",
   "sort": 2
  },
  {
   "locale": "zh",
-  "slug": "sdk",
-  "name": "SDK 接入",
+  "slug": "tools",
+  "name": "第三方工具接入",
+  "icon": "plug",
   "sort": 3
  },
  {
   "locale": "en",
-  "slug": "sdk",
-  "name": "SDK",
+  "slug": "tools",
+  "name": "Third-party Tools",
+  "icon": "plug",
   "sort": 3
  },
  {
   "locale": "zh",
-  "slug": "ai-tools",
-  "name": "AI 编程工具",
+  "slug": "image-models",
+  "name": "绘图模型配置",
+  "icon": "image",
   "sort": 4
  },
  {
   "locale": "en",
-  "slug": "ai-tools",
-  "name": "AI Coding Tools",
+  "slug": "image-models",
+  "name": "Image Models",
+  "icon": "image",
   "sort": 4
  },
  {
   "locale": "zh",
-  "slug": "data-api",
-  "name": "数据 API",
-  "sort": 5
+  "slug": "advanced",
+  "name": "进阶玩法",
+  "icon": "sliders-horizontal",
+  "sort": 6
  },
  {
   "locale": "en",
-  "slug": "data-api",
-  "name": "Data API",
-  "sort": 5
+  "slug": "advanced",
+  "name": "Advanced",
+  "icon": "sliders-horizontal",
+  "sort": 6
  },
  {
   "locale": "zh",
-  "slug": "billing",
-  "name": "账户与计费",
-  "sort": 6
+  "slug": "guides",
+  "name": "网站使用说明",
+  "icon": "book-open",
+  "sort": 7
  },
  {
   "locale": "en",
-  "slug": "billing",
-  "name": "Account & Billing",
-  "sort": 6
+  "slug": "guides",
+  "name": "Website Guide",
+  "icon": "book-open",
+  "sort": 7
+ },
+ {
+  "locale": "zh",
+  "slug": "faq",
+  "name": "常见问题",
+  "icon": "message-circle-question-mark",
+  "sort": 8
+ },
+ {
+  "locale": "en",
+  "slug": "faq",
+  "name": "FAQ",
+  "icon": "message-circle-question-mark",
+  "sort": 8
  }
 ]

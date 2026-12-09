@@ -1,39 +1,325 @@
-/* Restrained, professional documentation look in the spirit of Stripe / Mintlify. */
+/* CDKAPI docs shell. Colours follow the CDKAPI Premium Blue spec:
+   brand #2563EB, page background #F4F6FB, white sidebar/topbar,
+   text #17233F / #34435C / #64748B, borders #E5EAF3.
+   Layout only — no content styles. */
+
+@import url('https://api.fontshare.com/v2/css?f[]=plus-jakarta-sans@400,500,600,700&display=swap');
+
+/* ---------- Shared tokens + LIGHT theme ---------- */
 :root {
-  --vp-c-brand-1: #1d4ed8;
+  --vp-font-family-base: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --vp-font-family-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  --vp-nav-height: 64px;
+  --vp-sidebar-width: 288px;
+  --vp-layout-max-width: 1440px;
+
+  color-scheme: light;
+
+  /* Brand */
+  --cdk-brand-600: #2563eb;
+  --cdk-brand-700: #1d4ed8;
+
+  /* Surfaces / background */
+  --vp-c-bg: #f4f6fb;
+  --vp-c-bg-alt: #f8fafd;
+  --vp-c-bg-soft: #f8fafd;
+  --vp-c-bg-elv: #ffffff;
+  --vp-sidebar-bg-color: #ffffff;
+  --vp-nav-bg-color: #ffffff;
+  --vp-code-block-bg: #f8fafd;
+  --vp-code-copy-code-bg: #f1f5f9;
+  --vp-code-copy-code-hover-bg: #e5eaf3;
+
+  /* Text */
+  --vp-c-text-1: #17233f;
+  --vp-c-text-2: #34435c;
+  --vp-c-text-3: #64748b;
+
+  /* Borders */
+  --vp-c-divider: #edf0f5;
+  --vp-c-border: #e5eaf3;
+  --vp-c-gutter: #edf0f5;
+
+  /* Brand as VitePress accent */
+  --vp-c-brand-1: #2563eb;
   --vp-c-brand-2: #2563eb;
-  --vp-c-brand-3: #2563eb;
-  --vp-c-brand-soft: rgba(37, 99, 235, 0.12);
-  --vp-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  --vp-code-block-bg: #0f172a;
-  --vp-code-block-divider-color: transparent;
-  --vp-code-copy-code-bg: rgba(255, 255, 255, 0.08);
-  --vp-code-copy-code-hover-bg: rgba(255, 255, 255, 0.16);
-  --vp-home-hero-name-color: var(--vp-c-text-1);
+  --vp-c-brand-3: #1d4ed8;
+  --vp-c-brand-soft: #eff6ff;
+
+  --vp-c-default-1: #17233f;
+  --vp-c-default-soft: #f1f5f9;
+  --vp-c-tip-soft: #eff6ff;
+
+  /* Shell-only helpers */
+  --cdk-hover-bg: #f5f8ff;
+  --cdk-selected-bg: #eff6ff;
+  --cdk-selected-text: #2563eb;
+  --cdk-group-title: #8491a7;
+  --cdk-icon: #64748b;
+  --cdk-table-header: #f4f6fb;
+  --cdk-scrollbar: #cbd5e1;
+  /* Sidebar and top bar share one surface; the content sits on --vp-c-bg. */
+  --cdk-surface: #ffffff;
+  --cdk-radius: 14px;
 }
 
+/* ---------- DARK theme ---------- */
 .dark {
+  color-scheme: dark;
+
+  --vp-c-bg: #111827;
+  --vp-c-bg-alt: #0f172a;
+  --vp-c-bg-soft: #1f2937;
+  --vp-c-bg-elv: #1f2937;
+  --vp-sidebar-bg-color: #111827;
+  --vp-nav-bg-color: rgba(17, 24, 39, 0.8);
+  --vp-code-block-bg: #0b1220;
+  --vp-code-copy-code-bg: #1f2937;
+  --vp-code-copy-code-hover-bg: #334155;
+
+  --vp-c-text-1: #f1f5f9;
+  --vp-c-text-2: #cbd5e1;
+  --vp-c-text-3: #94a3b8;
+
+  --vp-c-divider: #1f2937;
+  --vp-c-border: #334155;
+  --vp-c-gutter: #1f2937;
+
   --vp-c-brand-1: #60a5fa;
   --vp-c-brand-2: #3b82f6;
   --vp-c-brand-3: #2563eb;
-  --vp-c-brand-soft: rgba(96, 165, 250, 0.16);
-  --vp-code-block-bg: #0b1220;
+  --vp-c-brand-soft: rgba(37, 99, 235, 0.22);
+
+  --vp-c-default-1: #f1f5f9;
+  --vp-c-default-soft: #1f2937;
+  --vp-c-tip-soft: rgba(37, 99, 235, 0.16);
+
+  --cdk-hover-bg: rgba(96, 165, 250, 0.08);
+  --cdk-selected-bg: rgba(37, 99, 235, 0.22);
+  --cdk-selected-text: #60a5fa;
+  --cdk-group-title: #94a3b8;
+  --cdk-icon: #94a3b8;
+  --cdk-table-header: #1f2937;
+  --cdk-scrollbar: #334155;
+  --cdk-surface: #0f172a;
+  --vp-sidebar-bg-color: #0f172a;
+  --vp-nav-bg-color: #0f172a;
+}
+
+/* ---------- Header ---------- */
+.VPNavBar {
+  background-color: var(--cdk-surface);
+  border-bottom: 1px solid var(--vp-c-border);
+}
+
+.VPNavBar .title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--vp-c-text-1);
+}
+
+.VPNavBar .logo {
+  height: 22px;
+  margin-right: 10px;
+}
+
+.VPNavBarMenuLink {
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuLink.active {
+  color: var(--vp-c-brand-1);
+}
+
+/* Hide the header search on desktop; the sidebar carries it instead. */
+@media (min-width: 960px) {
+  .VPNavBarSearch {
+    display: none;
+  }
+}
+
+/* ---------- Sidebar ---------- */
+.VPSidebar {
+  background-color: var(--vp-sidebar-bg-color);
+  border-right: 1px solid var(--vp-c-border);
+  padding-top: 22px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--cdk-scrollbar) transparent;
+}
+
+.VPSidebarItem {
+  padding-bottom: 2px;
+}
+
+.VPSidebarItem.level-0 {
+  padding-bottom: 10px;
+}
+
+.VPSidebarItem.level-0 > .item .text {
+  color: var(--cdk-group-title);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.VPSidebarItem.level-0 > .item {
+  padding-bottom: 6px;
+}
+
+.VPSidebarItem.level-0 + .VPSidebarItem.level-0 {
+  margin-top: 18px;
+}
+
+.VPSidebarItem.level-1 .item,
+.VPSidebarItem.level-2 .item {
+  border-radius: 8px;
+  padding: 0 10px;
+  margin: 1px 0;
+}
+
+.VPSidebarItem.level-1 .link,
+.VPSidebarItem.level-2 .link {
+  padding: 7px 0;
+}
+
+/* Icon + label cluster rendered into the sidebar `text` by generate.mjs. */
+.VPSidebarItem .text {
+  min-width: 0;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.cdk-nav-ico {
+  display: inline-flex;
+  flex: none;
+  color: var(--cdk-icon);
+  transition: color 0.2s;
+}
+
+.cdk-nav-ico svg {
+  width: 16px;
+  height: 16px;
+}
+
+.VPSidebarItem .text .cdk-nav-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  word-break: keep-all;
+  text-overflow: ellipsis;
+}
+
+.VPSidebarItem.level-1 .text,
+.VPSidebarItem.level-2 .text {
+  color: var(--vp-c-text-2);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+.VPSidebarItem.level-1 .item:hover,
+.VPSidebarItem.level-2 .item:hover {
+  background-color: var(--cdk-hover-bg);
+}
+
+.VPSidebarItem.level-1.is-active > .item,
+.VPSidebarItem.level-2.is-active > .item {
+  background-color: var(--cdk-selected-bg);
+  box-shadow: inset 2px 0 0 var(--cdk-brand-600);
+}
+
+.VPSidebarItem.level-1.is-active > .item .text,
+.VPSidebarItem.level-2.is-active > .item .text {
+  color: var(--cdk-selected-text);
+  font-weight: 600;
+}
+
+.VPSidebarItem.is-active > .item .cdk-nav-ico {
+  color: var(--cdk-selected-text);
+}
+
+/* ---------- Table of contents (right rail) ---------- */
+.VPDocAsideOutline {
+  padding-left: 20px;
+}
+
+.VPDocAsideOutline .outline-title {
+  color: var(--vp-c-text-1);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  margin-bottom: 12px;
+}
+
+.VPDocAsideOutline .outline-link {
+  color: var(--vp-c-text-3);
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 5px 0;
+  transition: color 0.2s;
+}
+
+.VPDocAsideOutline .outline-link:hover,
+.VPDocAsideOutline .outline-link.active {
+  color: var(--vp-c-brand-1);
+}
+
+.VPDocAsideOutline .outline-marker {
+  width: 2px;
+  border-radius: 2px;
+  background-color: var(--vp-c-brand-1);
+}
+
+/* ---------- Content ---------- */
+.VPDoc .content-container {
+  max-width: 720px;
+}
+
+.vp-doc {
+  color: var(--vp-c-text-2);
 }
 
 .vp-doc h1 {
   font-size: 2rem;
+  font-weight: 700;
   letter-spacing: -0.02em;
+  color: var(--vp-c-text-1);
+}
+
+.vp-doc h2,
+.vp-doc h3 {
+  color: var(--vp-c-text-1);
+  letter-spacing: -0.01em;
 }
 
 .vp-doc h2 {
-  margin-top: 40px;
-  padding-top: 28px;
-  letter-spacing: -0.01em;
+  margin-top: 42px;
+  padding-top: 26px;
+  border-top-color: var(--vp-c-divider);
+}
+
+.vp-doc a {
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.vp-doc a:hover {
+  color: var(--cdk-brand-700);
+  text-decoration: underline;
 }
 
 .vp-doc div[class*='language-'] {
   border-radius: 10px;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.12);
+  border: 1px solid var(--vp-c-border);
 }
 
 .vp-doc table {
@@ -43,30 +329,105 @@
 }
 
 .vp-doc th {
-  background: var(--vp-c-bg-soft);
+  background: var(--cdk-table-header);
+  color: var(--vp-c-text-2);
+}
+
+.vp-doc td {
+  border-color: var(--vp-c-divider);
 }
 
 .vp-doc img {
   border-radius: 8px;
-  border: 1px solid var(--vp-c-divider);
-}
-
-.VPNavBar .title {
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-
-.VPSidebar .group + .group {
-  border-top: 1px solid var(--vp-c-divider);
-  padding-top: 8px;
+  border: 1px solid var(--vp-c-border);
 }
 
 .custom-block {
   border-radius: 10px;
 }
 
+/* ---------- Misc ---------- */
+html {
+  scrollbar-color: var(--cdk-scrollbar) transparent;
+}
+
 @media (max-width: 640px) {
   .vp-doc h1 {
     font-size: 1.6rem;
+  }
+}
+
+/* ---------- Desktop layout: sidebar flush left, content panel rounded ----------
+   VitePress centres the layout inside --vp-layout-max-width, which floats the
+   sidebar away from the window edge on wide screens. Pin the shell to the left
+   and let the content sit as a rounded panel beside it. */
+@media (min-width: 960px) {
+  .VPNavBar.has-sidebar,
+  .VPNavBar.has-sidebar .title,
+  .VPNavBar.has-sidebar .content-body,
+  .VPSidebar.VPSidebar {
+    background-color: var(--cdk-surface) !important;
+  }
+
+  .VPNavBar.has-sidebar {
+    border-bottom: 0;
+  }
+
+  .VPNavBar.has-sidebar .container {
+    max-width: 100%;
+  }
+
+  .VPNavBar.has-sidebar .title {
+    padding: 0 16px 0 24px;
+    border-right: 1px solid var(--vp-c-border);
+    border-bottom: 1px solid var(--vp-c-border);
+  }
+
+  .VPNavBar.has-sidebar .content {
+    padding-left: var(--vp-sidebar-width);
+    padding-right: 24px;
+  }
+
+  .VPNavBar.has-sidebar .divider {
+    padding-left: var(--vp-sidebar-width);
+  }
+
+  /* Sidebar: same surface as the top bar, no seam, its own scroll area. */
+  .VPSidebar.VPSidebar {
+    padding: calc(var(--vp-nav-height) + 16px) 12px 32px 16px;
+    border-right: 0;
+  }
+
+  /* Content: a rounded panel butted against the sidebar. */
+  .VPContent.has-sidebar {
+    margin: var(--vp-nav-height) 0 0 var(--vp-sidebar-width);
+    padding: 0;
+    min-height: calc(100vh - var(--vp-nav-height));
+    background-color: var(--vp-c-bg);
+    border-top: 1px solid var(--vp-c-border);
+    border-left: 1px solid var(--vp-c-border);
+    border-top-left-radius: var(--cdk-radius);
+  }
+
+  .VPDoc.has-sidebar,
+  .VPDoc:not(.has-sidebar) {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .VPDoc.has-aside .content-container {
+    max-width: 760px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .VPSidebar.VPSidebar {
+    width: var(--vp-sidebar-width);
+    padding-left: 16px;
+  }
+
+  .VPContent.has-sidebar {
+    margin-left: var(--vp-sidebar-width);
+    padding: 0;
   }
 }

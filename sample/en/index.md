@@ -1,6 +1,8 @@
 ---
-layout: home
-hero:
-  name: Developer Docs
-  tagline: Sample content. The real content is published from the admin dashboard.
+title: Platform Overview
+summary: Sample content. Production content is generated from the admin dashboard.
 ---
+
+# Platform Overview
+
+Sample content. Production content is generated from the admin dashboard.

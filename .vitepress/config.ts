@@ -30,8 +30,21 @@ const fallbackSettings: Record<string, LocaleSettings> = {
   en: { title: 'Developer Docs', description: 'API developer documentation', footer: '' },
 }
 const settings = readGenerated<{ locales: Record<string, LocaleSettings> }>('site.json', { locales: fallbackSettings }).locales
-const nav = readGenerated<Record<string, NavItem[]>>('nav.json', {})
 const sidebar = readGenerated<Record<string, SidebarItem[]>>('sidebar.json', {})
+
+// Top-right header links. Categories live in the sidebar, not the navbar.
+const utilityNav: Record<string, NavItem[]> = {
+  zh: [
+    { text: '社群', link: '#' },
+    { text: '官网', link: '#' },
+    { text: '状态', link: '#' },
+  ],
+  en: [
+    { text: 'Community', link: '#' },
+    { text: 'Website', link: '#' },
+    { text: 'Status', link: '#' },
+  ],
+}
 
 function footerFor(locale: string): DefaultTheme.Footer | undefined {
   const message = settings[locale]?.footer
@@ -42,6 +55,7 @@ export default defineConfig({
   srcDir,
   outDir,
   cacheDir,
+  appearance: 'dark',
   cleanUrls: true,
   lastUpdated: false,
   ignoreDeadLinks: true,
@@ -52,6 +66,12 @@ export default defineConfig({
       md.set({ html: false })
     },
   },
+  // Dev server port. Override with `PORT=xxxx bun run dev`. Default avoids Vite's 5173.
+  vite: {
+    server: {
+      port: Number(process.env.PORT) || 5180,
+    },
+  },
   locales: {
     zh: {
       label: '简体中文',
@@ -60,7 +80,8 @@ export default defineConfig({
       title: settings.zh?.title ?? fallbackSettings.zh.title,
       description: settings.zh?.description ?? fallbackSettings.zh.description,
       themeConfig: {
-        nav: nav.zh ?? [],
+        logo: '/logo.svg',
+        nav: utilityNav.zh,
         sidebar: { '/zh/': sidebar['/zh/'] ?? [] },
         footer: footerFor('zh'),
         outline: { level: [2, 3], label: '本页目录' },
@@ -82,7 +103,8 @@ export default defineConfig({
       title: settings.en?.title ?? fallbackSettings.en.title,
       description: settings.en?.description ?? fallbackSettings.en.description,
       themeConfig: {
-        nav: nav.en ?? [],
+        logo: '/logo.svg',
+        nav: utilityNav.en,
         sidebar: { '/en/': sidebar['/en/'] ?? [] },
         footer: footerFor('en'),
         outline: { level: [2, 3], label: 'On this page' },
