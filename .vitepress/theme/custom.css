@@ -26,8 +26,8 @@
   --vp-c-bg-alt: #f8fafd;
   --vp-c-bg-soft: #f8fafd;
   --vp-c-bg-elv: #ffffff;
-  --vp-sidebar-bg-color: #ffffff;
-  --vp-nav-bg-color: #ffffff;
+  --vp-sidebar-bg-color: #f4f4f5;
+  --vp-nav-bg-color: #f4f4f5;
   --vp-code-block-bg: #f8fafd;
   --vp-code-copy-code-bg: #f1f5f9;
   --vp-code-copy-code-hover-bg: #e5eaf3;
@@ -61,8 +61,12 @@
   --cdk-table-header: #f4f6fb;
   --cdk-scrollbar: #cbd5e1;
   /* Sidebar and top bar share one surface; the content sits on --vp-c-bg. */
-  --cdk-surface: #ffffff;
+  --cdk-surface: #f4f4f5;
   --cdk-radius: 14px;
+  /* Reading panel: raised off the page background with a gap under the top bar. */
+  --cdk-panel-bg: #fafafa;
+  --cdk-panel-gap: 12px;
+  --cdk-panel-shadow: 0 1px 2px rgba(23, 35, 63, 0.04), 0 8px 24px rgba(23, 35, 63, 0.05);
 }
 
 /* ---------- DARK theme ---------- */
@@ -73,8 +77,8 @@
   --vp-c-bg-alt: #0f172a;
   --vp-c-bg-soft: #1f2937;
   --vp-c-bg-elv: #1f2937;
-  --vp-sidebar-bg-color: #111827;
-  --vp-nav-bg-color: rgba(17, 24, 39, 0.8);
+  --vp-sidebar-bg-color: #27272a;
+  --vp-nav-bg-color: #27272a;
   --vp-code-block-bg: #0b1220;
   --vp-code-copy-code-bg: #1f2937;
   --vp-code-copy-code-hover-bg: #334155;
@@ -103,9 +107,11 @@
   --cdk-icon: #94a3b8;
   --cdk-table-header: #1f2937;
   --cdk-scrollbar: #334155;
-  --cdk-surface: #0f172a;
-  --vp-sidebar-bg-color: #0f172a;
-  --vp-nav-bg-color: #0f172a;
+  --cdk-surface: #27272a;
+  --cdk-panel-bg: #18181b;
+  --cdk-panel-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  --vp-sidebar-bg-color: #27272a;
+  --vp-nav-bg-color: #27272a;
 }
 
 /* ---------- Header ---------- */
@@ -362,6 +368,10 @@ html {
    sidebar away from the window edge on wide screens. Pin the shell to the left
    and let the content sit as a rounded panel beside it. */
 @media (min-width: 960px) {
+  /* The frame (top bar, sidebar and the gap around the card) shares one surface. */
+  .Layout {
+    background-color: var(--cdk-surface);
+  }
   /* VitePress adds `has-sidebar` to the bar from a post-render effect, so the
      server HTML ships without it and the first paint falls back to the centred
      layout — the title/logo then jumps left once the class lands. Anchor the
@@ -385,7 +395,6 @@ html {
     width: var(--vp-sidebar-width);
     height: var(--vp-nav-height);
     padding: 0 16px;
-    border-right: 1px solid var(--vp-c-border);
   }
 
   html:has(.VPContent.has-sidebar) .VPNavBar .content {
@@ -408,14 +417,18 @@ html {
     max-width: 100%;
   }
 
-  /* Opaque full-width backing so scrolled sidebar items never show through. */
+  /* Opaque full-width backing so scrolled content never shows through. It also
+     covers the gap above the content card, otherwise text scrolling up would be
+     sliced mid-line by the bar's edge instead of disappearing behind the frame. */
   .VPNavBar.has-sidebar::before {
     content: '';
     position: absolute;
-    inset: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: calc(-1 * var(--cdk-panel-gap));
     z-index: 0;
     background-color: var(--cdk-surface);
-    border-bottom: 1px solid var(--vp-c-border);
     pointer-events: none;
   }
 
@@ -429,7 +442,6 @@ html {
     box-sizing: border-box;
     width: var(--vp-sidebar-width);
     padding: 0 16px 0 16px;
-    border-right: 1px solid var(--vp-c-border);
   }
 
   .VPNavBar.has-sidebar .container > .title .VPNavBarTitle,
@@ -455,15 +467,22 @@ html {
     border-right: 0;
   }
 
-  /* Content: a rounded panel butted against the sidebar. */
-  .VPContent.has-sidebar {
-    margin: var(--vp-nav-height) 0 0 var(--vp-sidebar-width);
+  /* Content: a raised card detached from the top bar and sidebar, so the shell
+     reads as a frame around the article instead of one flat sheet. */
+  .VPContent.VPContent.has-sidebar {
+    box-sizing: border-box;
+    width: auto;
+    max-width: 100%;
+    margin: calc(var(--vp-nav-height) + var(--cdk-panel-gap)) 0 0
+      calc(var(--vp-sidebar-width) + var(--cdk-panel-gap));
     padding: 0;
-    min-height: calc(100vh - var(--vp-nav-height));
-    background-color: var(--vp-c-bg);
-    border-top: 1px solid var(--vp-c-border);
-    border-left: 1px solid var(--vp-c-border);
-    border-top-left-radius: var(--cdk-radius);
+    min-height: calc(100vh - var(--vp-nav-height) - var(--cdk-panel-gap));
+    background-color: var(--cdk-panel-bg);
+    /* Flush to the right window edge: no border or radius on that side. */
+    border: 1px solid var(--vp-c-border);
+    border-right: 0;
+    border-radius: var(--cdk-radius) 0 0 var(--cdk-radius);
+    box-shadow: var(--cdk-panel-shadow);
   }
 
   .VPDoc.has-sidebar,
@@ -483,8 +502,8 @@ html {
     padding-left: 16px;
   }
 
-  .VPContent.has-sidebar {
-    margin-left: var(--vp-sidebar-width);
+  .VPContent.VPContent.has-sidebar {
+    margin-left: calc(var(--vp-sidebar-width) + var(--cdk-panel-gap));
     padding: 0;
   }
 }

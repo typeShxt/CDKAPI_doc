@@ -56,6 +56,7 @@ export default defineConfig({
   outDir,
   cacheDir,
   appearance: 'dark',
+  head: [['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }]],
   cleanUrls: true,
   lastUpdated: false,
   ignoreDeadLinks: true,
@@ -80,7 +81,7 @@ export default defineConfig({
       title: settings.zh?.title ?? fallbackSettings.zh.title,
       description: settings.zh?.description ?? fallbackSettings.zh.description,
       themeConfig: {
-        logo: '/logo.svg',
+        logo: '/logo.png',
         nav: utilityNav.zh,
         sidebar: { '/zh/': sidebar['/zh/'] ?? [] },
         footer: footerFor('zh'),
@@ -103,7 +104,7 @@ export default defineConfig({
       title: settings.en?.title ?? fallbackSettings.en.title,
       description: settings.en?.description ?? fallbackSettings.en.description,
       themeConfig: {
-        logo: '/logo.svg',
+        logo: '/logo.png',
         nav: utilityNav.en,
         sidebar: { '/en/': sidebar['/en/'] ?? [] },
         footer: footerFor('en'),
