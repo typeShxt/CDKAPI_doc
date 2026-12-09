@@ -1,7 +1,7 @@
 ---
 title: "Gemini CLI"
 summary: "Diagnose Gemini CLI connection failures, authentication errors, model names that do not match and settings that never take effect, plus billing notes."
-icon: star
+icon: brands/gemini-color.svg
 sort: 3
 ---
 
@@ -14,7 +14,7 @@ For help, choose a channel under [pre-sales and after-sales support](/en/faq/gen
 ::: info
 ##### Base URL and routes
 
-The examples use the API endpoint `https://YOUR_DOMAIN`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://cdkapi.com`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -29,7 +29,7 @@ Gemini CLI currently has some usage issues, such as inability to properly call m
 :::
 
 ::: details Which Gemini models are supported?
-The [Gemini CLI setup guide](/en/cli/gemini-cli) uses `gemini-4-argon` as its example. You can choose another currently available Gemini model in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) and put its exact ID in `GEMINI_MODEL`. Confirm that your key’s group supports both the model and the Gemini protocol; a public catalog listing does not grant access to every key.
+The [Gemini CLI setup guide](/en/cli/gemini-cli) uses `gemini-4-argon` as its example. You can choose another currently available Gemini model in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) and put its exact ID in `GEMINI_MODEL`. Confirm that your key’s group supports both the model and the Gemini protocol; a public catalog listing does not grant access to every key.
 :::
 
 ---
@@ -67,6 +67,6 @@ Gemini models typically don't have built-in internet capabilities. If you need i
 
 ::: details What to do about connection timeout?
 1. Check if network connection is normal
-2. Confirm `GOOGLE_GEMINI_BASE_URL` matches the root URL of your selected route, such as `https://YOUR_DOMAIN` for Mainland China
+2. Confirm `GOOGLE_GEMINI_BASE_URL` matches the root URL of your selected route, such as `https://cdkapi.com` for Mainland China
 3. If using a proxy, ensure proxy configuration is correct
 :::

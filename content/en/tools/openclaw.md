@@ -1,7 +1,7 @@
 ---
 title: "OpenClaw Setup"
 summary: "Install OpenClaw and point it at CDKAPI: create a Telegram bot, get an API key, write the model and Base URL config, then pair the bot and send a message."
-icon: hand
+icon: brands/openclaw-color.svg
 sort: 4
 ---
 
@@ -29,7 +29,7 @@ Only CDKAPI **non-Max** share groups are supported.
 ::: info
 ##### Base URL and routes
 
-The examples use the API endpoint `https://YOUR_DOMAIN`. OpenAI-compatible clients such as Codex require `/v1` after the selected endpoint; Claude Code and Gemini CLI use the root URL. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://cdkapi.com`. OpenAI-compatible clients such as Codex require `/v1` after the selected endpoint; Claude Code and Gemini CLI use the root URL. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -106,7 +106,7 @@ Skip the last wizard prompt. After it finishes you're back in the terminal with 
 
 ## 3. Get a CDKAPI API Key
 
-Create a key on the [API Keys page](https://YOUR_DOMAIN/dashboard/keys). Choose a **non-Max group** and copy the key for the next step.
+Create a key on the [API Keys page](https://cdkapi.com/dashboard/keys). Choose a **non-Max group** and copy the key for the next step.
 
 ![Create a CDKAPI key](/img/guides/create-api-key.jpg)
 
@@ -119,7 +119,7 @@ Edit `~/.openclaw/openclaw.json`. If the file has no `models` / `agents` fields 
 ::: info
 ##### Check the model and group first
 
-The examples use `claude-opus-5-5` and `gpt-6.1-sol`, checked against the [public model catalog](https://YOUR_DOMAIN/models) on **2026-11-02**. Before use, sign in to [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) and confirm that the model, your key's group, and the API protocol match: Claude uses `anthropic-messages`, and GPT uses `openai-responses`. These examples are not guaranteed to be available to every key.
+The examples use `claude-opus-5-5` and `gpt-6.1-sol`, checked against the [public model catalog](https://cdkapi.com/models) on **2026-11-02**. Before use, sign in to [Model Plaza](https://cdkapi.com/dashboard/model-plaza) and confirm that the model, your key's group, and the API protocol match: Claude uses `anthropic-messages`, and GPT uses `openai-responses`. These examples are not guaranteed to be available to every key.
 :::
 
 ```json
@@ -128,7 +128,7 @@ The examples use `claude-opus-5-5` and `gpt-6.1-sol`, checked against the [publi
     "mode": "merge",
     "providers": {
       "cdkapi": {
-        "baseUrl": "https://YOUR_DOMAIN",
+        "baseUrl": "https://cdkapi.com",
         "apiKey": "sk-user-replace-with-your-own-key",
         "api": "anthropic-messages",
         "models": [
@@ -152,7 +152,7 @@ The examples use `claude-opus-5-5` and `gpt-6.1-sol`, checked against the [publi
         ]
       },
       "cdkapi-codex": {
-        "baseUrl": "https://YOUR_DOMAIN/v1",
+        "baseUrl": "https://cdkapi.com/v1",
         "apiKey": "sk-user-replace-with-your-own-key",
         "api": "openai-responses",
         "models": [

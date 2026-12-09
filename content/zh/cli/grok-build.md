@@ -1,7 +1,7 @@
 ---
 title: "Grok Build 安装配置"
 summary: "安装 Grok Build 并接入 CDKAPI：准备 API Key、填写 Base URL 与模型名、启动后验证首次调用，并按需调整推理强度、排查常见报错。"
-icon: cpu
+icon: brands/grok.svg
 sort: 8
 ---
 
@@ -23,7 +23,7 @@ sort: 8
 ::: info
 ##### Base URL 与线路
 
-本文统一使用 API 地址 `https://YOUR_DOMAIN/v1`。切换线路时保留 `/v1` 和具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
+本文统一使用 API 地址 `https://cdkapi.com/v1`。切换线路时保留 `/v1` 和具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
 
 ---
@@ -70,7 +70,7 @@ grok --version
 
 ## 2. 准备密钥
 
-在 [API Key 页](https://YOUR_DOMAIN/dashboard/keys)创建专用 Key，选择支持目标模型的分组。
+在 [API Key 页](https://cdkapi.com/dashboard/keys)创建专用 Key，选择支持目标模型的分组。
 
 ![CDKAPI 新建密钥表单](/img/guides/create-api-key.jpg)
 
@@ -100,7 +100,7 @@ nano ~/.grok/config.toml
 
 #### 2. 添加 CDKAPI 模型
 
-以下以 `grok-4.7` 为例。先在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)确认密钥分组支持该模型和 Responses 协议。换用其他型号时，需要同步修改默认模型、搜索模型、模型配置项和后面的验证命令。
+以下以 `grok-4.7` 为例。先在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认密钥分组支持该模型和 Responses 协议。换用其他型号时，需要同步修改默认模型、搜索模型、模型配置项和后面的验证命令。
 
 将以下配置粘贴到 `config.toml`：
 
@@ -112,7 +112,7 @@ default = "grok-4.7"
 web_search = "grok-4.7"
 
 [endpoints]
-models_base_url = "https://YOUR_DOMAIN/v1"
+models_base_url = "https://cdkapi.com/v1"
 
 [model."grok-4.7"]
 model = "grok-4.7"
@@ -178,7 +178,7 @@ grok -p "Reply with ok only" -m grok-4.7 --effort high
 ## 常见问题排查
 
 - **无法读取 API Key：** 如需直接填写密钥，请使用 `api_key = "输入您的key"`，并将占位符替换为您的 CDKAPI API Key；如需使用环境变量，请设置 `env_key = "CDKAPI_API_KEY"`，并在启动 Grok Build 前将该变量的值设为您的密钥。`CDKAPI_API_KEY` 是变量名，请保持不变。
-- **模型或权限错误：** 确认 CDKAPI API Key 有权使用所选模型，接口地址使用所选线路并带 `/v1`（例如大陆线路 `https://YOUR_DOMAIN/v1`），模型名称正确，并检查密钥是否完整、是否包含多余空格。
+- **模型或权限错误：** 确认 CDKAPI API Key 有权使用所选模型，接口地址使用所选线路并带 `/v1`（例如大陆线路 `https://cdkapi.com/v1`），模型名称正确，并检查密钥是否完整、是否包含多余空格。
 - **无法使用 `/effort`：** 确认 `supports_reasoning_effort = true`，所选模型支持推理强度控制，保存配置后重启 Grok Build。
 
 ---

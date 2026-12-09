@@ -1,7 +1,7 @@
 ---
 title: "Jev 使用指南"
 summary: "在 CDKAPI Playground 体验 Jev 结构化决策，完成选择、判断与评分任务，再通过 System One API 把同一套决策能力接入自己的应用。"
-icon: brain
+icon: brands/jev-typesafe.png
 sort: 5
 ---
 
@@ -25,7 +25,7 @@ sort: 5
 
 ### 1. 打开决策工作区
 
-进入 [Playground](https://YOUR_DOMAIN/dashboard/playground?workspace=decision)，点击 **决策**，选择 **Jev**。核对模型分组，再在右上角选择属于该分组的 Key；若提示不匹配，点击页面提供的 **切换 Key**。
+进入 [Playground](https://cdkapi.com/dashboard/playground?workspace=decision)，点击 **决策**，选择 **Jev**。核对模型分组，再在右上角选择属于该分组的 Key；若提示不匹配，点击页面提供的 **切换 Key**。
 
 没有合适的 Key？先到[密钥管理](/zh/guides/api-keys)创建对应分组的密钥。
 
@@ -93,7 +93,7 @@ Jev 使用 **System One** 接口：`POST /v1/systemone`。请求包含 `state` �
 把 `sk-user-example` 换成自己的 CDKAPI Key，在该文件所在目录执行。Windows PowerShell 使用 `curl.exe` 替代 `curl`。
 
 ```bash
-curl https://YOUR_DOMAIN/v1/systemone -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @jev-request.json
+curl https://cdkapi.com/v1/systemone -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @jev-request.json
 ```
 
 读取 `answers.team.choice` 获取所选团队，`answers.team.probabilities` 查看各项概率，`usage` 查看 Tokens。`team` 是自定义问题名称，响应中的名称与请求对应。`jev-latest` 返回的 `model` 可能是实际版本号。

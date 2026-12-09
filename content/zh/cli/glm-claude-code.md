@@ -1,7 +1,7 @@
 ---
 title: "GLM · Claude Code 配置"
 summary: "使用 CC Switch 或 settings.json，将 CDKAPI 的 GLM 模型接入 Claude Code，配置 Messages 协议和模型映射。"
-icon: brain
+icon: brands/glm-color.svg
 sort: 4
 ---
 
@@ -31,7 +31,7 @@ sort: 4
 
 ![CC Switch 中添加 CDKAPI GLM，填写密钥与 API 地址](/img/guides/glm-ccs-endpoint.jpg)
 
-*API 地址填写 https://YOUR_DOMAIN，不加 /v1。*
+*API 地址填写 https://cdkapi.com，不加 /v1。*
 
 展开高级设置，按下表核对。点击 **获取模型列表**选择 `glm-5.3`；若需手动填写，以模型广场中的完整 ID 为准。
 
@@ -56,7 +56,7 @@ sort: 4
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "ANTHROPIC_MODEL": "glm-5.3",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-5.3",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-5.3",
@@ -74,7 +74,7 @@ sort: 4
 claude
 ```
 
-通过 `/model glm-5.3` 确认模型，发送 `hi`。收到回复后，在 [CDKAPI 使用分析](https://YOUR_DOMAIN/dashboard/analytics)核对实际调用的模型。
+通过 `/model glm-5.3` 确认模型，发送 `hi`。收到回复后，在 [CDKAPI 使用分析](https://cdkapi.com/dashboard/analytics)核对实际调用的模型。
 
 ![Claude Code 切换到 glm-5.3 后发送 hi 并成功收到回复](/img/guides/glm-claude-code-chat.png)
 

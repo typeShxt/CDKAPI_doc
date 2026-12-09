@@ -1,7 +1,7 @@
 ---
 title: "gpt-image-2（OpenAI）"
 summary: "通过 CDKAPI 网站、Cherry Studio 或直接调用 API 三种方式使用 gpt-image-2 生成与编辑图片，附实际操作截图、参数说明与计费方式。"
-icon: palette
+icon: brands/openai.svg
 sort: 0
 ---
 
@@ -17,15 +17,15 @@ sort: 0
 
 ## 使用前准备
 
-准备一个支持目标图片模型的 [CDKAPI API Key](/zh/guides/api-keys)，并确认余额和密钥额度足够。在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)核对可用模型及分组；具体名称和价格以当前页面为准。
+准备一个支持目标图片模型的 [CDKAPI API Key](/zh/guides/api-keys)，并确认余额和密钥额度足够。在[模型广场](https://cdkapi.com/dashboard/model-plaza)核对可用模型及分组；具体名称和价格以当前页面为准。
 
-**API 根地址**：`https://YOUR_DOMAIN`。密钥示例 `sk-user-example` 不可直接使用，请换成自己的 Key。
+**API 根地址**：`https://cdkapi.com`。密钥示例 `sk-user-example` 不可直接使用，请换成自己的 Key。
 
 ## 方式一：在网站上使用
 
 ### 1. 选择图片模型
 
-打开 [Playground](https://YOUR_DOMAIN/dashboard/playground?workspace=image)，切换到 **图片**，选择 `gpt-image-2` 或分组中开放的图片型号，再选择匹配的 Key。下图演示同系列 `gpt-image-2.5-sunburst` 的操作。
+打开 [Playground](https://cdkapi.com/dashboard/playground?workspace=image)，切换到 **图片**，选择 `gpt-image-2` 或分组中开放的图片型号，再选择匹配的 Key。下图演示同系列 `gpt-image-2.5-sunburst` 的操作。
 
 ![网站图片工作区选择模型和分组](/img/guides/playground-image-model.jpg)
 
@@ -63,7 +63,7 @@ sort: 0
 
 | 字段 | 填写内容 |
 | --- | --- |
-| API 地址 | `https://YOUR_DOMAIN/v1` |
+| API 地址 | `https://cdkapi.com/v1` |
 | API Key | 自己的图片分组 Key，例如 `sk-user-example` |
 
 ![Cherry Studio New API 服务商的 API 地址、密钥和同步模型按钮](/img/gpt-image-2/cherry-provider.jpg)
@@ -100,8 +100,8 @@ sort: 0
 
 | 功能 | 请求地址 | 请求格式 |
 | --- | --- | --- |
-| 文生图 | `https://YOUR_DOMAIN/v1/images/generations` | JSON |
-| 图片编辑 | `https://YOUR_DOMAIN/v1/images/edits` | multipart/form-data |
+| 文生图 | `https://cdkapi.com/v1/images/generations` | JSON |
+| 图片编辑 | `https://cdkapi.com/v1/images/edits` | multipart/form-data |
 
 ### 1. 生成图片
 
@@ -119,7 +119,7 @@ sort: 0
 在文件所在目录执行，把示例 Key 换成自己的密钥。Windows PowerShell 中将 `curl` 改成 `curl.exe`。
 
 ```bash
-curl --fail-with-body https://YOUR_DOMAIN/v1/images/generations -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @image-request.json -o image-response.json
+curl --fail-with-body https://cdkapi.com/v1/images/generations -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @image-request.json -o image-response.json
 ```
 
 ### 2. 将返回数据保存成图片
@@ -145,14 +145,14 @@ print("图片已保存为 result.png")
 将原图命名为 `cat.png` 放在当前目录，执行：
 
 ```bash
-curl --fail-with-body https://YOUR_DOMAIN/v1/images/edits -H "Authorization: Bearer sk-user-example" -F "model=gpt-image-2" -F "[email protected]" -F "prompt=把窗外改成下雪的冬日，保留橙色小猫和水彩风格" -F "n=1" -F "size=1024x1024" -o image-response.json
+curl --fail-with-body https://cdkapi.com/v1/images/edits -H "Authorization: Bearer sk-user-example" -F "model=gpt-image-2" -F "[email protected]" -F "prompt=把窗外改成下雪的冬日，保留橙色小猫和水彩风格" -F "n=1" -F "size=1024x1024" -o image-response.json
 ```
 
 不要手动设置 multipart 的 `Content-Type`，由 curl 自动生成。请求成功后再次运行 `save-image.py`，新图片会覆盖 `result.png`；需要保留原结果时先改名。
 
 ## 用量与常见问题
 
-三种方式都会消耗账户额度。生成或编辑完成后，在[使用分析](https://YOUR_DOMAIN/dashboard/analytics)核对模型、时间和实际费用，价格说明见[定价说明](/zh/guides/pricing)。
+三种方式都会消耗账户额度。生成或编辑完成后，在[使用分析](https://cdkapi.com/dashboard/analytics)核对模型、时间和实际费用，价格说明见[定价说明](/zh/guides/pricing)。
 
 | 问题 | 处理 |
 | --- | --- |

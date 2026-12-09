@@ -1,7 +1,7 @@
 ---
 title: "Gemini CLI Setup"
 summary: "Install Gemini CLI on Windows, macOS or Linux and point it at CDKAPI: import a profile with CC Switch or write the config by hand, then verify a request."
-icon: sparkles
+icon: brands/gemini-color.svg
 sort: 7
 ---
 
@@ -42,7 +42,7 @@ See the [official installation requirements](https://geminicli.com/docs/get-star
 
 ### 1. Import your key
 
-Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://YOUR_DOMAIN/dashboard/keys), click **Import CC-Switch**, choose **Gemini CLI**, and confirm the import.
+Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/dashboard/keys), click **Import CC-Switch**, choose **Gemini CLI**, and confirm the import.
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -52,7 +52,7 @@ Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](h
 
 Select **Gemini CLI** in CC Switch. Check the imported endpoint, key and model, then switch to the CDKAPI provider until it shows **In use**.
 
-Use `https://YOUR_DOMAIN` without `/v1`, and a Gemini model ID supported by your key group.
+Use `https://cdkapi.com` without `/v1`, and a Gemini model ID supported by your key group.
 
 ### 3. Start the client
 
@@ -67,7 +67,7 @@ gemini
 Skip this if you configured CC Switch.
 
 :::: details Show manual configuration steps
-The examples use `gemini-4-argon`. Before configuring it, confirm in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) that your key’s group supports this model and the Gemini protocol. To use another model, set `GEMINI_MODEL` to its exact, currently available ID.
+The examples use `gemini-4-argon`. Before configuring it, confirm in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) that your key’s group supports this model and the Gemini protocol. To use another model, set `GEMINI_MODEL` to its exact, currently available ID.
 
 **macOS / Linux**
 
@@ -84,7 +84,7 @@ Create `~/.gemini/.env` file:
 **.env**
 
 ```ini
-GOOGLE_GEMINI_BASE_URL=https://YOUR_DOMAIN
+GOOGLE_GEMINI_BASE_URL=https://cdkapi.com
 GEMINI_API_KEY=your-api-key-here
 GEMINI_MODEL=gemini-4-argon
 ```
@@ -133,7 +133,7 @@ Create `.env` file in the `%USERPROFILE%\.gemini\` directory:
 **.env**
 
 ```ini
-GOOGLE_GEMINI_BASE_URL=https://YOUR_DOMAIN
+GOOGLE_GEMINI_BASE_URL=https://cdkapi.com
 GEMINI_API_KEY=your-api-key-here
 GEMINI_MODEL=gemini-4-argon
 ```
@@ -176,7 +176,7 @@ If prompted for authentication, select Gemini API Key. This setup uses a CDKAPI 
 
 1. Start the client in an empty practice directory and check the model against the key group.
 2. Ask: “Reply only with Connection successful. Do not call tools or modify files.” Wait for the full reply.
-3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://YOUR_DOMAIN/dashboard/analytics). Tests may incur charges.
+3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/dashboard/analytics). Tests may incur charges.
 4. After basic connectivity works, test file or tool features in the practice directory.
 
 **Success check**: a reply arrives and CDKAPI records the matching request. A startup screen alone does not verify integration.

@@ -12,11 +12,11 @@ The Data API puts platform data endpoints under `/data/v1/` and uses the same to
 
 ```bash
 # GET: parameters in the query string
-curl "https://YOUR_DOMAIN/data/v1/PLATFORM/ENDPOINT/VERSION?param=value" \
+curl "https://cdkapi.com/data/v1/PLATFORM/ENDPOINT/VERSION?param=value" \
   -H "Authorization: Bearer sk-YOUR_KEY"
 
 # POST: parameters in a JSON body
-curl -X POST "https://YOUR_DOMAIN/data/v1/PLATFORM/ENDPOINT/VERSION" \
+curl -X POST "https://cdkapi.com/data/v1/PLATFORM/ENDPOINT/VERSION" \
   -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"url": "https://example.com/item"}'

@@ -8,12 +8,12 @@ sort: 0
 
 1. 登录控制台，进入「令牌」页面，创建一个令牌，复制以 `sk-` 开头的密钥。
 2. 创建令牌时可以限制可用模型和业务范围（AI、数据或全部）。
-3. Base URL 是你的站点域名，下文用 `https://YOUR_DOMAIN` 表示。
+3. Base URL 是你的站点域名，下文用 `https://cdkapi.com` 表示。
 
 ## 第一个请求
 
 ```bash
-curl https://YOUR_DOMAIN/v1/chat/completions \
+curl https://cdkapi.com/v1/chat/completions \
   -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{

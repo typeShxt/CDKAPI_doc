@@ -9,7 +9,7 @@ sort: 3
 Available models depend on your token and group. Query them directly:
 
 ```bash
-curl https://YOUR_DOMAIN/v1/models -H "Authorization: Bearer sk-YOUR_KEY"
+curl https://cdkapi.com/v1/models -H "Authorization: Bearer sk-YOUR_KEY"
 ```
 
 Prices are on the Model Pricing page of the console.

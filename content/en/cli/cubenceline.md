@@ -1,7 +1,7 @@
 ---
 title: "Cubenceline Setup"
 summary: "Install Cubenceline to show your CDKAPI balance and usage in the Claude Code status bar: add the config, restart, and fix a missing or stale readout."
-icon: square-chevron-right
+icon: square-terminal
 sort: 9
 ---
 
@@ -22,7 +22,7 @@ sort: 9
 ::: info
 ##### Base URL and routes
 
-The examples use the API endpoint `https://YOUR_DOMAIN`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://cdkapi.com`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -45,7 +45,7 @@ Find or create the `~/.claude/settings.json` file and add the following configur
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
   },
   "statusLine": {
@@ -68,7 +68,7 @@ Find or create the `~/.claude/settings.json` file and add the following configur
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
   },
   "statusLine": {

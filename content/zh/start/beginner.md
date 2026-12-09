@@ -38,9 +38,9 @@ sort: 1
 
 ## 第一步 注册并进入控制台
 
-1. 打开 [CDKAPI 注册页](https://YOUR_DOMAIN/auth/register)。已有账户就直接[登录](https://YOUR_DOMAIN/auth/login)。
+1. 打开 [CDKAPI 注册页](https://cdkapi.com/auth/register)。已有账户就直接[登录](https://cdkapi.com/auth/login)。
 2. 选择邮箱或页面提供的第三方账户注册，按提示完成验证、邀请码和协议确认。具体填写方法见[注册与登录](/zh/guides/account)。
-3. 登录后打开[控制台](https://YOUR_DOMAIN/dashboard)。
+3. 登录后打开[控制台](https://cdkapi.com/dashboard)。
 
 **完成标志**：能看到控制台菜单，并能打开「钱包管理」。如果还在登录页，先完成登录，再继续下面的步骤。
 
@@ -50,7 +50,7 @@ sort: 1
 
 ## 第二步 确认可用额度
 
-打开[钱包管理](https://YOUR_DOMAIN/dashboard/subscription)，查看账户可用额度。额度不足时，点击钱包页面中的「充值」，核对支付金额、到账额度和支付方式后再按提示操作。
+打开[钱包管理](https://cdkapi.com/dashboard/subscription)，查看账户可用额度。额度不足时，点击钱包页面中的「充值」，核对支付金额、到账额度和支付方式后再按提示操作。
 
 **完成标志**：钱包显示可用额度，Playground 不再提示余额不足。支付后仍未到账时，先检查订单状态或联系支持，不要为了排查而重复付款。
 
@@ -60,9 +60,9 @@ sort: 1
 
 ## 第三步 选择模型和分组
 
-1. 打开 [Playground](https://YOUR_DOMAIN/dashboard/playground)，选择「对话」。第一次先体验文字聊天即可。
+1. 打开 [Playground](https://cdkapi.com/dashboard/playground)，选择「对话」。第一次先体验文字聊天即可。
 2. 点击「选择模型」，选择当前可用的文字模型及其分组。不必照抄其他人的模型名称。
-3. 查看该模型和分组的价格、可用情况；需要比较时，可以打开[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)。
+3. 查看该模型和分组的价格、可用情况；需要比较时，可以打开[模型广场](https://cdkapi.com/dashboard/model-plaza)。
 
 **完成标志**：对话页显示你选中的模型和分组。如果列表为空或模型不可用，先检查页面提示，再选择当前可用的模型或分组。
 
@@ -76,7 +76,7 @@ sort: 1
 
 **完成标志**：当前对话已选中可用 Key，不再提示需要建立或选择密钥。浏览器会处理调用凭证，这一步不用复制密钥，也不用填写 Base URL。
 
-如果建立 Key 时提示余额不足，返回第二步；如果提示没有匹配的 Key，检查是否刚切换过模型或分组。你也可以到[密钥管理](https://YOUR_DOMAIN/dashboard/keys)查看密钥所属分组和额度限制。
+如果建立 Key 时提示余额不足，返回第二步；如果提示没有匹配的 Key，检查是否刚切换过模型或分组。你也可以到[密钥管理](https://cdkapi.com/dashboard/keys)查看密钥所属分组和额度限制。
 
 ::: tip
 ##### 之后接入其他工具时
@@ -98,7 +98,7 @@ hi
 
 等待回复完成，先不要连续重复发送。如果出现错误，记下错误提示，再按下方表格排查。
 
-**完成标志**：看到 AI 的正常文字回复，并能查看这次回答的实际费用。随后打开[使用分析的日志页](https://YOUR_DOMAIN/dashboard/analytics?tab=logs)，核对刚才调用的模型、时间、用量和费用。日志未立即出现时，稍后刷新查看。
+**完成标志**：看到 AI 的正常文字回复，并能查看这次回答的实际费用。随后打开[使用分析的日志页](https://cdkapi.com/dashboard/analytics?tab=logs)，核对刚才调用的模型、时间、用量和费用。日志未立即出现时，稍后刷新查看。
 
 完成这一轮，你就已经走通了「账户 → 模型和分组 → 密钥 → 对话 → 费用记录」的完整流程。
 
@@ -117,14 +117,16 @@ hi
 | 提示 429 或请求过于频繁 | 先停止连续重试，稍后再试；如果仍出现，记录时间、模型和分组后联系支持。 |
 | 连接失败或一直没有正常回复 | 记录错误提示，检查网络和服务状态；外部客户端还需按对应教程核对 API 地址与协议。 |
 
-需要帮助时，可在[工单管理](https://YOUR_DOMAIN/dashboard/tickets)提交问题，或查看[常见问题与支持入口](/zh/faq/general)。提供出错步骤、发生时间、模型、分组和错误文字；截图先遮住完整 API Key、密码、验证码及私人对话内容。
+需要帮助时，可在[工单管理](https://cdkapi.com/dashboard/tickets)提交问题，或查看[常见问题与支持入口](/zh/faq/general)。提供出错步骤、发生时间、模型、分组和错误文字；截图先遮住完整 API Key、密码、验证码及私人对话内容。
 
 ## 接下来学什么
 
+::: cards
 - [终端基础](/zh/start/terminal)：准备使用编程工具？先学会打开终端、输入命令和理解文件路径。
 - [Claude Code 安装配置](/zh/cli/claude-code)：已有账户和密钥后，按系统选择对应的配置步骤。
 - [Codex 安装配置](/zh/cli/codex)：把 CDKAPI 接入 Codex，完成客户端连接验证。
 - [Gemini CLI 安装配置](/zh/cli/gemini-cli)：按教程安装、配置密钥并验证首次调用。
+:::
 
 想先弄清费用和地址，可以继续读[定价说明](/zh/guides/pricing)与[线路说明](/zh/guides/endpoints)。
 

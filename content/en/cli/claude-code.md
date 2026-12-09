@@ -1,7 +1,7 @@
 ---
 title: "Claude Code Setup"
 summary: "Install Claude Code on Windows, macOS or Linux and point it at CDKAPI: import a profile with CC Switch or configure by hand, set up VS Code and verify."
-icon: bot
+icon: brands/claude-color.svg
 sort: 1
 ---
 
@@ -44,7 +44,7 @@ pnpm add -g @anthropic-ai/claude-code
 
 ### 1. Import your key
 
-Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://YOUR_DOMAIN/dashboard/keys), click **Import CC-Switch**, choose **Claude Code**, and confirm the import.
+Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/dashboard/keys), click **Import CC-Switch**, choose **Claude Code**, and confirm the import.
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -52,7 +52,7 @@ Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](h
 
 ### 2. Switch to CDKAPI
 
-Select **Claude Code** in CC Switch. Edit the provider, set the request URL to `https://YOUR_DOMAIN`, check the key and model, and save. Then switch to the CDKAPI provider until it shows **In use**.
+Select **Claude Code** in CC Switch. Edit the provider, set the request URL to `https://cdkapi.com`, check the key and model, and save. Then switch to the CDKAPI provider until it shows **In use**.
 
 ![](/img/guides/cc-switch-claude-endpoint.jpg)
 
@@ -103,7 +103,7 @@ Create `settings.json` file:
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "your-api-key-here",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   }
 }
@@ -143,7 +143,7 @@ Create `settings.json` file:
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "your-api-key-here",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   }
 }
@@ -170,19 +170,19 @@ Only effective for the current terminal window, needs to be reconfigured after c
 **Windows**
 
 ```powershell
-$env:ANTHROPIC_BASE_URL="https://YOUR_DOMAIN"
+$env:ANTHROPIC_BASE_URL="https://cdkapi.com"
 $env:ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
 
 ```bash
-set ANTHROPIC_BASE_URL=https://YOUR_DOMAIN
+set ANTHROPIC_BASE_URL=https://cdkapi.com
 set ANTHROPIC_AUTH_TOKEN=your-api-key-here
 ```
 
 **macOS**
 
 ```bash
-export ANTHROPIC_BASE_URL="https://YOUR_DOMAIN"
+export ANTHROPIC_BASE_URL="https://cdkapi.com"
 export ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
 
@@ -194,14 +194,14 @@ Verify one CLI request first. In VS Code settings, search for “Claude Code log
 
 ### Check model and settings
 
-Confirm your group supports Claude Code in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza). Start with `claude --model YOUR_MODEL_ID`, replacing the placeholder with an exact available ID. Do not assume default aliases work in every group. Use `/status` to inspect loaded configuration; project settings, flags or environment variables can override user settings. See [settings precedence](https://code.claude.com/docs/en/settings).
+Confirm your group supports Claude Code in [Model Plaza](https://cdkapi.com/dashboard/model-plaza). Start with `claude --model YOUR_MODEL_ID`, replacing the placeholder with an exact available ID. Do not assume default aliases work in every group. Use `/status` to inspect loaded configuration; project settings, flags or environment variables can override user settings. See [settings precedence](https://code.claude.com/docs/en/settings).
 ::::
 
 ## Verify the first request
 
 1. Start the client in an empty practice directory and check the model against the key group.
 2. Send `hi` and wait for the full reply.
-3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://YOUR_DOMAIN/dashboard/analytics). Tests may incur charges.
+3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/dashboard/analytics). Tests may incur charges.
 4. After basic connectivity works, test file or tool features in the practice directory.
 
 **Success check**: a reply arrives and CDKAPI records the matching request. A startup screen alone does not verify integration.

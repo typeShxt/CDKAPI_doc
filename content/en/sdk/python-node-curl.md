@@ -13,7 +13,7 @@ Use the official OpenAI SDKs and change only the `base_url` and the key. The SDK
 ```python
 from openai import OpenAI
 
-client = OpenAI(base_url="https://YOUR_DOMAIN/v1", api_key="sk-YOUR_KEY")
+client = OpenAI(base_url="https://cdkapi.com/v1", api_key="sk-YOUR_KEY")
 resp = client.chat.completions.create(
     model="MODEL_NAME",
     messages=[{"role": "user", "content": "Hello"}],
@@ -26,7 +26,7 @@ print(resp.choices[0].message.content)
 ```javascript
 import OpenAI from "openai";
 
-const client = new OpenAI({ baseURL: "https://YOUR_DOMAIN/v1", apiKey: "sk-YOUR_KEY" });
+const client = new OpenAI({ baseURL: "https://cdkapi.com/v1", apiKey: "sk-YOUR_KEY" });
 const resp = await client.chat.completions.create({
   model: "MODEL_NAME",
   messages: [{ role: "user", content: "Hello" }],

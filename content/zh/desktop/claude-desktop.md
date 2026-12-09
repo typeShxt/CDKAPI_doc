@@ -1,7 +1,7 @@
 ---
 title: "Claude Desktop 桌面配置"
 summary: "用 CC Switch 把 CDKAPI 添加到 Claude Desktop：准备 API Key、拉取可用的 Claude 模型、切换配置并重启客户端，开始对话后核对实际用量。"
-icon: laptop
+icon: brands/claude-color.svg
 sort: 0
 ---
 
@@ -33,7 +33,7 @@ CC Switch 中 **Claude Desktop** 与 **Claude Code** 是两个独立入口，需
 
 *确认顶部是 Claude Desktop，再选择 CDKAPI。*
 
-填写自己的 **API Key**（如 `sk-user-example`，示例不可用），请求地址使用 `https://YOUR_DOMAIN`，**接入方式**选择 **直连**。
+填写自己的 **API Key**（如 `sk-user-example`，示例不可用），请求地址使用 `https://cdkapi.com`，**接入方式**选择 **直连**。
 
 ## 3. 获取模型并保存
 
@@ -71,7 +71,7 @@ CC Switch 中 **Claude Desktop** 与 **Claude Code** 是两个独立入口，需
 
 ## 6. 核对用量
 
-打开 CDKAPI [使用分析 → 日志](https://YOUR_DOMAIN/dashboard/analytics)，按请求时间、模型和密钥核对记录。客户端可能额外发起连接检查、会话命名等请求；短消息也可能携带较多上下文和缓存写入，费用以日志为准。
+打开 CDKAPI [使用分析 → 日志](https://cdkapi.com/dashboard/analytics)，按请求时间、模型和密钥核对记录。客户端可能额外发起连接检查、会话命名等请求；短消息也可能携带较多上下文和缓存写入，费用以日志为准。
 
 ![Claude Desktop 的 Fable 5 用量日志示例](/img/guides/desktop-usage.jpg)
 

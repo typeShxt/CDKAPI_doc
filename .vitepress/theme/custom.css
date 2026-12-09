@@ -507,3 +507,75 @@ html {
     padding: 0;
   }
 }
+
+/* ---------- Image icons (brand logos) in sidebar and cards ---------- */
+.cdk-nav-ico img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  border: 0;
+  border-radius: 3px;
+}
+/* Single-colour logos are drawn as a mask so they follow the text colour. */
+.cdk-nav-ico.cdk-mono {
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
+  -webkit-mask: var(--m) center / contain no-repeat;
+  mask: var(--m) center / contain no-repeat;
+}
+
+/* ---------- ::: cards ---------- */
+.vp-doc .cdk-cards-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .vp-doc .cdk-cards-list { grid-template-columns: 1fr; }
+}
+.vp-doc a.cdk-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background-color: var(--vp-c-bg);
+  color: inherit;
+  text-decoration: none;
+  font-weight: 400;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+.vp-doc a.cdk-card:hover {
+  border-color: var(--vp-c-text-3);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+.cdk-card-ico {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 16px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  color: var(--vp-c-text-2);
+}
+.cdk-card-ico .cdk-nav-ico { color: inherit; }
+.cdk-card-ico svg,
+.cdk-card-ico img,
+.cdk-card-ico .cdk-mono { width: 20px; height: 20px; }
+.cdk-card-title {
+  margin-bottom: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--vp-c-text-1);
+}
+.cdk-card-desc {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--vp-c-text-2);
+}
+.vp-doc .cdk-cards-list > a.cdk-card + a.cdk-card { margin-top: 0; }

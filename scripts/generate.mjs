@@ -46,7 +46,21 @@ function iconInner(name) {
 const escapeHtml = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 
+// An `icon:` value containing a dot (e.g. `brands/claude-color.svg`) is an image
+// under .vitepress/public/img/. Single-colour SVGs that use currentColor are
+// drawn through a CSS mask so they follow the theme text colour.
+const IMG_DIR = path.join(docsiteRoot, '.vitepress', 'public', 'img')
 function iconSvg(name) {
+  if (name.includes('.')) {
+    if (!/^[a-z0-9][a-z0-9/_.-]*$/i.test(name) || name.includes('..')) return ''
+    const file = path.join(IMG_DIR, name)
+    if (!fs.existsSync(file)) { console.warn(`missing icon image: ${name}`); return '' }
+    const url = `/img/${name}`
+    const mono = name.endsWith('.svg') && fs.readFileSync(file, 'utf8').includes('fill="currentColor"')
+    return mono
+      ? `<span class="cdk-nav-ico cdk-mono" style="--m:url(${url})" aria-hidden="true"></span>`
+      : `<span class="cdk-nav-ico" aria-hidden="true"><img src="${url}" alt="" loading="lazy"></span>`
+  }
   const inner = iconInner(name)
   if (!inner) return ''
   return `<span class="cdk-nav-ico" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${inner}</svg></span>`
@@ -74,6 +88,7 @@ fs.rmSync(outDir, { recursive: true, force: true })
 fs.mkdirSync(path.join(outDir, '.generated'), { recursive: true })
 
 const sidebar = {}
+const cardIcons = {}
 const nav = {}
 const site = { locales: {} }
 
@@ -99,6 +114,8 @@ for (const locale of LOCALES) {
       .sort((a, b) => a.sort - b.sort)
     if (docs.length === 0) continue
 
+    for (const d of docs) if (d.icon) cardIcons[`/${locale}/${cat.slug}/${d.slug}`] = iconSvg(d.icon)
+
     sidebar[`/${locale}/`].push({
       text: sidebarText(cat.icon, cat.name),
       collapsed: false,
@@ -122,6 +139,7 @@ for (const locale of LOCALES) {
 fs.writeFileSync(path.join(outDir, '.generated', 'site.json'), JSON.stringify(site))
 fs.writeFileSync(path.join(outDir, '.generated', 'nav.json'), JSON.stringify(nav))
 fs.writeFileSync(path.join(outDir, '.generated', 'sidebar.json'), JSON.stringify(sidebar))
+fs.writeFileSync(path.join(outDir, '.generated', 'icons.json'), JSON.stringify(cardIcons))
 
 // Static assets (logo, favicon) live outside the generated tree so a rebuild
 // can wipe .src safely. VitePress serves public assets from <srcDir>/public.

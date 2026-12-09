@@ -9,7 +9,7 @@ sort: 1
 Route: `POST /v1/messages`. Authenticate with the `x-api-key` header (send `anthropic-version` too); `Authorization: Bearer` also works.
 
 ```bash
-curl https://YOUR_DOMAIN/v1/messages \
+curl https://cdkapi.com/v1/messages \
   -H "x-api-key: sk-YOUR_KEY" \
   -H "anthropic-version: 2023-06-01" \
   -H "Content-Type: application/json" \

@@ -15,30 +15,30 @@ CDKAPI 提供两条 API 线路，可按稳定性或延迟需求选择，再按�
 
 ### Cloudflare 企业版线路
 
-**`https://YOUR_DOMAIN`**
+**`https://cdkapi.com`**
 
 采用 Cloudflare 企业版，全球可访问性与稳定性更佳，推荐对稳定性要求较高的用户使用。
 
 ### 多节点负载均衡线路
 
-**`https://YOUR_DOMAIN`**
+**`https://cdkapi.com`**
 
 多节点负载均衡线路，响应速度更快，推荐对延迟较敏感的业务使用。
 
 ---
 
-![官网端点列表中的 YOUR_DOMAIN 负载均衡线路和 YOUR_DOMAIN Cloudflare 线路](/img/guides/endpoints-cloudflare-load-balancing.png)
+![官网端点列表中的 cdkapi.com 负载均衡线路和 cdkapi.com Cloudflare 线路](/img/guides/endpoints-cloudflare-load-balancing.png)
 
 *在官网复制所选线路的 BASE\_URL，再按客户端要求配置。*
 
 ## Base URL 配置
 
-两条线路使用相同的路径规则。下面以教程默认的 `https://YOUR_DOMAIN` 为例；选择 Cloudflare 企业版线路时，将域名替换为 `https://YOUR_DOMAIN`，保留 `/v1` 或具体请求路径。
+两条线路使用相同的路径规则。下面以教程默认的 `https://cdkapi.com` 为例；选择 Cloudflare 企业版线路时，将域名替换为 `https://cdkapi.com`，保留 `/v1` 或具体请求路径。
 
 | 协议 | BASE\_URL | 适用客户端 |
 | --- | --- | --- |
-| Anthropic / Gemini | `https://YOUR_DOMAIN` | Claude Code、Gemini CLI |
-| OpenAI 兼容 | `https://YOUR_DOMAIN/v1` | Codex、Grok Build |
+| Anthropic / Gemini | `https://cdkapi.com` | Claude Code、Gemini CLI |
+| OpenAI 兼容 | `https://cdkapi.com/v1` | Codex、Grok Build |
 
 ::: info
 客户端的配置示例请参阅对应的安装教程；API 请求路径（如 `/v1/images/generations`）保持不变。
@@ -54,17 +54,17 @@ CDKAPI 提供两条 API 线路，可按稳定性或延迟需求选择，再按�
 
 ## 地址填在哪里，如何核对
 
-从控制台[线路页面](https://YOUR_DOMAIN/dashboard/endpoints)或本文线路表复制 API 域名。`https://YOUR_DOMAIN/dashboard` 是管理页面，不是 API 地址。
+从控制台[线路页面](https://cdkapi.com/dashboard/endpoints)或本文线路表复制 API 域名。`https://cdkapi.com/dashboard` 是管理页面，不是 API 地址。
 
 “根地址”“Base URL”和“完整请求地址”是不同层级。以同一线路为例：
 
 | 用途 | 地址示例 |
 | --- | --- |
-| API 根地址 | `https://YOUR_DOMAIN` |
-| OpenAI SDK / Codex 的 Base URL | `https://YOUR_DOMAIN/v1` |
-| Chat Completions 完整请求 | `https://YOUR_DOMAIN/v1/chat/completions` |
-| Responses 完整请求 | `https://YOUR_DOMAIN/v1/responses` |
-| Anthropic Messages 完整请求 | `https://YOUR_DOMAIN/v1/messages` |
+| API 根地址 | `https://cdkapi.com` |
+| OpenAI SDK / Codex 的 Base URL | `https://cdkapi.com/v1` |
+| Chat Completions 完整请求 | `https://cdkapi.com/v1/chat/completions` |
+| Responses 完整请求 | `https://cdkapi.com/v1/responses` |
+| Anthropic Messages 完整请求 | `https://cdkapi.com/v1/messages` |
 
 使用 curl 时填写完整请求地址；使用客户端时按它的字段规则填写。Cherry Studio 当前自定义服务商界面会补全路径，填写根地址后检查请求预览，详见[Cherry Studio 教程](/zh/tools/cherry-studio)。
 

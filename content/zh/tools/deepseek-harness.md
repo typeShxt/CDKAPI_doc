@@ -1,7 +1,7 @@
 ---
 title: "DeepSeek Harness · Codex 配置"
 summary: "通过自定义模型 API 或 CC Switch，在 DSH 中接入 CDKAPI 的 Codex 模型，使用 OpenAI Responses 协议并获取模型列表。"
-icon: workflow
+icon: brands/deepseek-color.svg
 sort: 2
 ---
 
@@ -21,7 +21,7 @@ sort: 2
 
 ## 1. 准备客户端和密钥
 
-打开 DeepSeek Harness，准备 [CDKAPI API Key](/zh/guides/api-keys)。在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)搜索 `gpt-6.1-sol`，确认密钥允许使用支持 **Responses** 的分组。下面两种配置方式任选一种。
+打开 DeepSeek Harness，准备 [CDKAPI API Key](/zh/guides/api-keys)。在[模型广场](https://cdkapi.com/dashboard/model-plaza)搜索 `gpt-6.1-sol`，确认密钥允许使用支持 **Responses** 的分组。下面两种配置方式任选一种。
 
 ## 方式一：直接在 Harness 中配置
 
@@ -33,7 +33,7 @@ sort: 2
 | --- | --- |
 | Provider ID | `cdkapi-example`（使用未占用的小写标识） |
 | 显示名称 | `CDKAPI` |
-| API 地址 | `https://YOUR_DOMAIN/v1` |
+| API 地址 | `https://cdkapi.com/v1` |
 | API 协议 | **OpenAI Responses** |
 | API Key | 自己的 Key，例如 `sk-user-example`（示例不可用） |
 
@@ -65,7 +65,7 @@ sort: 2
 
 ## 4. 选择模型并开始对话
 
-新建会话，点击输入框下方的模型选择器，选择 **CDKAPI** 下的 `gpt-6.1-sol`。输入 `hi` 并发送，收到回复后到[使用分析](https://YOUR_DOMAIN/dashboard/analytics)核对请求。
+新建会话，点击输入框下方的模型选择器，选择 **CDKAPI** 下的 `gpt-6.1-sol`。输入 `hi` 并发送，收到回复后到[使用分析](https://cdkapi.com/dashboard/analytics)核对请求。
 
 ![DeepSeek Harness 使用 CDKAPI 的 gpt-6.1-sol，发送 hi 后收到正常回复](/img/guides/harness-codex-chat.png)
 
@@ -77,5 +77,5 @@ sort: 2
 | --- | --- |
 | 模型选择器里没有 CDKAPI | 检查是否创建成功、是否添加了模型；CC Switch 中需位于“已添加”列表 |
 | 404 | 检查协议与 Base URL；Codex 模型使用 Responses 和带 `/v1` 的地址 |
-| 获取模型失败 | 检查 Key 和线路，再用[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)确认可用 ID |
+| 获取模型失败 | 检查 Key 和线路，再用[模型广场](https://cdkapi.com/dashboard/model-plaza)确认可用 ID |
 | 401 或模型无权限 | 核对密钥状态、分组和模型支持范围 |

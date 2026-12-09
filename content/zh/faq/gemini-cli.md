@@ -1,7 +1,7 @@
 ---
 title: "Gemini CLI"
 summary: "排查 Gemini CLI 接入 CDKAPI 时的连接失败、鉴权报错、模型名称不匹配与配置不生效等常见问题，附带上下文控制技巧与按量计费说明。"
-icon: star
+icon: brands/gemini-color.svg
 sort: 3
 ---
 
@@ -14,7 +14,7 @@ sort: 3
 ::: info
 ##### Base URL 与线路
 
-本文统一使用 API 地址 `https://YOUR_DOMAIN`。切换线路时保留具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
+本文统一使用 API 地址 `https://cdkapi.com`。切换线路时保留具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
 
 ---
@@ -29,7 +29,7 @@ Gemini CLI 目前存在一些使用问题，如无法正常调用模型或粘贴
 :::
 
 ::: details 支持哪些 Gemini 模型？
-[Gemini CLI 配置教程](/zh/cli/gemini-cli)使用 `gemini-4-argon` 作为示例。也可以在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)选择当前可用的其他 Gemini 模型，将完整 ID 填入 `GEMINI_MODEL`。请同时确认密钥分组支持该模型和 Gemini 协议；公开目录中列出的模型不代表每把密钥都能调用。
+[Gemini CLI 配置教程](/zh/cli/gemini-cli)使用 `gemini-4-argon` 作为示例。也可以在[模型广场](https://cdkapi.com/dashboard/model-plaza)选择当前可用的其他 Gemini 模型，将完整 ID 填入 `GEMINI_MODEL`。请同时确认密钥分组支持该模型和 Gemini 协议；公开目录中列出的模型不代表每把密钥都能调用。
 :::
 
 ---
@@ -67,6 +67,6 @@ Gemini 模型通常没有内置联网能力。如需联网功能，可以：
 
 ::: details 连接超时怎么办？
 1. 检查网络连接是否正常
-2. 确认 `GOOGLE_GEMINI_BASE_URL` 与所选线路的根地址一致，例如大陆线路 `https://YOUR_DOMAIN`
+2. 确认 `GOOGLE_GEMINI_BASE_URL` 与所选线路的根地址一致，例如大陆线路 `https://cdkapi.com`
 3. 如果使用代理，确保代理配置正确
 :::

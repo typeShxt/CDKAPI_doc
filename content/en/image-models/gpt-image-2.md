@@ -1,7 +1,7 @@
 ---
 title: "gpt-image-2 (OpenAI)"
 summary: "Three ways to generate and edit images with gpt-image-2 — the CDKAPI website, Cherry Studio or the Images API — with screenshots, parameters and billing."
-icon: palette
+icon: brands/openai.svg
 sort: 0
 ---
 
@@ -17,15 +17,15 @@ Use `gpt-image-2` to generate images from text or edit a reference image. It wor
 
 ## Before you start
 
-Prepare a [CDKAPI API key](/en/guides/api-keys) with access to your image model and sufficient balance/quota. Check current models and groups in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza).
+Prepare a [CDKAPI API key](/en/guides/api-keys) with access to your image model and sufficient balance/quota. Check current models and groups in [Model Plaza](https://cdkapi.com/dashboard/model-plaza).
 
-**API root:** `https://YOUR_DOMAIN`. Replace the non-working example `sk-user-example` with your own key.
+**API root:** `https://cdkapi.com`. Replace the non-working example `sk-user-example` with your own key.
 
 ## Option 1: use the website
 
 ### 1. Select an image model
 
-Open [Playground](https://YOUR_DOMAIN/dashboard/playground?workspace=image), switch to **Image**, choose `gpt-image-2` or another image model available to your group, then select a matching key. The screenshots demonstrate the related `gpt-image-2.5-sunburst` model.
+Open [Playground](https://cdkapi.com/dashboard/playground?workspace=image), switch to **Image**, choose `gpt-image-2` or another image model available to your group, then select a matching key. The screenshots demonstrate the related `gpt-image-2.5-sunburst` model.
 
 ![Website image model and group selectors](/img/guides/playground-image-model.jpg)
 
@@ -63,7 +63,7 @@ Open **Settings → Model services → New API**, configure the fields below and
 
 | Field | Value |
 | --- | --- |
-| API URL | `https://YOUR_DOMAIN/v1` |
+| API URL | `https://cdkapi.com/v1` |
 | API key | Your image-group key, such as `sk-user-example` |
 
 ![New API provider URL, key and model sync control](/img/gpt-image-2/cherry-provider.jpg)
@@ -100,8 +100,8 @@ These examples use `gpt-image-2`. For another model, use the complete ID returne
 
 | Action | URL | Format |
 | --- | --- | --- |
-| Generate | `https://YOUR_DOMAIN/v1/images/generations` | JSON |
-| Edit | `https://YOUR_DOMAIN/v1/images/edits` | multipart/form-data |
+| Generate | `https://cdkapi.com/v1/images/generations` | JSON |
+| Edit | `https://cdkapi.com/v1/images/edits` | multipart/form-data |
 
 ### 1. Generate
 
@@ -119,7 +119,7 @@ Save as `image-request.json`:
 Run in the file’s directory with your own key. In Windows PowerShell use `curl.exe` instead of `curl`.
 
 ```bash
-curl --fail-with-body https://YOUR_DOMAIN/v1/images/generations -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @image-request.json -o image-response.json
+curl --fail-with-body https://cdkapi.com/v1/images/generations -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @image-request.json -o image-response.json
 ```
 
 ### 2. Save the returned image
@@ -145,14 +145,14 @@ Run `python3 save-image.py` (or `py save-image.py` on Windows), then open `resul
 Put your source image at `cat.png` in the current directory and run:
 
 ```bash
-curl --fail-with-body https://YOUR_DOMAIN/v1/images/edits -H "Authorization: Bearer sk-user-example" -F "model=gpt-image-2" -F "[email protected]" -F "prompt=Change the outdoors to a snowy winter day, preserving the orange kitten and watercolor style" -F "n=1" -F "size=1024x1024" -o image-response.json
+curl --fail-with-body https://cdkapi.com/v1/images/edits -H "Authorization: Bearer sk-user-example" -F "model=gpt-image-2" -F "[email protected]" -F "prompt=Change the outdoors to a snowy winter day, preserving the orange kitten and watercolor style" -F "n=1" -F "size=1024x1024" -o image-response.json
 ```
 
 Let curl set the multipart `Content-Type` automatically. After success, run `save-image.py` again. It overwrites `result.png`; rename any result you want to retain first.
 
 ## Usage and troubleshooting
 
-All three methods consume account credit. Check the model, time and actual charge in [Usage analytics](https://YOUR_DOMAIN/dashboard/analytics). See [pricing](/en/guides/pricing).
+All three methods consume account credit. Check the model, time and actual charge in [Usage analytics](https://cdkapi.com/dashboard/analytics). See [pricing](/en/guides/pricing).
 
 | Issue | Action |
 | --- | --- |

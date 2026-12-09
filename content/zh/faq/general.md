@@ -1,7 +1,7 @@
 ---
 title: "通用问题"
 summary: "按主题查阅 CDKAPI 常见问题：API Key 与分组、充值与按量计费、API 调用报错、Claude Code 与 Codex 等客户端配置，以及技术支持入口。"
-icon: info
+icon: circle-help
 sort: 0
 ---
 
@@ -14,7 +14,7 @@ sort: 0
 ::: info
 ##### Base URL 与线路
 
-本文统一使用 API 地址 `https://YOUR_DOMAIN`。Codex 的 Base URL 需要在所选端点后加 `/v1`；Claude Code、Gemini CLI 使用根地址。Cherry Studio 等自动补全路径的客户端请按对应教程填写。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
+本文统一使用 API 地址 `https://cdkapi.com`。Codex 的 Base URL 需要在所选端点后加 `/v1`；Claude Code、Gemini CLI 使用根地址。Cherry Studio 等自动补全路径的客户端请按对应教程填写。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
 
 ---
@@ -22,7 +22,7 @@ sort: 0
 ## API Key 相关
 
 ::: details API Key 丢失了怎么办？
-登录[密钥管理](https://YOUR_DOMAIN/dashboard/keys)，在对应卡片使用复制按钮。如果怀疑密钥已经泄露，立即停用旧密钥，创建新密钥并更新客户端，检查异常用量；迁移完成后再删除旧密钥。详见[密钥管理指南](/zh/guides/api-keys)。
+登录[密钥管理](https://cdkapi.com/dashboard/keys)，在对应卡片使用复制按钮。如果怀疑密钥已经泄露，立即停用旧密钥，创建新密钥并更新客户端，检查异常用量；迁移完成后再删除旧密钥。详见[密钥管理指南](/zh/guides/api-keys)。
 :::
 
 ::: details 如何设置密钥权限和限额？
@@ -38,15 +38,15 @@ CDKAPI 支持创建多个 API Key，建议为不同的项目或环境（开发�
 ## 充值与计费
 
 ::: details 如何充值或购买额度？
-打开[钱包](https://YOUR_DOMAIN/dashboard/subscription)，按页面选择充值金额，在支付页面核对付款方式和金额。到账后检查余额与交易记录，详见[充值与额度](/zh/guides/wallet)。
+打开[钱包](https://cdkapi.com/dashboard/subscription)，按页面选择充值金额，在支付页面核对付款方式和金额。到账后检查余额与交易记录，详见[充值与额度](/zh/guides/wallet)。
 :::
 
 ::: details CDKAPI 提供订阅套餐吗？
-CDKAPI 按量计费，不提供月度订阅。您可以按需充值余额，调用前查看[当前定价](https://YOUR_DOMAIN/pricing)。
+CDKAPI 按量计费，不提供月度订阅。您可以按需充值余额，调用前查看[当前定价](https://cdkapi.com/pricing)。
 :::
 
 ::: details 如何查看消费记录？
-进入[用量页面](https://YOUR_DOMAIN/dashboard/analytics)查看请求日志和扣费；充值交易记录在钱包内查看。详见[用量查询与排错](/zh/guides/usage)。
+进入[用量页面](https://cdkapi.com/dashboard/analytics)查看请求日志和扣费；充值交易记录在钱包内查看。详见[用量查询与排错](/zh/guides/usage)。
 :::
 
 ::: details 邀请奖励如何使用？
@@ -86,11 +86,11 @@ CDKAPI 按量计费，不提供月度订阅。您可以按需充值余额，调�
 :::
 
 ::: details 支持哪些模型？
-请在公开[模型目录](https://YOUR_DOMAIN/models)查看已启用的模型标识，在[定价页](https://YOUR_DOMAIN/pricing)查看基础单价。调用前还需在模型广场核对分组权限与区域可用性。
+请在公开[模型目录](https://cdkapi.com/models)查看已启用的模型标识，在[定价页](https://cdkapi.com/pricing)查看基础单价。调用前还需在模型广场核对分组权限与区域可用性。
 :::
 
 ::: details 如何查看 API 调用日志？
-进入[用量页面](https://YOUR_DOMAIN/dashboard/analytics)的日志区域，按时间、密钥或模型筛选，可以核对：
+进入[用量页面](https://cdkapi.com/dashboard/analytics)的日志区域，按时间、密钥或模型筛选，可以核对：
 
 - 请求时间
 - 使用的模型

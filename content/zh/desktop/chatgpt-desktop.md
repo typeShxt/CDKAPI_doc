@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT Desktop 桌面配置"
 summary: "ChatGPT Desktop 沿用 Codex 的配置体系：用 CC Switch 一键导入或手动编辑 config.toml，为它配置 CDKAPI 的 Responses 模型并验证接入。"
-icon: messages-square
+icon: brands/chatgpt-desktop.png
 sort: 2
 ---
 
@@ -17,11 +17,11 @@ sort: 2
 
 ## 开始前
 
-安装或更新 [ChatGPT Desktop](https://chatgpt.com/download/)，准备支持 GPT Responses 的 [CDKAPI API Key](/zh/guides/api-keys)。在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)确认分组支持所选模型。
+安装或更新 [ChatGPT Desktop](https://chatgpt.com/download/)，准备支持 GPT Responses 的 [CDKAPI API Key](/zh/guides/api-keys)。在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认分组支持所选模型。
 
 | 配置项 | 示例 |
 | --- | --- |
-| API 地址 | `https://YOUR_DOMAIN/v1` |
+| API 地址 | `https://cdkapi.com/v1` |
 | 接口格式 | **Responses（原生）** |
 | 模型 | `gpt-6.1-sol`，以当前分组可用 ID 为准 |
 | API Key | 自己的 Key，例如 `sk-user-example`（示例不可用） |
@@ -30,7 +30,7 @@ sort: 2
 
 ### 1. 导入 Codex 配置
 
-在 CDKAPI [密钥管理](https://YOUR_DOMAIN/dashboard/keys)找到对应 Key，点击 **Import CC-Switch**，选择 **Codex**。这里选择 Codex，是因为桌面应用读取同一套配置。
+在 CDKAPI [密钥管理](https://cdkapi.com/dashboard/keys)找到对应 Key，点击 **Import CC-Switch**，选择 **Codex**。这里选择 Codex，是因为桌面应用读取同一套配置。
 
 ![在 CDKAPI 密钥页选择导入 CC Switch 的 Codex 配置](/img/guides/cc-switch-import.png)
 
@@ -71,7 +71,7 @@ model = "gpt-6.1-sol"
 
 [model_providers.cdkapi]
 name = "CDKAPI"
-base_url = "https://YOUR_DOMAIN/v1"
+base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = false
 experimental_bearer_token = "sk-user-example"
@@ -83,7 +83,7 @@ experimental_bearer_token = "sk-user-example"
 
 1. 新建本地会话，确认当前使用配置中的模型。
 2. 发送 `hi`，等待完整回复。
-3. 到 CDKAPI [使用分析](https://YOUR_DOMAIN/dashboard/analytics)核对时间、模型和所用 Key。看到对应请求记录后，才能确认走的是 CDKAPI。
+3. 到 CDKAPI [使用分析](https://cdkapi.com/dashboard/analytics)核对时间、模型和所用 Key。看到对应请求记录后，才能确认走的是 CDKAPI。
 
 模型接入成功不代表所有桌面插件或云端功能都可用；这些能力仍受客户端、账户和服务商支持范围影响。
 

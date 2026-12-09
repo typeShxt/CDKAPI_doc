@@ -1,7 +1,7 @@
 ---
 title: "Grok Build Setup"
 summary: "Install Grok Build and point it at CDKAPI: prepare an API key, set the Base URL and model name, verify a first request, then tune reasoning effort."
-icon: cpu
+icon: brands/grok.svg
 sort: 8
 ---
 
@@ -23,7 +23,7 @@ sort: 8
 ::: info
 ##### Base URL and routes
 
-The examples use the API endpoint `https://YOUR_DOMAIN/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://cdkapi.com/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -70,7 +70,7 @@ grok --version
 
 ## 2. Prepare a key
 
-Create a dedicated key on the [API Keys page](https://YOUR_DOMAIN/dashboard/keys), choosing a group that supports your model.
+Create a dedicated key on the [API Keys page](https://cdkapi.com/dashboard/keys), choosing a group that supports your model.
 
 ![CDKAPI key creation form](/img/guides/create-api-key.jpg)
 
@@ -100,7 +100,7 @@ nano ~/.grok/config.toml
 
 #### 2. Add the CDKAPI Model
 
-This example uses `grok-4.7`. Confirm in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) that your key’s group supports the model and the Responses protocol. If you choose another model, update the defaults, search model, model entry and verification commands together.
+This example uses `grok-4.7`. Confirm in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) that your key’s group supports the model and the Responses protocol. If you choose another model, update the defaults, search model, model entry and verification commands together.
 
 Paste the following configuration into `config.toml`:
 
@@ -112,7 +112,7 @@ default = "grok-4.7"
 web_search = "grok-4.7"
 
 [endpoints]
-models_base_url = "https://YOUR_DOMAIN/v1"
+models_base_url = "https://cdkapi.com/v1"
 
 [model."grok-4.7"]
 model = "grok-4.7"
@@ -178,7 +178,7 @@ These controls require `supports_reasoning_effort = true` and a model that suppo
 ## Troubleshooting
 
 - **API Key is not detected:** Use `api_key = "Enter your key"` for an inline key and replace the placeholder with your CDKAPI API key, or set `env_key = "CDKAPI_API_KEY"` and set that variable's value to your key before launching Grok Build. Keep `CDKAPI_API_KEY` unchanged as the variable name.
-- **Model or permission error:** Confirm the CDKAPI key has access to the selected model, the endpoint uses your selected route with `/v1` (such as `https://YOUR_DOMAIN/v1` for Mainland China), the model name is correct, and the key has no missing characters or surrounding whitespace.
+- **Model or permission error:** Confirm the CDKAPI key has access to the selected model, the endpoint uses your selected route with `/v1` (such as `https://cdkapi.com/v1` for Mainland China), the model name is correct, and the key has no missing characters or surrounding whitespace.
 - **`/effort` is unavailable:** Confirm `supports_reasoning_effort = true`, verify that the model supports effort controls, save the file, and restart Grok Build.
 
 ---

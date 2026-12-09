@@ -12,11 +12,11 @@ sort: 0
 
 ```bash
 # GET：参数写在查询串里
-curl "https://YOUR_DOMAIN/data/v1/PLATFORM/ENDPOINT/VERSION?param=value" \
+curl "https://cdkapi.com/data/v1/PLATFORM/ENDPOINT/VERSION?param=value" \
   -H "Authorization: Bearer sk-YOUR_KEY"
 
 # POST：参数写在 JSON 请求体里
-curl -X POST "https://YOUR_DOMAIN/data/v1/PLATFORM/ENDPOINT/VERSION" \
+curl -X POST "https://cdkapi.com/data/v1/PLATFORM/ENDPOINT/VERSION" \
   -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"url": "https://example.com/item"}'

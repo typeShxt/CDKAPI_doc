@@ -1,7 +1,7 @@
 ---
 title: "Kimi · Kimi Code Setup"
 summary: "Connect CDKAPI Kimi models to Kimi Code using CC Switch or a TOML configuration file with the Messages protocol."
-icon: moon
+icon: brands/kimi-color.svg
 sort: 6
 ---
 
@@ -51,7 +51,7 @@ Next, configure your CDKAPI model and key before starting Kimi Code.
 
 ## 2. Prepare a model and key
 
-Create a [CDKAPI API key](/en/guides/api-keys). Search for `kimi-k3.1-pro` in the [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza). The example group currently supports **Messages**, so use **Anthropic Messages** below.
+Create a [CDKAPI API key](/en/guides/api-keys). Search for `kimi-k3.1-pro` in the [Model Plaza](https://cdkapi.com/dashboard/model-plaza). The example group currently supports **Messages**, so use **Anthropic Messages** below.
 
 ![Kimi model group showing Messages support](/img/guides/kimi-model-detail.png)
 
@@ -65,7 +65,7 @@ Open **CC Switch → Kimi Code → Add provider**, search for **CDKAPI**, and en
 
 | Setting | Value |
 | --- | --- |
-| API URL | `https://YOUR_DOMAIN` |
+| API URL | `https://cdkapi.com` |
 | API format | **Anthropic Messages** |
 | Model ID | `kimi-k3.1-pro` |
 
@@ -88,7 +88,7 @@ default_model = "cdkapi/kimi-k3.1-pro"
 
 [providers.cdkapi]
 type = "anthropic"
-base_url = "https://YOUR_DOMAIN"
+base_url = "https://cdkapi.com"
 api_key = "sk-user-example"
 
 [models."cdkapi/kimi-k3.1-pro"]
@@ -108,7 +108,7 @@ Open a terminal in your project and run:
 kimi
 ```
 
-Use `/model` to select the CDKAPI Kimi model, then send `hi`. After receiving a reply, check the model and request in [CDKAPI usage analytics](https://YOUR_DOMAIN/dashboard/analytics).
+Use `/model` to select the CDKAPI Kimi model, then send `hi`. After receiving a reply, check the model and request in [CDKAPI usage analytics](https://cdkapi.com/dashboard/analytics).
 
 ![Kimi Code terminal using kimi-k3 with a successful reply to hi](/img/guides/kimi-code-chat.png)
 

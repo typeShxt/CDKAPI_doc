@@ -15,7 +15,7 @@ sort: 0
 ## Claude Code
 
 ```bash
-export ANTHROPIC_BASE_URL="https://YOUR_DOMAIN"
+export ANTHROPIC_BASE_URL="https://cdkapi.com"
 export ANTHROPIC_AUTH_TOKEN="sk-YOUR_KEY"
 claude
 ```
@@ -32,7 +32,7 @@ model_provider = "cdkapi"
 
 [model_providers.cdkapi]
 name = "CDKAPI"
-base_url = "https://YOUR_DOMAIN/v1"
+base_url = "https://cdkapi.com/v1"
 env_key = "CDKAPI_API_KEY"
 wire_api = "responses"
 ```
@@ -43,4 +43,4 @@ export CDKAPI_API_KEY="sk-YOUR_KEY"
 
 ## Cursor
 
-在设置的模型页面，开启自定义 OpenAI API Key，并把 Base URL 覆盖为 `https://YOUR_DOMAIN/v1`，再填入密钥和模型名称。
+在设置的模型页面，开启自定义 OpenAI API Key，并把 Base URL 覆盖为 `https://cdkapi.com/v1`，再填入密钥和模型名称。

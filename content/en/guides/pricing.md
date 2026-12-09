@@ -11,7 +11,7 @@ CDKAPI uses pay-as-you-go billing. Monthly subscription plans are no longer offe
 
 ## Current model prices
 
-The public [pricing page](https://YOUR_DOMAIN/pricing) shows active model base rates and token tiers. The [model catalog](https://YOUR_DOMAIN/models) lists available model identifiers and billing modes.
+The public [pricing page](https://cdkapi.com/pricing) shows active model base rates and token tiers. The [model catalog](https://cdkapi.com/models) lists available model identifiers and billing modes.
 
 | Billing item | Base unit |
 | --- | --- |
@@ -19,7 +19,7 @@ The public [pricing page](https://YOUR_DOMAIN/pricing) shows active model base r
 | Fixed image billing | USD per returned image |
 | Dynamic image billing | USD per 1,048,576 pixels of returned image area |
 
-Base rates are not a final quote. Applicable group multipliers and peak/off-peak rules affect actual charges. When a token tier applies, its rates replace the base token rates for that request. Check your selected model and group in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) before use.
+Base rates are not a final quote. Applicable group multipliers and peak/off-peak rules affect actual charges. When a token tier applies, its rates replace the base token rates for that request. Check your selected model and group in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) before use.
 
 Dynamic image billing is capped at the requested area when an explicit size is supplied. If returned dimensions cannot be read, requested-size billing applies.
 
@@ -31,7 +31,7 @@ Review request usage and charges in the console. A positive balance does not gua
 
 ## Discontinued subscriptions
 
-Previous Cube, Prism and Tesseract subscriptions are not available for purchase. For questions about an existing order, contact [support](https://YOUR_DOMAIN/cdn-cgi/l/email-protection#65161015150a171125061007000b06004b060a08) and include the order number. See the [refund policy](https://YOUR_DOMAIN/legal/refund-policy) for applicable terms.
+Previous Cube, Prism and Tesseract subscriptions are not available for purchase. For questions about an existing order, contact [support](https://cdkapi.com/cdn-cgi/l/email-protection#65161015150a171125061007000b06004b060a08) and include the order number. See the [refund policy](https://cdkapi.com/legal/refund-policy) for applicable terms.
 
 ## Referral rewards
 
@@ -70,7 +70,7 @@ An explicit requested size caps the billable returned area. If returned dimensio
 
 ## Reconcile a charge
 
-1. In [Usage](https://YOUR_DOMAIN/dashboard/analytics), choose the request's time range and filter by model and key.
+1. In [Usage](https://cdkapi.com/dashboard/analytics), choose the request's time range and filter by model and key.
 2. Inspect cost details for input, output, cache or image usage.
 3. Check the key's group at the time and the applicable tier and time rules.
 4. Separate recharge transactions in [Wallet](/en/guides/wallet) from request charges in [Usage logs](/en/guides/usage).

@@ -15,27 +15,31 @@ CDKAPI 是连接 AI 工具与多家模型的统一 API 网关。无论是编程�
 
 ## 平台能力，一目了然
 
+::: cards
 - [用量统计](/zh/guides/usage)：调用了什么模型、用了多少 Token、花了多少钱，按时间查看用量与费用明细。
 - [密钥管理](/zh/guides/api-keys)：为不同工具和项目创建独立 Key，选择模型分组、设置额度并管理启用状态。
 - [在线充值](/zh/guides/wallet)：按需补充账户余额，在控制台完成充值、查询交易记录与到账情况。
 - [企业级 Cloudflare 网关](/zh/guides/endpoints)：通过统一 API 入口连接业务系统、AI 应用与 Agent 工作流，集中管理模型接入。
 - [多模型接入](/zh/guides/models)：在模型广场对比厂商、协议、价格与可用状态，为不同任务选择合适的模型。
 - [在线 Playground](/zh/guides/playground)：无需安装客户端，在网页中对话、生成和编辑图片，快速体验模型能力。
+:::
 
 ## 第一次来 从这里开始
 
 不懂 API、不会用终端也没关系。先选一条适合自己的路线，不需要一次学完所有工具。
 
+::: cards
 - [零基础入门（推荐）](/zh/start/beginner)：不用安装软件，从注册、认识费用到在网页里收到第一条 AI 回复。
 - [我已有接入经验](/zh/start/quick-start)：快速完成账户和密钥准备，直接进入客户端配置。
 - [第一次使用终端](/zh/start/terminal)：认识命令行，练习输入命令，再开始安装编程工具。
 - [遇到问题了](/zh/faq/general)：检查密钥、额度和连接问题，找到下一步该做什么。
+:::
 
 ## CDKAPI 可以做什么
 
-你可以在 Claude Code、Codex、Gemini CLI 等兼容客户端中使用 CDKAPI，也可以按对应 API 协议接入自己的应用和 Agent 工作流。平台按实际使用量计费，当前模型、基础价格与可用状态可在[官网](https://YOUR_DOMAIN/models?view=pricing)和[控制台](https://YOUR_DOMAIN/dashboard)查看。
+你可以在 Claude Code、Codex、Gemini CLI 等兼容客户端中使用 CDKAPI，也可以按对应 API 协议接入自己的应用和 Agent 工作流。平台按实际使用量计费，当前模型、基础价格与可用状态可在[官网](https://cdkapi.com/models?view=pricing)和[控制台](https://cdkapi.com/dashboard)查看。
 
-服务面向[支持的国家和地区](https://YOUR_DOMAIN/legal/supported-regions)。模型可用性和适用分组价格可能变化，请在调用前核对模型广场中的所选分组。
+服务面向[支持的国家和地区](https://cdkapi.com/legal/supported-regions)。模型可用性和适用分组价格可能变化，请在调用前核对模型广场中的所选分组。
 
 ![CDKAPI 模型广场的厂商筛选、模型卡片、价格与可用状态](/img/guides/platform-model-plaza.png)
 
@@ -45,9 +49,11 @@ CDKAPI 是连接 AI 工具与多家模型的统一 API 网关。无论是编程�
 
 最常用的三个命令行工具：
 
+::: cards
 - [Claude Code](/zh/cli/claude-code)：Anthropic 官方命令行工具
 - [Codex](/zh/cli/codex)：OpenAI 官方命令行工具
 - [Gemini CLI](/zh/cli/gemini-cli)：Google 官方命令行工具
+:::
 
 此外还有这些接入方式，每篇都给出完整的配置步骤和验证方法：
 

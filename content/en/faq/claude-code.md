@@ -1,7 +1,7 @@
 ---
 title: "Claude Code"
 summary: "Diagnose Claude Code connection timeouts, 401 authentication failures, unavailable models and environment variables that never take effect, plus billing."
-icon: bug
+icon: brands/claude-color.svg
 sort: 1
 ---
 
@@ -14,7 +14,7 @@ For help, choose a channel under [pre-sales and after-sales support](/en/faq/gen
 ::: info
 ##### Base URL and routes
 
-The examples use the API endpoint `https://YOUR_DOMAIN`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://cdkapi.com`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -62,7 +62,7 @@ Use the `claude -c` command to resume the most recent conversation session and c
 ::: details What to do if API Key is invalid?
 1. Confirm API Key is copied correctly without extra spaces
 2. Confirm API Key has not expired, check key status in CDKAPI console
-3. Confirm `ANTHROPIC_BASE_URL` matches the root URL of your selected route, such as `https://YOUR_DOMAIN` for Mainland China
+3. Confirm `ANTHROPIC_BASE_URL` matches the root URL of your selected route, such as `https://cdkapi.com` for Mainland China
 :::
 
 ---
@@ -71,7 +71,7 @@ Use the `claude -c` command to resume the most recent conversation session and c
 
 ::: details What to do about connection timeout or network error?
 1. Check if network connection is normal
-2. Confirm `ANTHROPIC_BASE_URL` matches the root URL of your selected route, such as `https://YOUR_DOMAIN` for Mainland China
+2. Confirm `ANTHROPIC_BASE_URL` matches the root URL of your selected route, such as `https://cdkapi.com` for Mainland China
 3. If using a proxy, ensure proxy configuration is correct
 4. Try turning off VPN or proxy and retry
 :::

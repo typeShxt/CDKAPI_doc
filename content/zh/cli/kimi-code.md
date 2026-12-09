@@ -1,7 +1,7 @@
 ---
 title: "Kimi · Kimi Code 配置"
 summary: "通过 CC Switch 或配置文件，把 CDKAPI 的 Kimi 模型接入 Kimi Code，选择 Messages 协议并开始编程。"
-icon: moon
+icon: brands/kimi-color.svg
 sort: 6
 ---
 
@@ -51,7 +51,7 @@ kimi --version
 
 ## 2. 准备模型与密钥
 
-创建 [CDKAPI API Key](/zh/guides/api-keys)，在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)搜索 `kimi-k3.1-pro`。当前示例分组支持 **Messages**，因此下面使用 **Anthropic Messages** 接口。
+创建 [CDKAPI API Key](/zh/guides/api-keys)，在[模型广场](https://cdkapi.com/dashboard/model-plaza)搜索 `kimi-k3.1-pro`。当前示例分组支持 **Messages**，因此下面使用 **Anthropic Messages** 接口。
 
 ![Kimi 模型的分组与 Messages 接口标识](/img/guides/kimi-model-detail.png)
 
@@ -65,7 +65,7 @@ kimi --version
 
 | 设置 | 填写内容 |
 | --- | --- |
-| API 地址 | `https://YOUR_DOMAIN` |
+| API 地址 | `https://cdkapi.com` |
 | 接口格式 | **Anthropic Messages** |
 | 模型 ID | `kimi-k3.1-pro` |
 
@@ -88,7 +88,7 @@ default_model = "cdkapi/kimi-k3.1-pro"
 
 [providers.cdkapi]
 type = "anthropic"
-base_url = "https://YOUR_DOMAIN"
+base_url = "https://cdkapi.com"
 api_key = "sk-user-example"
 
 [models."cdkapi/kimi-k3.1-pro"]
@@ -108,7 +108,7 @@ capabilities = ["tool_use"]
 kimi
 ```
 
-使用 `/model` 确认选中 CDKAPI 的 Kimi 模型，输入 `hi`。收到回复后，可在 [CDKAPI 使用分析](https://YOUR_DOMAIN/dashboard/analytics)核对模型与请求记录。
+使用 `/model` 确认选中 CDKAPI 的 Kimi 模型，输入 `hi`。收到回复后，可在 [CDKAPI 使用分析](https://cdkapi.com/dashboard/analytics)核对模型与请求记录。
 
 ![Kimi Code 终端显示 kimi-k3 模型，发送 hi 后收到正常回复](/img/guides/kimi-code-chat.png)
 

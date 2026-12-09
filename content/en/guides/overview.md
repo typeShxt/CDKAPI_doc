@@ -1,7 +1,7 @@
 ---
 title: "Overview"
 summary: "The whole CDKAPI dashboard: sign-up, wallet credit, API keys and groups, model and endpoint choice, the Playground, usage lookups, invoices and tickets."
-icon: layout-dashboard
+icon: book-open
 sort: 0
 ---
 

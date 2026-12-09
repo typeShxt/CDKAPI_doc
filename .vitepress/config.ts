@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig, type DefaultTheme } from 'vitepress'
+import { cardsPlugin } from './cards'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -31,17 +32,18 @@ const fallbackSettings: Record<string, LocaleSettings> = {
 }
 const settings = readGenerated<{ locales: Record<string, LocaleSettings> }>('site.json', { locales: fallbackSettings }).locales
 const sidebar = readGenerated<Record<string, SidebarItem[]>>('sidebar.json', {})
+const cardIcons = readGenerated<Record<string, string>>('icons.json', {})
 
 // Top-right header links. Categories live in the sidebar, not the navbar.
 const utilityNav: Record<string, NavItem[]> = {
   zh: [
     { text: '社群', link: '#' },
-    { text: '官网', link: '#' },
+    { text: '官网', link: 'https://cdkapi.com' },
     { text: '状态', link: '#' },
   ],
   en: [
     { text: 'Community', link: '#' },
-    { text: 'Website', link: '#' },
+    { text: 'Website', link: 'https://cdkapi.com' },
     { text: 'Status', link: '#' },
   ],
 }
@@ -65,6 +67,7 @@ export default defineConfig({
     lineNumbers: false,
     config: (md) => {
       md.set({ html: false })
+      md.use(cardsPlugin, cardIcons)
     },
   },
   // Dev server port. Override with `PORT=xxxx bun run dev`. Default avoids Vite's 5173.

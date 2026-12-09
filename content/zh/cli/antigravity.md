@@ -1,7 +1,7 @@
 ---
 title: "Antigravity CLI 安装配置"
 summary: "安装 agy，在 config.json 配置 CDKAPI Gemini 原生网关与模型，检查模型列表并完成首次对话。"
-icon: orbit
+icon: brands/antigravity.png
 sort: 5
 ---
 
@@ -40,7 +40,7 @@ agy --version
 
 ## 2. 准备 CDKAPI Key
 
-在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)确认所需 Gemini 模型支持原生协议，再创建对应分组的 [API Key](/zh/guides/api-keys)。不要照搬其他平台的分组名称。
+在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认所需 Gemini 模型支持原生协议，再创建对应分组的 [API Key](/zh/guides/api-keys)。不要照搬其他平台的分组名称。
 
 ## 3. 配置网关与模型
 
@@ -55,13 +55,13 @@ agy --version
 | 配置项 | 填写内容 |
 | --- | --- |
 | 名称 | `CDKAPI` |
-| API 地址 | `https://YOUR_DOMAIN` |
+| API 地址 | `https://cdkapi.com` |
 | API Key | 你的 CDKAPI Key，例如 `sk-user-替换为你的密钥` |
 | 协议 | **Gemini 原生（genai）** |
 
 地址填根地址，不加 `/v1` 或 `/v1beta`。
 
-![CC Switch 的 CDKAPI 配置表单：API Key 已隐藏，请求地址为 YOUR_DOMAIN，协议为 Gemini 原生](/img/guides/antigravity-ccswitch-form.png)
+![CC Switch 的 CDKAPI 配置表单：API Key 已隐藏，请求地址为 cdkapi.com，协议为 Gemini 原生](/img/guides/antigravity-ccswitch-form.png)
 
 *填写自己的 Key、CDKAPI 请求地址，并选择 Gemini 原生（genai）。*
 
@@ -107,7 +107,7 @@ macOS / Linux：`~/.gemini/config/config.json`
 {
   "gateway": {
     "enabled": true,
-    "url": "https://YOUR_DOMAIN",
+    "url": "https://cdkapi.com",
     "wireProtocol": "genai",
     "apiKey": "sk-user-替换为你的密钥",
     "customHeaders": {
@@ -128,7 +128,7 @@ macOS / Linux：`~/.gemini/config/config.json`
 }
 ```
 
-- **地址**：填 `https://YOUR_DOMAIN` 根地址，不加 `/v1` 或 `/v1beta`。Cloudflare 企业版线路可用 `https://YOUR_DOMAIN`。
+- **地址**：填 `https://cdkapi.com` 根地址，不加 `/v1` 或 `/v1beta`。Cloudflare 企业版线路可用 `https://cdkapi.com`。
 - **协议**：Gemini 原生格式使用 `genai`，`enabled` 保持 `true`。
 - **模型**：本例为 `gemini-4-carbon`；更换时同时调整 `defaultModelId` 和 `list` 中的 `modelId`，上下文与输出上限按模型信息填写。
 

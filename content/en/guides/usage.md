@@ -7,7 +7,7 @@ sort: 8
 
 # Usage and troubleshooting
 
-Have the approximate request time, model and key name ready. Open [Usage Logs](https://YOUR_DOMAIN/dashboard/analytics?tab=logs) after a reply or when investigating an error.
+Have the approximate request time, model and key name ready. Open [Usage Logs](https://cdkapi.com/dashboard/analytics?tab=logs) after a reply or when investigating an error.
 
 ## Find a request
 
@@ -44,7 +44,7 @@ Non-success status codes may appear beside model information. Interpret them alo
 Send a `GET` request with an existing API key. Replace `sk-user-example` with your complete key. `Authorization` accepts the key directly or `Bearer sk-user-example`.
 
 ```bash
-curl "https://YOUR_DOMAIN/api/v1/user/subscription-info" \
+curl "https://cdkapi.com/api/v1/user/subscription-info" \
   -H "Authorization: sk-user-example" \
   -H "Accept: application/json"
 ```
@@ -66,7 +66,7 @@ Clients supporting the `request` / `extractor` format can use this script. Repla
 ```
 ({
   request: {
-    url: "https://YOUR_DOMAIN/api/v1/user/subscription-info",
+    url: "https://cdkapi.com/api/v1/user/subscription-info",
     method: "GET",
     headers: {
       Accept: "application/json",
@@ -109,14 +109,14 @@ Distinguish one request's cost, the selected date range's total and account bala
 | 401 / Invalid API Key | Incomplete copying, spaces, disabled or deleted credentials | Update the client key and send one short test request. |
 | Missing model or unsupported protocol | Model identifier, key group and client protocol | Match them using [Models and groups](/en/guides/models). |
 | 429 / Too many requests | Concurrency and automatic retries | Reduce concurrency and wait as instructed; contact support if persistent. |
-| Timeout, connection failure or 5xx | Network, API address and [Service Status](https://YOUR_DOMAIN/dashboard/service-status) | Check the address and path against the client guide; record the time and avoid endless retries. |
+| Timeout, connection failure or 5xx | Network, API address and [Service Status](https://cdkapi.com/dashboard/service-status) | Check the address and path against the client guide; record the time and avoid endless retries. |
 | Reply received but no log yet | Date range, key filter and refresh | Check again later; provide the request time if it remains missing. |
 
 Read the returned error text: the same status code can have several causes.
 
 ## Submit a useful support ticket
 
-Open [Tickets](https://YOUR_DOMAIN/dashboard/tickets) and include:
+Open [Tickets](https://cdkapi.com/dashboard/tickets) and include:
 
 - Time and timezone, client name and version.
 - Model, group, and a key name or redacted identifier.

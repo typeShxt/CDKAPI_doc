@@ -38,9 +38,9 @@ Playground model requests also consume account credits. Creating an account or k
 
 ## Step 1 register and open the dashboard
 
-1. Open the [registration page](https://YOUR_DOMAIN/auth/register). If you already have an account, [sign in](https://YOUR_DOMAIN/auth/login).
+1. Open the [registration page](https://cdkapi.com/auth/register). If you already have an account, [sign in](https://cdkapi.com/auth/login).
 2. Use email or one of the providers shown on the page. Follow the verification, invitation-code and policy prompts. The [quick start](/en/start/quick-start) explains the registration fields.
-3. After signing in, open the [dashboard](https://YOUR_DOMAIN/dashboard).
+3. After signing in, open the [dashboard](https://cdkapi.com/dashboard).
 
 **You are ready when:** you can see the dashboard menu and open Wallet Management. If you still see a sign-in page, finish signing in before continuing.
 
@@ -50,7 +50,7 @@ Playground model requests also consume account credits. Creating an account or k
 
 ## Step 2 check your credits
 
-Open [Wallet Management](https://YOUR_DOMAIN/dashboard/subscription) and check your available account credits. If you need more, select **Recharge** on the wallet page. Review the payment amount, credits to be received and payment method before proceeding.
+Open [Wallet Management](https://cdkapi.com/dashboard/subscription) and check your available account credits. If you need more, select **Recharge** on the wallet page. Review the payment amount, credits to be received and payment method before proceeding.
 
 **You are ready when:** the wallet shows available credits and Playground no longer reports insufficient balance. If a payment has not appeared yet, check the order status or contact support before making another payment.
 
@@ -60,9 +60,9 @@ Open [Wallet Management](https://YOUR_DOMAIN/dashboard/subscription) and check y
 
 ## Step 3 choose a model and group
 
-1. Open [Playground](https://YOUR_DOMAIN/dashboard/playground) and select **Chat**. Start with a text conversation.
+1. Open [Playground](https://cdkapi.com/dashboard/playground) and select **Chat**. Start with a text conversation.
 2. Select **Select a model**, then choose an available text model and its group. You do not need to copy a model name from someone else's example.
-3. Check the model and group's rates and availability. Open [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) if you want to compare options.
+3. Check the model and group's rates and availability. Open [Model Plaza](https://cdkapi.com/dashboard/model-plaza) if you want to compare options.
 
 **You are ready when:** your chosen model and group appear in the chat. If the list is empty or the model is unavailable, read the page's message and select an available model or group.
 
@@ -76,7 +76,7 @@ The page asks for a key compatible with your model and group. If you do not have
 
 **You are ready when:** the chat has a usable key selected and no longer asks you to create or select one. Your browser handles the credential; you do not need to copy a secret or enter a Base URL here.
 
-If key creation reports insufficient balance, return to step 2. If there is no matching key, check whether you changed the model or group. You can also inspect a key's group and quota in [API Keys](https://YOUR_DOMAIN/dashboard/keys).
+If key creation reports insufficient balance, return to step 2. If there is no matching key, check whether you changed the model or group. You can also inspect a key's group and quota in [API Keys](https://cdkapi.com/dashboard/keys).
 
 ::: tip
 ##### When you connect another tool later
@@ -98,7 +98,7 @@ hi
 
 Wait for the reply to finish before sending again. If an error appears, note its message and use the checks below.
 
-**Success looks like:** a normal AI text reply with its actual cost available to view. Then open [Usage Analytics logs](https://YOUR_DOMAIN/dashboard/analytics?tab=logs) to check the model, time, usage and cost of the request. If the record has not appeared yet, refresh a little later.
+**Success looks like:** a normal AI text reply with its actual cost available to view. Then open [Usage Analytics logs](https://cdkapi.com/dashboard/analytics?tab=logs) to check the model, time, usage and cost of the request. If the record has not appeared yet, refresh a little later.
 
 You have now completed the full flow: account → model and group → key → chat → usage record.
 
@@ -117,14 +117,16 @@ You have now completed the full flow: account → model and group → key → ch
 | 429 or too many requests | Stop repeated retries and try again later. If it continues, record the time, model and group for support. |
 | Connection failure or no normal reply | Note the error, check your connection and service status. In an external client, also check the endpoint and protocol against its setup guide. |
 
-For help, open [Support Tickets](https://YOUR_DOMAIN/dashboard/tickets) or visit the [FAQ and support channels](/en/faq/general). Include the step that failed, time, model, group and error message. Hide full API keys, passwords, verification codes and private conversation content in screenshots.
+For help, open [Support Tickets](https://cdkapi.com/dashboard/tickets) or visit the [FAQ and support channels](/en/faq/general). Include the step that failed, time, model, group and error message. Hide full API keys, passwords, verification codes and private conversation content in screenshots.
 
 ## What to learn next
 
+::: cards
 - [Terminal basics](/en/start/terminal)：Prepare for a coding tool: open a terminal, enter commands and understand file paths.
 - [Claude Code setup](/en/cli/claude-code)：With your account and key ready, follow the steps for your operating system.
 - [Codex setup](/en/cli/codex)：Connect Codex to CDKAPI and verify the client connection.
 - [Gemini CLI setup](/en/cli/gemini-cli)：Install the tool, configure a key and verify your first request.
+:::
 
 To understand charges and service addresses first, read [pricing](/en/guides/pricing) and [endpoints](/en/guides/endpoints).
 

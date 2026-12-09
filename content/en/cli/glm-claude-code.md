@@ -1,7 +1,7 @@
 ---
 title: "GLM · Claude Code Setup"
 summary: "Use CDKAPI GLM models in Claude Code with CC Switch or settings.json, Messages protocol and model-role mappings."
-icon: brain
+icon: brands/glm-color.svg
 sort: 4
 ---
 
@@ -31,7 +31,7 @@ Open **CC Switch → Claude Code → Add provider → Custom**. Name it `CDKAPI 
 
 ![Adding CDKAPI GLM with a key and endpoint in CC Switch](/img/guides/glm-ccs-endpoint.jpg)
 
-*Use https://YOUR_DOMAIN without /v1.*
+*Use https://cdkapi.com without /v1.*
 
 Expand advanced settings and check the following. Click **Fetch model list** to select `glm-5.3`; when adding it manually, copy the full ID from the Model Plaza.
 
@@ -56,7 +56,7 @@ Create or open `~/.claude/settings.json` (`%USERPROFILE%\.claude\settings.json` 
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "ANTHROPIC_MODEL": "glm-5.3",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-5.3",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-5.3",
@@ -74,7 +74,7 @@ Open a terminal in your project and run:
 claude
 ```
 
-Select the model with `/model glm-5.3`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://YOUR_DOMAIN/dashboard/analytics).
+Select the model with `/model glm-5.3`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://cdkapi.com/dashboard/analytics).
 
 ![Claude Code successfully replies to hi after switching to glm-5.3](/img/guides/glm-claude-code-chat.png)
 

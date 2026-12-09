@@ -1,7 +1,7 @@
 ---
 title: "General"
 summary: "Common CDKAPI questions by topic: API keys and groups, recharging and pay-as-you-go billing, request errors, client setup for Claude Code and Codex."
-icon: info
+icon: circle-help
 sort: 0
 ---
 
@@ -14,7 +14,7 @@ For questions or help, choose a channel under [pre-sales and after-sales support
 ::: info
 ##### Base URL and routes
 
-The examples use the API endpoint `https://YOUR_DOMAIN`. Codex requires `/v1` after the selected endpoint; Claude Code and Gemini CLI use the root URL. For clients that append paths automatically, such as Cherry Studio, follow their dedicated guide. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://cdkapi.com`. Codex requires `/v1` after the selected endpoint; Claude Code and Gemini CLI use the root URL. For clients that append paths automatically, such as Cherry Studio, follow their dedicated guide. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -22,7 +22,7 @@ The examples use the API endpoint `https://YOUR_DOMAIN`. Codex requires `/v1` af
 ## API Key Related
 
 ::: details What to do if I lost my API key?
-Open [API Keys](https://YOUR_DOMAIN/dashboard/keys) and use the copy button on the matching card. If you suspect exposure, disable the old key immediately, create a replacement, update clients and inspect unusual usage. Delete the old key after migration. See [API key management](/en/guides/api-keys).
+Open [API Keys](https://cdkapi.com/dashboard/keys) and use the copy button on the matching card. If you suspect exposure, disable the old key immediately, create a replacement, update clients and inspect unusual usage. Delete the old key after migration. See [API key management](/en/guides/api-keys).
 :::
 
 ::: details How to set key permissions and limits?
@@ -38,15 +38,15 @@ CDKAPI supports creating multiple API keys. It's recommended to create independe
 ## Billing and Payment
 
 ::: details How to recharge or purchase credits?
-Open [Wallet](https://YOUR_DOMAIN/dashboard/subscription), select an amount and review the payment method and amount at checkout. Check your balance and transaction records afterward. See [Wallet and balance](/en/guides/wallet).
+Open [Wallet](https://cdkapi.com/dashboard/subscription), select an amount and review the payment method and amount at checkout. Check your balance and transaction records afterward. See [Wallet and balance](/en/guides/wallet).
 :::
 
 ::: details Does CDKAPI offer subscriptions?
-CDKAPI uses pay-as-you-go billing and does not offer monthly subscriptions. Recharge your balance as needed and review the [current rates](https://YOUR_DOMAIN/pricing).
+CDKAPI uses pay-as-you-go billing and does not offer monthly subscriptions. Recharge your balance as needed and review the [current rates](https://cdkapi.com/pricing).
 :::
 
 ::: details How to view consumption records?
-Open [Usage](https://YOUR_DOMAIN/dashboard/analytics) for request logs and charges. Recharge transactions are in Wallet. See [Usage and troubleshooting](/en/guides/usage).
+Open [Usage](https://cdkapi.com/dashboard/analytics) for request logs and charges. Recharge transactions are in Wallet. See [Usage and troubleshooting](/en/guides/usage).
 :::
 
 ::: details How do referral rewards work?
@@ -86,11 +86,11 @@ Use the protocol and Base URL documented for your selected client and model, tog
 :::
 
 ::: details Which models are supported?
-See the public [model catalog](https://YOUR_DOMAIN/models) for active model identifiers and the [pricing page](https://YOUR_DOMAIN/pricing) for base rates. Confirm group access and regional availability in Model Plaza before use.
+See the public [model catalog](https://cdkapi.com/models) for active model identifiers and the [pricing page](https://cdkapi.com/pricing) for base rates. Confirm group access and regional availability in Model Plaza before use.
 :::
 
 ::: details How to view API call logs?
-Open the logs section in [Usage](https://YOUR_DOMAIN/dashboard/analytics), filter by time, key or model, and inspect:
+Open the logs section in [Usage](https://cdkapi.com/dashboard/analytics), filter by time, key or model, and inspect:
 
 - Request time
 - Model used

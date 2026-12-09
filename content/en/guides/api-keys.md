@@ -11,7 +11,7 @@ Prepare your [account credit](/en/guides/wallet) and choose a [model and group](
 
 ## Create a key
 
-1. Open [API Keys](https://YOUR_DOMAIN/dashboard/keys) and click Create Key.
+1. Open [API Keys](https://cdkapi.com/dashboard/keys) and click Create Key.
 2. Give it a recognizable name such as `my-editor`. Separate clients can use separate keys.
 3. Check the quota setting. The current form defaults to Unlimited; uncheck it and enter a ceiling if you want a key spending limit.
 4. Search for a model or group, read its protocol, client restrictions, usage conditions and cost, then select one group.

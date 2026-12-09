@@ -11,7 +11,7 @@ CDKAPI 按模型实际使用量计费，目前不提供月度订阅套餐。
 
 ## 当前模型价格
 
-公开[定价页](https://YOUR_DOMAIN/pricing)展示已启用模型的基础单价与 token 阶梯。[模型目录](https://YOUR_DOMAIN/models)列出模型标识及计费模式。
+公开[定价页](https://cdkapi.com/pricing)展示已启用模型的基础单价与 token 阶梯。[模型目录](https://cdkapi.com/models)列出模型标识及计费模式。
 
 | 计费项目 | 基础单位 |
 | --- | --- |
@@ -19,7 +19,7 @@ CDKAPI 按模型实际使用量计费，目前不提供月度订阅套餐。
 | 固定图片计费 | 美元 / 返回图片 |
 | 动态图片计费 | 美元 / 返回图片面积中的 1,048,576 像素 |
 
-基础单价不等于最终扣费。适用分组倍率和峰谷规则会影响实际费用；命中 token 阶梯时，该请求使用对应阶梯的单价。调用前请在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)核对所选模型与分组。
+基础单价不等于最终扣费。适用分组倍率和峰谷规则会影响实际费用；命中 token 阶梯时，该请求使用对应阶梯的单价。调用前请在[模型广场](https://cdkapi.com/dashboard/model-plaza)核对所选模型与分组。
 
 动态图片计费在明确指定尺寸时以请求面积为上限；无法读取返回图片尺寸时，按请求尺寸计费。
 
@@ -31,7 +31,7 @@ CDKAPI 按模型实际使用量计费，目前不提供月度订阅套餐。
 
 ## 已下架的订阅
 
-历史 Cube、Prism、Tesseract 订阅不再开放购买。如需处理已有订单，请向[客服](https://YOUR_DOMAIN/cdn-cgi/l/email-protection#54272124243b262014372136313a37317a373b39)提供订单号，并查看[退款政策](https://YOUR_DOMAIN/legal/refund-policy)中的适用条款。
+历史 Cube、Prism、Tesseract 订阅不再开放购买。如需处理已有订单，请向[客服](https://cdkapi.com/cdn-cgi/l/email-protection#54272124243b262014372136313a37317a373b39)提供订单号，并查看[退款政策](https://cdkapi.com/legal/refund-policy)中的适用条款。
 
 ## 邀请返佣 {#邀请返佣}
 
@@ -70,7 +70,7 @@ CDKAPI 按模型实际使用量计费，目前不提供月度订阅套餐。
 
 ## 对账步骤
 
-1. 到[用量页面](https://YOUR_DOMAIN/dashboard/analytics)选择请求时间范围，按模型和密钥定位请求。
+1. 到[用量页面](https://cdkapi.com/dashboard/analytics)选择请求时间范围，按模型和密钥定位请求。
 2. 查看费用详情，核对输入、输出、缓存或图片用量。
 3. 核对该密钥当时使用的分组，以及适用的阶梯与时段规则。
 4. 区分充值交易和调用扣费：充值记录在[钱包](/zh/guides/wallet)，请求费用在[用量日志](/zh/guides/usage)。

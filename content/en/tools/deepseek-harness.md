@@ -1,7 +1,7 @@
 ---
 title: "DeepSeek Harness · Codex Setup"
 summary: "Use CDKAPI Codex models in DSH through a custom model API or CC Switch, with OpenAI Responses and model-list fetching."
-icon: workflow
+icon: brands/deepseek-color.svg
 sort: 2
 ---
 
@@ -21,7 +21,7 @@ sort: 2
 
 ## 1. Prepare the app and key
 
-Open DeepSeek Harness and prepare a [CDKAPI API key](/en/guides/api-keys). Search for `gpt-6.1-sol` in the [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) and check that your key permits a group supporting **Responses**. Choose either setup method below.
+Open DeepSeek Harness and prepare a [CDKAPI API key](/en/guides/api-keys). Search for `gpt-6.1-sol` in the [Model Plaza](https://cdkapi.com/dashboard/model-plaza) and check that your key permits a group supporting **Responses**. Choose either setup method below.
 
 ## Option 1: Configure inside Harness
 
@@ -33,7 +33,7 @@ Open **Account menu → Settings → Models → Add model provider → Custom mo
 | --- | --- |
 | Provider ID | `cdkapi-example`, or another unused lowercase identifier |
 | Display name | `CDKAPI` |
-| API URL | `https://YOUR_DOMAIN/v1` |
+| API URL | `https://cdkapi.com/v1` |
 | API protocol | **OpenAI Responses** |
 | API key | Your key; `sk-user-example` is a non-working placeholder |
 
@@ -65,7 +65,7 @@ Click **Fetch model list**, select `gpt-6.1-sol` or another available Codex mode
 
 ## 4. Choose a model and start chatting
 
-Create a session, open the model picker below the prompt, and select `gpt-6.1-sol` under **CDKAPI**. Send `hi` and wait for a reply. Check the matching request in [Usage analytics](https://YOUR_DOMAIN/dashboard/analytics).
+Create a session, open the model picker below the prompt, and select `gpt-6.1-sol` under **CDKAPI**. Send `hi` and wait for a reply. Check the matching request in [Usage analytics](https://cdkapi.com/dashboard/analytics).
 
 ![DeepSeek Harness running CDKAPI gpt-6.1-sol with a successful reply to hi](/img/guides/harness-codex-chat.png)
 
@@ -77,5 +77,5 @@ Create a session, open the model picker below the prompt, and select `gpt-6.1-so
 | --- | --- |
 | CDKAPI missing from model picker | Confirm the provider has models and appears under Added in CC Switch |
 | 404 | Check protocol and URL; Codex models use Responses with a /v1 endpoint |
-| Model fetching fails | Check key and endpoint; confirm an available ID in the [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) |
+| Model fetching fails | Check key and endpoint; confirm an available ID in the [Model Plaza](https://cdkapi.com/dashboard/model-plaza) |
 | 401 or model access denied | Check key status, group and model availability |

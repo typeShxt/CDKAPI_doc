@@ -1,7 +1,7 @@
 ---
 title: "Magpie 使用"
 summary: "接入 CDKAPI，使用 Claude Code 与 Codex；图解跨客户端选模型、路由组备用、用量统计和本地脱敏。"
-icon: feather
+icon: brands/magpie.png
 sort: 0
 ---
 
@@ -69,10 +69,10 @@ curl -fsSL https://usemagpie.ai/install.sh | sh
 | --- | --- |
 | 名称 | `CDKAPI` |
 | 协议 | **OpenAI Responses** |
-| Base URL | `https://YOUR_DOMAIN/v1` |
+| Base URL | `https://cdkapi.com/v1` |
 | API Key | 自己的 CDKAPI 密钥，例如 `sk-user-替换为你的密钥` |
 
-Responses 地址填写到 `/v1`。需要 Cloudflare 企业版线路时，将域名换成 `YOUR_DOMAIN`。详见[线路说明](/zh/guides/endpoints)。
+Responses 地址填写到 `/v1`。需要 Cloudflare 企业版线路时，将域名换成 `cdkapi.com`。详见[线路说明](/zh/guides/endpoints)。
 
 ## 3. 获取模型并选择 Responses
 
@@ -120,7 +120,7 @@ codex
 | --- | --- |
 | 名称 | `CDKAPI-Claude` |
 | 协议 | **Anthropic 兼容（Messages）** |
-| Base URL | `https://YOUR_DOMAIN` |
+| Base URL | `https://cdkapi.com` |
 | API Key | 对应 Claude 分组的密钥，例如 `sk-user-替换为你的密钥` |
 
 进入 **Agent → Claude Code**，选择 CDKAPI-Claude 下的模型。显示“已接入”后，新开终端运行 `claude`，输入 `hi`。

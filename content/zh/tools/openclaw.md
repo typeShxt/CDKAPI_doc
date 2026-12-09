@@ -1,7 +1,7 @@
 ---
 title: "OpenClaw 配置"
 summary: "安装 OpenClaw 并接入 CDKAPI：创建 Telegram Bot、获取 CDKAPI API Key、写入模型与 Base URL 配置，完成 Bot 配对并跑通第一条消息。"
-icon: hand
+icon: brands/openclaw-color.svg
 sort: 4
 ---
 
@@ -29,7 +29,7 @@ sort: 4
 ::: info
 ##### Base URL 与线路
 
-本文统一使用 API 地址 `https://YOUR_DOMAIN`。OpenAI 兼容客户端（如 Codex）的 Base URL 需要在所选端点后加 `/v1`；Claude Code、Gemini CLI 使用根地址。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
+本文统一使用 API 地址 `https://cdkapi.com`。OpenAI 兼容客户端（如 Codex）的 Base URL 需要在所选端点后加 `/v1`；Claude Code、Gemini CLI 使用根地址。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
 
 ---
@@ -106,7 +106,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 
 ## 三、获取 CDKAPI API Key
 
-在 [API Key 页](https://YOUR_DOMAIN/dashboard/keys)创建 Key，选择 **非 Max 分组**，复制密钥用于下一步。
+在 [API Key 页](https://cdkapi.com/dashboard/keys)创建 Key，选择 **非 Max 分组**，复制密钥用于下一步。
 
 ![创建 CDKAPI 密钥](/img/guides/create-api-key.jpg)
 
@@ -119,7 +119,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 ::: info
 ##### 先确认模型和分组
 
-下方示例使用 `claude-opus-5-5` 和 `gpt-6.1-sol`，已于 **2026-11-02** 核对[公开模型目录](https://YOUR_DOMAIN/models)。实际使用前，请在登录后的[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)确认模型、密钥所属分组和接入协议匹配：Claude 使用 `anthropic-messages`，GPT 使用 `openai-responses`。这些示例不保证对所有密钥开放。
+下方示例使用 `claude-opus-5-5` 和 `gpt-6.1-sol`，已于 **2026-11-02** 核对[公开模型目录](https://cdkapi.com/models)。实际使用前，请在登录后的[模型广场](https://cdkapi.com/dashboard/model-plaza)确认模型、密钥所属分组和接入协议匹配：Claude 使用 `anthropic-messages`，GPT 使用 `openai-responses`。这些示例不保证对所有密钥开放。
 :::
 
 ```json
@@ -128,7 +128,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
     "mode": "merge",
     "providers": {
       "cdkapi": {
-        "baseUrl": "https://YOUR_DOMAIN",
+        "baseUrl": "https://cdkapi.com",
         "apiKey": "sk-user-替换成你自己的-key",
         "api": "anthropic-messages",
         "models": [
@@ -152,7 +152,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
         ]
       },
       "cdkapi-codex": {
-        "baseUrl": "https://YOUR_DOMAIN/v1",
+        "baseUrl": "https://cdkapi.com/v1",
         "apiKey": "sk-user-替换成你自己的-key",
         "api": "openai-responses",
         "models": [

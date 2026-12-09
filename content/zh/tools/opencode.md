@@ -1,7 +1,7 @@
 ---
 title: "OpenCode CLI 安装配置"
 summary: "安装 OpenCode V2 并接入 CDKAPI：配置服务商、API Key 与模型名两种方式任选其一，启动后发送第一条消息验证，并排查常见报错。"
-icon: braces
+icon: brands/opencode-app.png
 sort: 1
 ---
 
@@ -54,7 +54,7 @@ macOS 可在 Finder 按 `Command + Shift + G`，输入 `~/.config/opencode` 打�
       "name": "CDKAPI",
       "package": "@opencode/ai/providers/openai-compatible/responses",
       "settings": {
-        "baseURL": "https://YOUR_DOMAIN/v1",
+        "baseURL": "https://cdkapi.com/v1",
         "apiKey": "sk-user-example"
       },
       "models": {
@@ -69,7 +69,7 @@ macOS 可在 Finder 按 `Command + Shift + G`，输入 `~/.config/opencode` 打�
 
 将 `sk-user-example` 替换为自己的 CDKAPI API Key 后保存。密钥保存在本机配置中，请勿分享。
 
-示例使用 **Responses** 协议。请确认密钥分组支持 `gpt-6.1-sol`；换模型时同步修改两处模型 ID，以[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)为准。
+示例使用 **Responses** 协议。请确认密钥分组支持 `gpt-6.1-sol`；换模型时同步修改两处模型 ID，以[模型广场](https://cdkapi.com/dashboard/model-plaza)为准。
 
 ### 方式二：借助 CC Switch
 
@@ -89,7 +89,7 @@ macOS 可在 Finder 按 `Command + Shift + G`，输入 `~/.config/opencode` 打�
   "name": "CDKAPI",
   "package": "@opencode/ai/providers/openai-compatible/responses",
   "settings": {
-    "baseURL": "https://YOUR_DOMAIN/v1",
+    "baseURL": "https://cdkapi.com/v1",
     "apiKey": "sk-user-example"
   },
   "models": {
@@ -126,7 +126,7 @@ opencode
 
 *OpenCode CLI 实际界面：在底部输入需求，并选择要使用的模型。*
 
-到 CDKAPI [使用分析](https://YOUR_DOMAIN/dashboard/analytics)查看对应请求的模型与 Token。下图是另一条连接测试的记录，费用以 CDKAPI 日志为准。
+到 CDKAPI [使用分析](https://cdkapi.com/dashboard/analytics)查看对应请求的模型与 Token。下图是另一条连接测试的记录，费用以 CDKAPI 日志为准。
 
 ![CDKAPI 日志中的 gpt-6.1-sol 请求与 Token 用量](/img/guides/opencode-cdkapi-usage.jpg)
 

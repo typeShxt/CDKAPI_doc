@@ -9,7 +9,7 @@ sort: 1
 路由：`POST /v1/messages`。认证使用 `x-api-key` 请求头（同时带上 `anthropic-version`），也可以用 `Authorization: Bearer`。
 
 ```bash
-curl https://YOUR_DOMAIN/v1/messages \
+curl https://cdkapi.com/v1/messages \
   -H "x-api-key: sk-YOUR_KEY" \
   -H "anthropic-version: 2023-06-01" \
   -H "Content-Type: application/json" \

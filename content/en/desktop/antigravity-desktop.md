@@ -1,7 +1,7 @@
 ---
 title: "Antigravity Desktop Setup"
 summary: "Install Antigravity Desktop, configure the CDKAPI Gemini gateway, select a model and send your first message with real screenshots."
-icon: app-window
+icon: brands/antigravity.png
 sort: 1
 ---
 
@@ -37,13 +37,13 @@ Select **Antigravity** in the sidebar, choose **Direct** mode and click **Add pr
 | Field | Value |
 | --- | --- |
 | Name | `CDKAPI` |
-| API URL | `https://YOUR_DOMAIN` |
+| API URL | `https://cdkapi.com` |
 | API key | Your CDKAPI key, such as `sk-user-replace-with-your-key` |
 | Protocol | **Gemini native (genai)** |
 
 Use the root URL without `/v1` or `/v1beta`.
 
-![CDKAPI provider form with a masked API key, YOUR_DOMAIN endpoint and Gemini native protocol](/img/guides/antigravity-ccswitch-form.png)
+![CDKAPI provider form with a masked API key, cdkapi.com endpoint and Gemini native protocol](/img/guides/antigravity-ccswitch-form.png)
 
 *Enter your own key and the CDKAPI endpoint, then select Gemini native (genai).*
 
@@ -89,7 +89,7 @@ Replace both `sk-user-replace-with-your-key` values with **the same CDKAPI API k
 {
   "gateway": {
     "enabled": true,
-    "url": "https://YOUR_DOMAIN",
+    "url": "https://cdkapi.com",
     "wireProtocol": "genai",
     "apiKey": "sk-user-replace-with-your-key",
     "customHeaders": {
@@ -110,7 +110,7 @@ Replace both `sk-user-replace-with-your-key` values with **the same CDKAPI API k
 }
 ```
 
-- **Endpoint**: use the root `https://YOUR_DOMAIN`, without `/v1` or `/v1beta`. The Cloudflare Enterprise route is `https://YOUR_DOMAIN`.
+- **Endpoint**: use the root `https://cdkapi.com`, without `/v1` or `/v1beta`. The Cloudflare Enterprise route is `https://cdkapi.com`.
 - **Protocol**: use Gemini native `genai` and keep `enabled` set to `true`.
 - **Model**: this example uses `gemini-4-carbon`. When changing models, update both `defaultModelId` and the `modelId` in `list`, along with the documented context and output limits.
 

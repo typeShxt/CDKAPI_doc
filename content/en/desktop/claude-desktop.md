@@ -1,7 +1,7 @@
 ---
 title: "Claude Desktop Setup"
 summary: "Add CDKAPI to Claude Desktop with CC Switch: prepare an API key, fetch the available Claude models, switch profiles and restart, then check your usage."
-icon: laptop
+icon: brands/claude-color.svg
 sort: 0
 ---
 
@@ -33,7 +33,7 @@ Select **Claude Desktop → Add provider**, search for `CDKAPI`, and select the 
 
 *Check that the header says Claude Desktop, then select CDKAPI.*
 
-Enter your **API key** (`sk-user-example` is a non-working placeholder), set the endpoint to `https://YOUR_DOMAIN`, and select **Direct** access.
+Enter your **API key** (`sk-user-example` is a non-working placeholder), set the endpoint to `https://cdkapi.com`, and select **Direct** access.
 
 ## 3. Fetch models and save
 
@@ -71,7 +71,7 @@ Type `hi`, send it, and wait for a reply.
 
 ## 6. Check usage
 
-Open CDKAPI [Usage analytics → Logs](https://YOUR_DOMAIN/dashboard/analytics) and match the time, model and key. The client may make additional requests for connection checks or session naming. Even a short prompt can include substantial context and cache writes; use the logs to check actual charges.
+Open CDKAPI [Usage analytics → Logs](https://cdkapi.com/dashboard/analytics) and match the time, model and key. The client may make additional requests for connection checks or session naming. Even a short prompt can include substantial context and cache writes; use the logs to check actual charges.
 
 ![Example Fable 5 usage records from Claude Desktop](/img/guides/desktop-usage.jpg)
 

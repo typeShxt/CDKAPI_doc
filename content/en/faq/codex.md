@@ -1,7 +1,7 @@
 ---
 title: "Codex"
 summary: "Diagnose Codex connection timeouts, 401 authentication failures, unavailable models and config files that never take effect, plus tips and billing questions."
-icon: file-code
+icon: brands/codex-color.svg
 sort: 2
 ---
 
@@ -14,7 +14,7 @@ For help, choose a channel under [pre-sales and after-sales support](/en/faq/gen
 ::: info
 ##### Base URL and routes
 
-The examples use the API endpoint `https://YOUR_DOMAIN/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://cdkapi.com/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -72,7 +72,7 @@ Modify the `model` field in `config.toml` file, for example:
 model = "gpt-6.1-sol"
 ```
 
-This matches the [Codex setup guide](/en/cli/codex). Choose a model supported by your key’s group in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) and use its exact ID; a group name is not a model ID.
+This matches the [Codex setup guide](/en/cli/codex). Choose a model supported by your key’s group in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) and use its exact ID; a group name is not a model ID.
 :::
 
 ---
@@ -81,7 +81,7 @@ This matches the [Codex setup guide](/en/cli/codex). Choose a model supported by
 
 ::: details What to do about connection failure?
 1. Check if network connection is normal
-2. Confirm `base_url` uses your selected route with `/v1`, such as `https://YOUR_DOMAIN/v1` for Mainland China
+2. Confirm `base_url` uses your selected route with `/v1`, such as `https://cdkapi.com/v1` for Mainland China
 3. If using a proxy, ensure proxy configuration is correct
 4. Try turning off VPN or proxy and retry
 :::

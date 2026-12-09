@@ -7,7 +7,7 @@ sort: 3
 
 # 充值与额度
 
-先[登录账户](/zh/guides/account)，再打开[钱包管理](https://YOUR_DOMAIN/dashboard/subscription)。模型调用（包括 Playground）会消耗账户额度。
+先[登录账户](/zh/guides/account)，再打开[钱包管理](https://cdkapi.com/dashboard/subscription)。模型调用（包括 Playground）会消耗账户额度。
 
 ## 先分清两种额度
 
@@ -85,7 +85,7 @@ sort: 3
 | 还有余额但报 402 | 核对余额是否已低于 $1 的准入门槛，充值补足即可。 |
 | 兑换码无效或已使用 | 核对输入及来源，查看是否已经到账；不要公开完整卡密。 |
 
-需要核查时提交[工单](https://YOUR_DOMAIN/dashboard/tickets)，附订单号、时间、金额和脱敏支付凭证，隐藏银行卡信息和无关交易。
+需要核查时提交[工单](https://cdkapi.com/dashboard/tickets)，附订单号、时间、金额和脱敏支付凭证，隐藏银行卡信息和无关交易。
 
 ## 下一步
 

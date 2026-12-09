@@ -7,17 +7,17 @@ sort: 1
 
 # Account registration and login
 
-Have an email inbox you can access, or an account with a provider offered on the page. If you already have a CDKAPI account, [sign in](https://YOUR_DOMAIN/auth/login) instead of registering again.
+Have an email inbox you can access, or an account with a provider offered on the page. If you already have a CDKAPI account, [sign in](https://cdkapi.com/auth/login) instead of registering again.
 
 ## Register with email
 
-1. Open [registration](https://YOUR_DOMAIN/auth/register).
+1. Open [registration](https://cdkapi.com/auth/register).
 2. Enter a username (3–32 letters, digits, underscores or hyphens) and email address.
 3. Complete the human verification, request an email code, and enter the six-digit code.
 4. Set and confirm a password: 8–72 bytes, including at least one letter and one digit. ASCII letters, digits and punctuation each use one byte.
 5. Fill in the invitation code as required, read and accept the agreements, then create the account.
 
-**Success check:** you reach the [dashboard](https://YOUR_DOMAIN/dashboard) and can open Wallet and API Keys.
+**Success check:** you reach the [dashboard](https://cdkapi.com/dashboard) and can open Wallet and API Keys.
 
 ![Email registration fields and provider sign-up buttons](/img/guides/account-register.jpg)
 
@@ -37,7 +37,7 @@ An invitation link may prefill the code. Follow the page's requirement: a field 
 
 ## Sign in or recover a password
 
-Email users enter the requested account identifier and password on the [login page](https://YOUR_DOMAIN/auth/login), then complete verification. Third-party users choose their original provider.
+Email users enter the requested account identifier and password on the [login page](https://cdkapi.com/auth/login), then complete verification. Third-party users choose their original provider.
 
 ![Login form and Forgot password link](/img/guides/account-login.jpg)
 
@@ -45,7 +45,7 @@ Email users enter the requested account identifier and password on the [login pa
 
 To reset a forgotten password:
 
-1. Open [password recovery](https://YOUR_DOMAIN/auth/forgot-password).
+1. Open [password recovery](https://cdkapi.com/auth/forgot-password).
 2. Enter the email linked to your account, complete verification and request a code.
 3. Enter the code, a new password and its confirmation, then submit.
 4. Sign in with the new password. A third-party provider's own password must be managed with that provider.

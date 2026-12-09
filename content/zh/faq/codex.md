@@ -1,7 +1,7 @@
 ---
 title: "Codex"
 summary: "排查 Codex 接入 CDKAPI 时的连接超时、401 鉴权失败、模型不可用与配置文件不生效等常见报错，附带上下文管理技巧与按量计费问题。"
-icon: file-code
+icon: brands/codex-color.svg
 sort: 2
 ---
 
@@ -14,7 +14,7 @@ sort: 2
 ::: info
 ##### Base URL 与线路
 
-本文统一使用 API 地址 `https://YOUR_DOMAIN/v1`。切换线路时保留 `/v1` 和具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
+本文统一使用 API 地址 `https://cdkapi.com/v1`。切换线路时保留 `/v1` 和具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
 
 ---
@@ -72,7 +72,7 @@ sort: 2
 model = "gpt-6.1-sol"
 ```
 
-示例与[Codex 配置教程](/zh/cli/codex)一致。请在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)选择密钥所属分组支持的模型，并使用完整模型 ID；不要将分组名称当作模型名称。
+示例与[Codex 配置教程](/zh/cli/codex)一致。请在[模型广场](https://cdkapi.com/dashboard/model-plaza)选择密钥所属分组支持的模型，并使用完整模型 ID；不要将分组名称当作模型名称。
 :::
 
 ---
@@ -81,7 +81,7 @@ model = "gpt-6.1-sol"
 
 ::: details 连接失败怎么办？
 1. 检查网络连接是否正常
-2. 确认 `base_url` 使用所选线路并带 `/v1`，例如大陆线路 `https://YOUR_DOMAIN/v1`
+2. 确认 `base_url` 使用所选线路并带 `/v1`，例如大陆线路 `https://cdkapi.com/v1`
 3. 如果使用代理，确保代理配置正确
 4. 尝试关闭 VPN 或代理后重试
 :::

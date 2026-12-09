@@ -1,13 +1,13 @@
 ---
 title: "Playground 使用指南"
 summary: "不装客户端，直接在浏览器选择模型、分组和 API Key 试跑：调整参数、管理对话历史、生成或编辑图片，并核对本次调用的真实费用。"
-icon: flask-conical
+icon: sparkles
 sort: 7
 ---
 
 # Playground 使用指南
 
-[Playground](https://YOUR_DOMAIN/dashboard/playground)用于直接在浏览器体验已开放的模型。第一次使用可先读[零基础入门](/zh/start/beginner)。网页体验同样使用账户额度，并非免费测试入口。
+[Playground](https://cdkapi.com/dashboard/playground)用于直接在浏览器体验已开放的模型。第一次使用可先读[零基础入门](/zh/start/beginner)。网页体验同样使用账户额度，并非免费测试入口。
 
 ## 选择模型、分组和密钥
 

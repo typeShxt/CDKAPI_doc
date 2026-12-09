@@ -15,30 +15,30 @@ CDKAPI offers two API routes. Choose according to your stability or latency need
 
 ### Cloudflare Enterprise route
 
-**`https://YOUR_DOMAIN`**
+**`https://cdkapi.com`**
 
 Uses Cloudflare Enterprise for better global accessibility and stability. Recommended for users with higher stability requirements.
 
 ### Multi-node load-balanced route
 
-**`https://YOUR_DOMAIN`**
+**`https://cdkapi.com`**
 
 Uses multi-node load balancing for faster responses. Recommended for latency-sensitive workloads.
 
 ---
 
-![Live endpoint list showing the YOUR_DOMAIN load-balanced route and YOUR_DOMAIN Cloudflare route](/img/guides/endpoints-cloudflare-load-balancing.png)
+![Live endpoint list showing the cdkapi.com load-balanced route and cdkapi.com Cloudflare route](/img/guides/endpoints-cloudflare-load-balancing.png)
 
 *Copy the BASE\_URL for your chosen route, then follow your client’s configuration guide.*
 
 ## Base URL Configuration
 
-Both routes use the same path rules. The examples below use the tutorial default, `https://YOUR_DOMAIN`. For the Cloudflare Enterprise route, replace the hostname with `https://YOUR_DOMAIN`, preserving `/v1` or the specific request path.
+Both routes use the same path rules. The examples below use the tutorial default, `https://cdkapi.com`. For the Cloudflare Enterprise route, replace the hostname with `https://cdkapi.com`, preserving `/v1` or the specific request path.
 
 | Protocol | BASE\_URL | Clients |
 | --- | --- | --- |
-| Anthropic / Gemini | `https://YOUR_DOMAIN` | Claude Code, Gemini CLI |
-| OpenAI-compatible | `https://YOUR_DOMAIN/v1` | Codex, Grok Build |
+| Anthropic / Gemini | `https://cdkapi.com` | Claude Code, Gemini CLI |
+| OpenAI-compatible | `https://cdkapi.com/v1` | Codex, Grok Build |
 
 ::: info
 See the setup guide for your client for configuration examples. API request paths, such as `/v1/images/generations`, stay the same.
@@ -54,17 +54,17 @@ See the setup guide for your client for configuration examples. API request path
 
 ## Where to enter the URL
 
-Copy an API hostname from the dashboard [Endpoints page](https://YOUR_DOMAIN/dashboard/endpoints) or the route table above. `https://YOUR_DOMAIN/dashboard` is the management website, not an API endpoint.
+Copy an API hostname from the dashboard [Endpoints page](https://cdkapi.com/dashboard/endpoints) or the route table above. `https://cdkapi.com/dashboard` is the management website, not an API endpoint.
 
 Distinguish the API root, a client's Base URL and a complete request URL:
 
 | Purpose | Example |
 | --- | --- |
-| API root | `https://YOUR_DOMAIN` |
-| OpenAI SDK / Codex Base URL | `https://YOUR_DOMAIN/v1` |
-| Complete Chat Completions URL | `https://YOUR_DOMAIN/v1/chat/completions` |
-| Complete Responses URL | `https://YOUR_DOMAIN/v1/responses` |
-| Complete Anthropic Messages URL | `https://YOUR_DOMAIN/v1/messages` |
+| API root | `https://cdkapi.com` |
+| OpenAI SDK / Codex Base URL | `https://cdkapi.com/v1` |
+| Complete Chat Completions URL | `https://cdkapi.com/v1/chat/completions` |
+| Complete Responses URL | `https://cdkapi.com/v1/responses` |
+| Complete Anthropic Messages URL | `https://cdkapi.com/v1/messages` |
 
 curl needs the complete request URL. Clients follow their own field rules. Cherry Studio's current custom-provider form appends paths; enter the root and check its request preview. See [Cherry Studio](/en/tools/cherry-studio).
 

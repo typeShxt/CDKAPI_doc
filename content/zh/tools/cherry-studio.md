@@ -1,7 +1,7 @@
 ---
 title: "Cherry Studio 对话配置"
 summary: "在 Cherry Studio 里添加 CDKAPI 服务商：填写 API 地址与密钥、拉取模型列表、完成首次文本对话，并排查模型不显示或鉴权失败等报错。"
-icon: cherry
+icon: brands/cherrystudio-color.svg
 sort: 3
 ---
 
@@ -22,7 +22,7 @@ sort: 3
 
 ## 1. 准备客户端和密钥
 
-安装 [Cherry Studio](https://www.cherryai.com/)，在 CDKAPI [API Key 页](https://YOUR_DOMAIN/dashboard/keys)准备 Key。模型列表可在配置完成后直接获取。
+安装 [Cherry Studio](https://www.cherryai.com/)，在 CDKAPI [API Key 页](https://cdkapi.com/dashboard/keys)准备 Key。模型列表可在配置完成后直接获取。
 
 ## 2. 添加 CDKAPI 服务商
 
@@ -32,13 +32,13 @@ sort: 3
 | --- | --- |
 | 提供商名称 | `CDKAPI` |
 | API Key | 自己的 CDKAPI Key，例如 `sk-user-example`（示例不可用） |
-| OpenAI Responses 端点 | `https://YOUR_DOMAIN` |
+| OpenAI Responses 端点 | `https://cdkapi.com` |
 
 ![](/img/guides/cherry-responses.jpg)
 
 *展开“更多设置”，填写 OpenAI Responses，核对 /v1/responses 后点击“添加”。*
 
-GPT 模型选择 **Responses**。本例只填写 **OpenAI Responses**，上方的 OpenAI、Anthropic 留空；请求预览应为 `https://YOUR_DOMAIN/v1/responses`。保存后启用该服务商。
+GPT 模型选择 **Responses**。本例只填写 **OpenAI Responses**，上方的 OpenAI、Anthropic 留空；请求预览应为 `https://cdkapi.com/v1/responses`。保存后启用该服务商。
 
 其他模型按其协议配置：Claude 使用 Anthropic Messages；需要 Chat Completions 的模型才填写普通 OpenAI 端点。
 
@@ -51,7 +51,7 @@ GPT 模型选择 **Responses**。本例只填写 **OpenAI Responses**，上方�
 *获取成功后搜索所需模型，点击右侧 + 添加；绿色行表示已添加。*
 
 ::: details 获取失败或列表缺少模型时，再手动添加
-先检查地址和 Key。确认[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)中目标模型对当前分组可用后，点击 **+**，填写完整模型 ID，模型用途选择 **对话**。
+先检查地址和 Key。确认[模型广场](https://cdkapi.com/dashboard/model-plaza)中目标模型对当前分组可用后，点击 **+**，填写完整模型 ID，模型用途选择 **对话**。
 
 ![Cherry Studio 手动添加模型表单](/img/guides/cherry-model.jpg)
 
@@ -60,7 +60,7 @@ GPT 模型选择 **Responses**。本例只填写 **OpenAI Responses**，上方�
 
 ## 4. 开始对话
 
-回到对话页，新建对话并选择 **CDKAPI** 下的模型，发送 `hi`。收到回复后，到[使用分析](https://YOUR_DOMAIN/dashboard/analytics)核对本次请求。
+回到对话页，新建对话并选择 **CDKAPI** 下的模型，发送 `hi`。收到回复后，到[使用分析](https://cdkapi.com/dashboard/analytics)核对本次请求。
 
 ![Cherry Studio 使用 CDKAPI 的 GPT-6.1 Sol，发送 hi 后收到正常回复](/img/guides/cherry-codex-chat.png)
 

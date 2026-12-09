@@ -8,12 +8,12 @@ sort: 0
 
 1. Sign in to the console, open the Tokens page, create a token and copy the key that starts with `sk-`.
 2. When creating a token you can restrict its models and its business scope (AI, Data or all).
-3. The Base URL is your site domain, written as `https://YOUR_DOMAIN` below.
+3. The Base URL is your site domain, written as `https://cdkapi.com` below.
 
 ## First request
 
 ```bash
-curl https://YOUR_DOMAIN/v1/chat/completions \
+curl https://cdkapi.com/v1/chat/completions \
   -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{

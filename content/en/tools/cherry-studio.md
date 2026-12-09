@@ -1,7 +1,7 @@
 ---
 title: "Cherry Studio Chat Setup"
 summary: "Add a CDKAPI provider in Cherry Studio: enter the endpoint and API key, fetch the model list, hold a first conversation, and fix missing models or auth."
-icon: cherry
+icon: brands/cherrystudio-color.svg
 sort: 3
 ---
 
@@ -22,7 +22,7 @@ sort: 3
 
 ## 1. Prepare the app and key
 
-Install [Cherry Studio](https://www.cherryai.com/), prepare a key on the CDKAPI [API Keys page](https://YOUR_DOMAIN/dashboard/keys). Fetch the model list directly after configuring the provider.
+Install [Cherry Studio](https://www.cherryai.com/), prepare a key on the CDKAPI [API Keys page](https://cdkapi.com/dashboard/keys). Fetch the model list directly after configuring the provider.
 
 ## 2. Add the CDKAPI provider
 
@@ -32,13 +32,13 @@ This walkthrough uses **GPT models with Responses**. Open **Settings → Model s
 | --- | --- |
 | Provider name | `CDKAPI` |
 | API key | Your CDKAPI key; `sk-user-example` is only a placeholder |
-| OpenAI Responses endpoint | `https://YOUR_DOMAIN` |
+| OpenAI Responses endpoint | `https://cdkapi.com` |
 
 ![](/img/guides/cherry-responses.jpg)
 
 *Expand More settings, enter OpenAI Responses, check /v1/responses, then click Add.*
 
-Select **Responses** for GPT models. In this example, fill only **OpenAI Responses** and leave OpenAI and Anthropic blank. The preview should show `https://YOUR_DOMAIN/v1/responses`. Enable the saved provider.
+Select **Responses** for GPT models. In this example, fill only **OpenAI Responses** and leave OpenAI and Anthropic blank. The preview should show `https://cdkapi.com/v1/responses`. Enable the saved provider.
 
 Configure other models for their own protocol: Claude uses Anthropic Messages; use the ordinary OpenAI endpoint for models requiring Chat Completions.
 
@@ -51,7 +51,7 @@ Click **Sync models** (called **Fetch models** in some versions) to load the lis
 *After fetching, search for a model and click + to add it. Green rows are already added.*
 
 ::: details Manual entry if fetching fails or a model is missing
-Check the endpoint and key first. Confirm the model is available to your group in the [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza), click **+**, enter its complete ID, and select **Chat** as the purpose.
+Check the endpoint and key first. Confirm the model is available to your group in the [Model Plaza](https://cdkapi.com/dashboard/model-plaza), click **+**, enter its complete ID, and select **Chat** as the purpose.
 
 ![Cherry Studio manual model form](/img/guides/cherry-model.jpg)
 
@@ -60,7 +60,7 @@ Check the endpoint and key first. Confirm the model is available to your group i
 
 ## 4. Start a conversation
 
-Create a new chat, select your model under **CDKAPI**, and send `hi`. Check the matching request in [Usage analytics](https://YOUR_DOMAIN/dashboard/analytics) after receiving a reply.
+Create a new chat, select your model under **CDKAPI**, and send `hi`. Check the matching request in [Usage analytics](https://cdkapi.com/dashboard/analytics) after receiving a reply.
 
 ![Cherry Studio using CDKAPI GPT-6.1 Sol with a successful reply to hi](/img/guides/cherry-codex-chat.png)
 

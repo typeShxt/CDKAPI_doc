@@ -1,7 +1,7 @@
 ---
 title: "Codex Context Management"
 summary: "How to enable experimental Codex context management: the exact setting, where the config file lives, and what OpenAI marking it unavailable means for you."
-icon: layers
+icon: brands/codex-color.svg
 sort: 0
 ---
 

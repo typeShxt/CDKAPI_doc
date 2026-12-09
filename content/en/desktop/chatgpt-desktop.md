@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT Desktop Setup"
 summary: "Configure CDKAPI Responses models for ChatGPT Desktop versions using Codex configuration, through CC Switch or config.toml."
-icon: messages-square
+icon: brands/chatgpt-desktop.png
 sort: 2
 ---
 
@@ -15,11 +15,11 @@ This guide targets newer ChatGPT Desktop versions using Codex configuration. See
 
 ## Before you start
 
-Install or update [ChatGPT Desktop](https://chatgpt.com/download/) and prepare a [CDKAPI API key](/en/guides/api-keys) with GPT Responses access. Check the supported model ID in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza).
+Install or update [ChatGPT Desktop](https://chatgpt.com/download/) and prepare a [CDKAPI API key](/en/guides/api-keys) with GPT Responses access. Check the supported model ID in [Model Plaza](https://cdkapi.com/dashboard/model-plaza).
 
 | Setting | Example |
 | --- | --- |
-| API URL | `https://YOUR_DOMAIN/v1` |
+| API URL | `https://cdkapi.com/v1` |
 | Protocol | **Responses (native)** |
 | Model | `gpt-6.1-sol`, subject to group availability |
 | API key | Your own key; `sk-user-example` is a non-working placeholder |
@@ -28,7 +28,7 @@ Install or update [ChatGPT Desktop](https://chatgpt.com/download/) and prepare a
 
 ### 1. Import the Codex configuration
 
-In [API key management](https://YOUR_DOMAIN/dashboard/keys), click **Import CC-Switch** for the matching key and select **Codex**. The desktop app reads the same configuration.
+In [API key management](https://cdkapi.com/dashboard/keys), click **Import CC-Switch** for the matching key and select **Codex**. The desktop app reads the same configuration.
 
 ![CDKAPI key import into the Codex section of CC Switch](/img/guides/cc-switch-import.png)
 
@@ -69,7 +69,7 @@ model = "gpt-6.1-sol"
 
 [model_providers.cdkapi]
 name = "CDKAPI"
-base_url = "https://YOUR_DOMAIN/v1"
+base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = false
 experimental_bearer_token = "sk-user-example"
@@ -81,7 +81,7 @@ Replace the example key, save and fully restart the app. This example reads the 
 
 1. Start a new local conversation and check the selected model.
 2. Send `hi` and wait for a complete reply.
-3. Check the matching time, model and key in CDKAPI [Usage analytics](https://YOUR_DOMAIN/dashboard/analytics). A matching record confirms CDKAPI handled the request.
+3. Check the matching time, model and key in CDKAPI [Usage analytics](https://cdkapi.com/dashboard/analytics). A matching record confirms CDKAPI handled the request.
 
 A working model connection does not guarantee access to every desktop plugin or cloud feature; availability also depends on the client, account and provider.
 

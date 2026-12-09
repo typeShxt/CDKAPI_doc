@@ -1,7 +1,7 @@
 ---
 title: "总览"
 summary: "CDKAPI 控制台的完整使用说明：注册登录、充值与额度、API Key 与分组、模型与线路选择、Playground 试跑，以及用量查询、开票与工单支持。"
-icon: layout-dashboard
+icon: book-open
 sort: 0
 ---
 
@@ -11,23 +11,29 @@ CDKAPI 控制台的全部功能说明。按下面的顺序看，就是一个新�
 
 ## 先把账户跑通
 
+::: cards
 - [注册与登录](/zh/guides/account)：完成邮箱或第三方账户注册、登录与密码找回，处理验证码和授权问题。
 - [充值与额度](/zh/guides/wallet)：查看余额、充值与兑换记录，区分账户额度和密钥限额，处理未到账问题。
 - [定价说明](/zh/guides/pricing)：按量单价、计费单位与分组倍率，算清一次调用到底扣多少钱。
 - [API Key 管理](/zh/guides/api-keys)：创建和复制密钥，设置分组与额度，管理启停并在泄露后更换凭证。
+:::
 
 ## 选模型、配线路
 
+::: cards
 - [模型与分组](/zh/guides/models)：在模型广场选择模型和分组，核对协议、使用限制、价格单位与运行状态。
 - [线路说明](/zh/guides/endpoints)：三种协议的 Base URL 分别填什么，以及地址填错时的典型报错。
 - [Playground 使用指南](/zh/guides/playground)：不装任何客户端，直接在网页里试模型、试分组、试密钥。
+:::
 
 ## 查账、对账与售后
 
+::: cards
 - [用量查询与排错](/zh/guides/usage)：查询调用日志和实际费用，按余额、密钥、协议与服务状态排查失败请求。
 - [开票与退款咨询](/zh/guides/invoices-refunds)：申请发票、了解服务费，以及退款的受理范围和到账时间。
 - [邀请与返佣](/zh/guides/invitations)：邀请链接、返佣比例与提现规则，以及不能和优惠码叠加的限制。
 - [工单与服务状态](/zh/guides/support)：提交工单前先看服务状态页，以及一张有效工单该写哪些信息。
+:::
 
 ## 第三方工具接入
 

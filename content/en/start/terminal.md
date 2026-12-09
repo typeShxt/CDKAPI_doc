@@ -1,7 +1,7 @@
 ---
 title: "Terminal Basics: Your First Command Line"
 summary: "A first-time guide to macOS Terminal and Windows PowerShell, with a safe practice exercise before configuring an AI tool."
-icon: terminal
+icon: square-terminal
 sort: 3
 ---
 

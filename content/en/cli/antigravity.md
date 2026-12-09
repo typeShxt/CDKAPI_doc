@@ -1,7 +1,7 @@
 ---
 title: "Antigravity CLI Setup"
 summary: "Install agy, configure the CDKAPI native Gemini gateway in config.json, check models and verify your first conversation."
-icon: orbit
+icon: brands/antigravity.png
 sort: 5
 ---
 
@@ -40,7 +40,7 @@ Skip installation if already installed. If the command is missing, check that `~
 
 ## 2. Prepare a CDKAPI key
 
-Check native Gemini protocol support in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza), then create an [API key](/en/guides/api-keys) for the appropriate group. Group names from other platforms do not apply to CDKAPI.
+Check native Gemini protocol support in [Model Plaza](https://cdkapi.com/dashboard/model-plaza), then create an [API key](/en/guides/api-keys) for the appropriate group. Group names from other platforms do not apply to CDKAPI.
 
 ## 3. Configure the gateway and model
 
@@ -55,13 +55,13 @@ Select **Antigravity** in the sidebar, choose **Direct** mode and click **Add pr
 | Field | Value |
 | --- | --- |
 | Name | `CDKAPI` |
-| API URL | `https://YOUR_DOMAIN` |
+| API URL | `https://cdkapi.com` |
 | API key | Your CDKAPI key, such as `sk-user-replace-with-your-key` |
 | Protocol | **Gemini native (genai)** |
 
 Use the root URL without `/v1` or `/v1beta`.
 
-![CDKAPI provider form with a masked API key, YOUR_DOMAIN endpoint and Gemini native protocol](/img/guides/antigravity-ccswitch-form.png)
+![CDKAPI provider form with a masked API key, cdkapi.com endpoint and Gemini native protocol](/img/guides/antigravity-ccswitch-form.png)
 
 *Enter your own key and the CDKAPI endpoint, then select Gemini native (genai).*
 
@@ -107,7 +107,7 @@ Replace both `sk-user-replace-with-your-key` values with **the same CDKAPI API k
 {
   "gateway": {
     "enabled": true,
-    "url": "https://YOUR_DOMAIN",
+    "url": "https://cdkapi.com",
     "wireProtocol": "genai",
     "apiKey": "sk-user-replace-with-your-key",
     "customHeaders": {
@@ -128,7 +128,7 @@ Replace both `sk-user-replace-with-your-key` values with **the same CDKAPI API k
 }
 ```
 
-- **Endpoint**: use the root `https://YOUR_DOMAIN`, without `/v1` or `/v1beta`. The Cloudflare Enterprise route is `https://YOUR_DOMAIN`.
+- **Endpoint**: use the root `https://cdkapi.com`, without `/v1` or `/v1beta`. The Cloudflare Enterprise route is `https://cdkapi.com`.
 - **Protocol**: use Gemini native `genai` and keep `enabled` set to `true`.
 - **Model**: this example uses `gemini-4-carbon`. When changing models, update both `defaultModelId` and the `modelId` in `list`, along with the documented context and output limits.
 

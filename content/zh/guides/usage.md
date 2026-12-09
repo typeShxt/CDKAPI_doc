@@ -7,7 +7,7 @@ sort: 8
 
 # 用量查询与排错
 
-准备好调用的大致时间、使用的模型和密钥名称。收到客户端回复后，或遇到错误时，都可以打开[使用分析的日志页](https://YOUR_DOMAIN/dashboard/analytics?tab=logs)核对。
+准备好调用的大致时间、使用的模型和密钥名称。收到客户端回复后，或遇到错误时，都可以打开[使用分析的日志页](https://cdkapi.com/dashboard/analytics?tab=logs)核对。
 
 ## 找到一次调用
 
@@ -44,7 +44,7 @@ sort: 8
 使用现有 API Key 发送 `GET` 请求，将示例 `sk-user-example` 替换为自己的完整密钥。`Authorization` 可以直接填写 Key，也支持 `Bearer sk-user-example`。
 
 ```bash
-curl "https://YOUR_DOMAIN/api/v1/user/subscription-info" \
+curl "https://cdkapi.com/api/v1/user/subscription-info" \
   -H "Authorization: sk-user-example" \
   -H "Accept: application/json"
 ```
@@ -66,7 +66,7 @@ curl "https://YOUR_DOMAIN/api/v1/user/subscription-info" \
 ```
 ({
   request: {
-    url: "https://YOUR_DOMAIN/api/v1/user/subscription-info",
+    url: "https://cdkapi.com/api/v1/user/subscription-info",
     method: "GET",
     headers: {
       Accept: "application/json",
@@ -109,14 +109,14 @@ curl "https://YOUR_DOMAIN/api/v1/user/subscription-info" \
 | 401 / Invalid API Key | 是否复制完整、是否多了空格、是否停用或已删除 | 更新客户端凭证，再发一条短请求验证。 |
 | 模型不存在或协议不支持 | 模型标识、密钥分组、客户端协议 | 按[模型与分组](/zh/guides/models)重新匹配。 |
 | 429 / 请求过于频繁 | 是否并发过多或连续自动重试 | 降低并发，按服务提示等待；持续发生时联系支持。 |
-| 超时、连接失败或 5xx | 网络、API 地址、[服务状态](https://YOUR_DOMAIN/dashboard/service-status) | 按客户端教程核对地址和路径，记录失败时间；不要无限重试。 |
+| 超时、连接失败或 5xx | 网络、API 地址、[服务状态](https://cdkapi.com/dashboard/service-status) | 按客户端教程核对地址和路径，记录失败时间；不要无限重试。 |
 | 有回复但暂时没有日志 | 时间范围、密钥筛选与页面刷新 | 稍后重查，仍缺失时提供调用时间供支持核查。 |
 
 错误原因以返回的具体信息为准；同一个状态码可能有不同原因。
 
 ## 如何提交有效工单
 
-打开[工单](https://YOUR_DOMAIN/dashboard/tickets)，提供：
+打开[工单](https://cdkapi.com/dashboard/tickets)，提供：
 
 - 问题发生时间与时区、使用的客户端及版本。
 - 模型名称、分组名称、脱敏密钥标识或密钥名称。

@@ -1,7 +1,7 @@
 ---
 title: "Claude Code 安装配置"
 summary: "在 Windows、macOS 与 Linux 上安装 Claude Code 并接入 CDKAPI：用 CC Switch 一键导入或手动写配置，配置 VS Code 插件，验证第一次调用。"
-icon: bot
+icon: brands/claude-color.svg
 sort: 1
 ---
 
@@ -44,7 +44,7 @@ pnpm add -g @anthropic-ai/claude-code
 
 ### 1. 导入密钥
 
-安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://YOUR_DOMAIN/dashboard/keys)点击 **Import CC-Switch**，选择 **Claude Code**，确认导入。
+安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/dashboard/keys)点击 **Import CC-Switch**，选择 **Claude Code**，确认导入。
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -52,7 +52,7 @@ pnpm add -g @anthropic-ai/claude-code
 
 ### 2. 切换到 CDKAPI
 
-在 CC Switch 左侧选择 **Claude Code**，编辑供应商，将请求地址设为 `https://YOUR_DOMAIN`，核对密钥与模型后保存，再点击 CDKAPI 卡片的 **切换**，直到显示 **使用中**。
+在 CC Switch 左侧选择 **Claude Code**，编辑供应商，将请求地址设为 `https://cdkapi.com`，核对密钥与模型后保存，再点击 CDKAPI 卡片的 **切换**，直到显示 **使用中**。
 
 ![](/img/guides/cc-switch-claude-endpoint.jpg)
 
@@ -103,7 +103,7 @@ claude
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "your-api-key-here",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   }
 }
@@ -143,7 +143,7 @@ claude
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "your-api-key-here",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   }
 }
@@ -170,19 +170,19 @@ claude
 **Windows**
 
 ```powershell
-$env:ANTHROPIC_BASE_URL="https://YOUR_DOMAIN"
+$env:ANTHROPIC_BASE_URL="https://cdkapi.com"
 $env:ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
 
 ```bash
-set ANTHROPIC_BASE_URL=https://YOUR_DOMAIN
+set ANTHROPIC_BASE_URL=https://cdkapi.com
 set ANTHROPIC_AUTH_TOKEN=your-api-key-here
 ```
 
 **macOS**
 
 ```bash
-export ANTHROPIC_BASE_URL="https://YOUR_DOMAIN"
+export ANTHROPIC_BASE_URL="https://cdkapi.com"
 export ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
 
@@ -194,14 +194,14 @@ export ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 
 ### 模型与配置检查
 
-在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)确认当前分组适用于 Claude Code，并选择完整模型 ID。可使用 `claude --model YOUR_MODEL_ID` 启动，替换占位符。不要假定默认模型别名在所有分组均可用。使用 `/status` 检查加载的配置；项目配置、命令行参数或环境变量可能覆盖用户设置，见[官方配置优先级](https://code.claude.com/docs/en/settings)。
+在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认当前分组适用于 Claude Code，并选择完整模型 ID。可使用 `claude --model YOUR_MODEL_ID` 启动，替换占位符。不要假定默认模型别名在所有分组均可用。使用 `/status` 检查加载的配置；项目配置、命令行参数或环境变量可能覆盖用户设置，见[官方配置优先级](https://code.claude.com/docs/en/settings)。
 ::::
 
 ## 验证第一次调用
 
 1. 在空的练习目录启动客户端，确认所选模型与密钥分组匹配。
 2. 输入 `hi`，等待完整回复。
-3. 打开 CDKAPI [用量页面](https://YOUR_DOMAIN/dashboard/analytics)，核对请求时间、模型、Key 和状态；测试也可能计费。
+3. 打开 CDKAPI [用量页面](https://cdkapi.com/dashboard/analytics)，核对请求时间、模型、Key 和状态；测试也可能计费。
 4. 确认基础连接后，再在练习目录使用文件或工具功能。
 
 **完成标志**：收到回复，并能在 CDKAPI 找到对应请求。只出现启动界面不代表接入成功。

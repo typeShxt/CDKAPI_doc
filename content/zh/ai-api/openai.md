@@ -29,7 +29,7 @@ sort: 0
 ## 请求示例
 
 ```bash
-curl https://YOUR_DOMAIN/v1/chat/completions \
+curl https://cdkapi.com/v1/chat/completions \
   -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model": "MODEL_NAME", "messages": [{"role": "user", "content": "你好"}]}'

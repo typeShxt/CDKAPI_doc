@@ -1,7 +1,7 @@
 ---
 title: "Quick Start"
 summary: "For readers who already know APIs: register, check your credits, create a key bound to a group, then point Claude Code, Codex or Gemini CLI at CDKAPI."
-icon: zap
+icon: rocket
 sort: 2
 ---
 
@@ -19,21 +19,21 @@ Start with the [beginner guide](/en/start/beginner): understand APIs, keys and c
 
 #### 1. Register an Account
 
-Open [registration](https://YOUR_DOMAIN/auth/register), choose email or an available provider, and complete verification, invitation and agreement requirements. Existing users can [sign in](https://YOUR_DOMAIN/auth/login).
+Open [registration](https://cdkapi.com/auth/register), choose email or an available provider, and complete verification, invitation and agreement requirements. Existing users can [sign in](https://cdkapi.com/auth/login).
 
 **Success check:** you reach the dashboard and can open Wallet. For detailed steps and password recovery, see [Account registration and login](/en/guides/account).
 
 #### 2. Check account credits
 
-Open [Wallet Management](https://YOUR_DOMAIN/dashboard/subscription) to check available credits. If you need more, select **Recharge** on the wallet page and review the checkout details before paying.
+Open [Wallet Management](https://cdkapi.com/dashboard/subscription) to check available credits. If you need more, select **Recharge** on the wallet page and review the checkout details before paying.
 
 Requests consume account credits; a key quota is only a usage cap for that one key, and raising it does not add balance. For payment methods, crediting and redemption codes, see [Wallet and balance](/en/guides/wallet).
 
 #### 3. Create an API Key
 
-Open [API Keys](https://YOUR_DOMAIN/dashboard/keys), click Create Key, enter a name, set a quota and choose a group supporting your model and client protocol. The form defaults to Unlimited; uncheck it and enter a limit to cap this key.
+Open [API Keys](https://cdkapi.com/dashboard/keys), click Create Key, enter a name, set a quota and choose a group supporting your model and client protocol. The form defaults to Unlimited; uncheck it and enter a limit to cap this key.
 
-Each key binds to one group, and the group determines the available models and the billing multiplier. If you are not sure which group carries your model, check [Models and groups](/en/guides/models) or [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza).
+Each key binds to one group, and the group determines the available models and the billing multiplier. If you are not sure which group carries your model, check [Models and groups](/en/guides/models) or [Model Plaza](https://cdkapi.com/dashboard/model-plaza).
 
 **Success check:** the new key appears in the list and can be copied into your client. See [API key management](/en/guides/api-keys) for full instructions and replacement steps.
 
@@ -53,7 +53,7 @@ For other clients and image models, see the Official Clients and Client Integrat
 
 ## Verify your first request
 
-Send a short question once the client is configured. After receiving a normal reply, open [Usage Analytics logs](https://YOUR_DOMAIN/dashboard/analytics?tab=logs) and check the request time, model, usage and cost.
+Send a short question once the client is configured. After receiving a normal reply, open [Usage Analytics logs](https://cdkapi.com/dashboard/analytics?tab=logs) and check the request time, model, usage and cost.
 
 If no reply arrives, follow [Usage and troubleshooting](/en/guides/usage) to check your balance, key and group, then read the FAQ for your client.
 

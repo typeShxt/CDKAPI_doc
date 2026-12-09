@@ -1,7 +1,7 @@
 ---
 title: "DeepSeek · Claude Code Setup"
 summary: "Use CDKAPI DeepSeek models in Claude Code with CC Switch or settings.json, Messages protocol and model-role mappings."
-icon: waves
+icon: brands/deepseek-color.svg
 sort: 3
 ---
 
@@ -31,7 +31,7 @@ Open **CC Switch → Claude Code → Add provider → Custom**. Name it `CDKAPI 
 
 ![Claude Code provider API URL field in CC Switch](/img/guides/cc-switch-claude-endpoint.jpg)
 
-*Use https://YOUR_DOMAIN without /v1.*
+*Use https://cdkapi.com without /v1.*
 
 Expand advanced settings and check the following. Click **Fetch model list** to select `deepseek-flash`; when adding it manually, copy the full ID from the Model Plaza.
 
@@ -54,7 +54,7 @@ Create or open `~/.claude/settings.json` (`%USERPROFILE%\.claude\settings.json` 
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "ANTHROPIC_MODEL": "deepseek-flash",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-flash",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek-flash",
@@ -72,7 +72,7 @@ Open a terminal in your project and run:
 claude
 ```
 
-Select the model with `/model deepseek-flash`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://YOUR_DOMAIN/dashboard/analytics).
+Select the model with `/model deepseek-flash`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://cdkapi.com/dashboard/analytics).
 
 ![Claude Code successfully replies to hi after switching to deepseek-flash](/img/guides/deepseek-claude-code-chat.png)
 

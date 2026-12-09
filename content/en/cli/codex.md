@@ -1,7 +1,7 @@
 ---
 title: "Codex Setup"
 summary: "Install Codex on Windows, macOS or Linux and point it at CDKAPI: import a profile with CC Switch or write the config by hand, then verify a first request."
-icon: code-xml
+icon: brands/codex-color.svg
 sort: 2
 ---
 
@@ -40,7 +40,7 @@ npm install -g @openai/codex
 
 ### 1. Import your key
 
-Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://YOUR_DOMAIN/dashboard/keys), click **Import CC-Switch**, choose **Codex**, and confirm the import.
+Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/dashboard/keys), click **Import CC-Switch**, choose **Codex**, and confirm the import.
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -83,7 +83,7 @@ Send `hi` and confirm that a reply arrives.
 Skip this if you configured CC Switch.
 
 :::: details Show manual configuration steps
-The examples use `gpt-6.1-sol`. Before configuring it, confirm in [Model Plaza](https://YOUR_DOMAIN/dashboard/model-plaza) that your key’s group supports this model and the Responses protocol. To use another model, replace `model` with its exact ID from the current catalog.
+The examples use `gpt-6.1-sol`. Before configuring it, confirm in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) that your key’s group supports this model and the Responses protocol. To use another model, replace `model` with its exact ID from the current catalog.
 
 Save two files in `.codex`: `auth.json` holds your key, and `config.toml` selects the model and endpoint. Back up existing files first. If you previously signed in with ChatGPT, the `auth.json` below switches authentication to your CDKAPI API key.
 
@@ -111,7 +111,7 @@ cli_auth_credentials_store = "file"
 
 [model_providers.cdkapi]
 name = "cdkapi"
-base_url = "https://YOUR_DOMAIN/v1"
+base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
@@ -156,7 +156,7 @@ cli_auth_credentials_store = "file"
 
 [model_providers.cdkapi]
 name = "cdkapi"
-base_url = "https://YOUR_DOMAIN/v1"
+base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
@@ -194,7 +194,7 @@ Run `codex --version` after installation. Inside the CLI, use `/status` to inspe
 
 1. Start the client in an empty practice directory and check the model against the key group.
 2. Send `hi` and wait for the full reply.
-3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://YOUR_DOMAIN/dashboard/analytics). Tests may incur charges.
+3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/dashboard/analytics). Tests may incur charges.
 4. After basic connectivity works, test file or tool features in the practice directory.
 
 **Success check**: a reply arrives and CDKAPI records the matching request. A startup screen alone does not verify integration.

@@ -1,7 +1,7 @@
 ---
 title: "Using Magpie"
 summary: "Connect CDKAPI to Claude Code and Codex, then explore cross-client models, fallback routing, usage tracking and local masking."
-icon: feather
+icon: brands/magpie.png
 sort: 0
 ---
 
@@ -69,10 +69,10 @@ For **Codex + GPT Responses**, enter:
 | --- | --- |
 | Name | `CDKAPI` |
 | Protocol | **OpenAI Responses** |
-| Base URL | `https://YOUR_DOMAIN/v1` |
+| Base URL | `https://cdkapi.com/v1` |
 | API key | Your CDKAPI key, for example `sk-user-replace-with-your-key` |
 
-Use a Responses base ending in `/v1`. For the Cloudflare Enterprise route, replace the hostname with `YOUR_DOMAIN`. See [Endpoints](/en/guides/endpoints).
+Use a Responses base ending in `/v1`. For the Cloudflare Enterprise route, replace the hostname with `cdkapi.com`. See [Endpoints](/en/guides/endpoints).
 
 ## 3. Fetch models and select Responses
 
@@ -120,7 +120,7 @@ Open **Providers → Add provider → Custom provider**. Fill in the fields, cli
 | --- | --- |
 | Name | `CDKAPI-Claude` |
 | Protocol | **Anthropic compatible (Messages)** |
-| Base URL | `https://YOUR_DOMAIN` |
+| Base URL | `https://cdkapi.com` |
 | API key | A key for your Claude group, such as `sk-user-replace-with-your-key` |
 
 Under **Agents → Claude Code**, select a CDKAPI-Claude model. Once connected, open a fresh terminal, run `claude` and send `hi`.

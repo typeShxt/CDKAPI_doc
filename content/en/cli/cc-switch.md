@@ -1,7 +1,7 @@
 ---
 title: "Import & Switch with CC Switch"
 summary: "Import Claude Code, Codex and Gemini profiles from the CDKAPI dashboard with CC Switch: set a default model, confirm the protocol, then verify a request."
-icon: arrow-left-right
+icon: brands/cc-switch.png
 sort: 0
 ---
 
@@ -54,7 +54,7 @@ For OpenCode, use the [OpenCode + CC Switch walkthrough](/en/tools/opencode). Th
 
 ## 1. Import from CDKAPI
 
-Open [API keys](https://YOUR_DOMAIN/dashboard/keys), click **Import CC-Switch** on your key card, and select **Codex**. Allow the browser to open CC Switch and confirm the import.
+Open [API keys](https://cdkapi.com/dashboard/keys), click **Import CC-Switch** on your key card, and select **Codex**. Allow the browser to open CC Switch and confirm the import.
 
 ![CDKAPI dialog for choosing a CC Switch import target](/img/guides/cc-switch-import.png)
 
@@ -70,13 +70,13 @@ Select **Codex** in the CC Switch sidebar, find **CDKAPI Codex**, and click the 
 
 ## 3. Set the default model
 
-Check the request URL is `https://YOUR_DOMAIN/v1`. Set **Default model** to a full model ID supported by your key group; see the [model plaza](https://YOUR_DOMAIN/dashboard/model-plaza).
+Check the request URL is `https://cdkapi.com/v1`. Set **Default model** to a full model ID supported by your key group; see the [model plaza](https://cdkapi.com/dashboard/model-plaza).
 
 ![Default model field in the CC Switch editor](/img/guides/cc-switch-model.jpg)
 
 *Choose a model available to your group; the screenshot is an example.*
 
-Claude Code and Gemini imports use `https://YOUR_DOMAIN` without `/v1`. For another route, see [endpoints](/en/guides/endpoints).
+Claude Code and Gemini imports use `https://cdkapi.com` without `/v1`. For another route, see [endpoints](/en/guides/endpoints).
 
 ## 4. Check the protocol and save
 
@@ -94,7 +94,7 @@ Return to the list, click **Switch** on the CDKAPI card, and check that it shows
 codex
 ```
 
-Send “Reply only: connection successful.” After receiving a reply, check the matching request in [usage analytics](https://YOUR_DOMAIN/dashboard/analytics).
+Send “Reply only: connection successful.” After receiving a reply, check the matching request in [usage analytics](https://cdkapi.com/dashboard/analytics).
 
 ## Common questions
 

@@ -7,7 +7,7 @@ sort: 10
 
 # Invitations and rewards
 
-Open [Invitations](https://YOUR_DOMAIN/dashboard/invitations) and read the rules for your account. Inviter and invitee percentages can differ, and coupons, orders and program conditions can affect eligibility. Another account's rate is not necessarily yours.
+Open [Invitations](https://cdkapi.com/dashboard/invitations) and read the rules for your account. Inviter and invitee percentages can differ, and coupons, orders and program conditions can affect eligibility. Another account's rate is not necessarily yours.
 
 ![](/img/guides/invitation-rules.png)
 
@@ -24,7 +24,7 @@ Open [Invitations](https://YOUR_DOMAIN/dashboard/invitations) and read the rules
 
 ## Understand rewards
 
-Review the summary and expand records to inspect the order, reward role, historical percentage, original reward and refund adjustments. Use [Commission Records](https://YOUR_DOMAIN/dashboard/commission) for the full history.
+Review the summary and expand records to inspect the order, reward role, historical percentage, original reward and refund adjustments. Use [Commission Records](https://cdkapi.com/dashboard/commission) for the full history.
 
 | Information | Meaning |
 | --- | --- |

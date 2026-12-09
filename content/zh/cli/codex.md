@@ -1,7 +1,7 @@
 ---
 title: "Codex 安装配置"
 summary: "在 Windows、macOS 与 Linux 上安装 Codex 并接入 CDKAPI：用 CC Switch 一键导入或手动写配置文件，填好 Base URL 与 API Key，验证第一次调用。"
-icon: code-xml
+icon: brands/codex-color.svg
 sort: 2
 ---
 
@@ -40,7 +40,7 @@ npm install -g @openai/codex
 
 ### 1. 导入密钥
 
-安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://YOUR_DOMAIN/dashboard/keys)点击 **Import CC-Switch**，选择 **Codex**，确认导入。
+安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/dashboard/keys)点击 **Import CC-Switch**，选择 **Codex**，确认导入。
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -83,7 +83,7 @@ codex
 已用 CC Switch 完成配置可跳过。
 
 :::: details 展开手动配置步骤
-以下示例使用 `gpt-6.1-sol`。配置前，请在[模型广场](https://YOUR_DOMAIN/dashboard/model-plaza)确认密钥所属分组支持该模型和 Responses 协议。换用其他模型时，将 `model` 改成模型广场中的完整 ID；型号和可用性以当前列表为准。
+以下示例使用 `gpt-6.1-sol`。配置前，请在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认密钥所属分组支持该模型和 Responses 协议。换用其他模型时，将 `model` 改成模型广场中的完整 ID；型号和可用性以当前列表为准。
 
 在 `.codex` 目录中保存两个文件：`auth.json` 存放密钥，`config.toml` 设置模型与接口地址。已有文件先备份；如果之前使用 ChatGPT 登录，下面的 `auth.json` 会将认证切换为 CDKAPI API Key。
 
@@ -111,7 +111,7 @@ cli_auth_credentials_store = "file"
 
 [model_providers.cdkapi]
 name = "cdkapi"
-base_url = "https://YOUR_DOMAIN/v1"
+base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
@@ -156,7 +156,7 @@ cli_auth_credentials_store = "file"
 
 [model_providers.cdkapi]
 name = "cdkapi"
-base_url = "https://YOUR_DOMAIN/v1"
+base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
@@ -194,7 +194,7 @@ requires_openai_auth = true
 
 1. 在空的练习目录启动客户端，确认所选模型与密钥分组匹配。
 2. 输入 `hi`，等待完整回复。
-3. 打开 CDKAPI [用量页面](https://YOUR_DOMAIN/dashboard/analytics)，核对请求时间、模型、Key 和状态；测试也可能计费。
+3. 打开 CDKAPI [用量页面](https://cdkapi.com/dashboard/analytics)，核对请求时间、模型、Key 和状态；测试也可能计费。
 4. 确认基础连接后，再在练习目录使用文件或工具功能。
 
 **完成标志**：收到回复，并能在 CDKAPI 找到对应请求。只出现启动界面不代表接入成功。

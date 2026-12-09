@@ -1,7 +1,7 @@
 ---
 title: "Cubenceline 安装配置"
 summary: "安装 Cubenceline，在 Claude Code 状态栏显示余额与用量：写入状态栏配置、重启客户端生效，并排查不显示或数据不更新的常见原因。"
-icon: square-chevron-right
+icon: square-terminal
 sort: 9
 ---
 
@@ -39,7 +39,7 @@ npm install -g @cdkapi/cubenceline
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
   },
   "statusLine": {
@@ -62,7 +62,7 @@ npm install -g @cdkapi/cubenceline
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://YOUR_DOMAIN",
+    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
   },
   "statusLine": {
