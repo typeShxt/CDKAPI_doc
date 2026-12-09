@@ -55,6 +55,19 @@ function iconSvg(name) {
 function sidebarText(icon, label) {
   return `${iconSvg(icon)}<span class="cdk-nav-label">${escapeHtml(label)}</span>`
 }
+// VitePress local search indexes headings and body text only. A document with
+// no body (or no h1) would be unsearchable, so supply the title as an h1 and
+// the summary as the first paragraph when they are missing.
+function withHeading(d) {
+  const m = /^---\r?\n[\s\S]*?\r?\n---\r?\n?/.exec(d.text)
+  const front = m ? m[0] : ''
+  const body = d.text.slice(front.length)
+  if (/^#\s/m.test(body)) return d.text
+  const summary = /^summary: (.*)$/m.exec(front)?.[1]?.replace(/^"|"$/g, '').trim()
+  const head = `# ${d.title}\n\n${summary ? `${summary}\n\n` : ''}`
+  return front + (front.endsWith('\n') ? '' : '\n') + head + body
+}
+
 const categories = JSON.parse(fs.readFileSync(path.join(contentDir, 'categories.json'), 'utf8'))
 
 fs.rmSync(outDir, { recursive: true, force: true })
@@ -98,7 +111,7 @@ for (const locale of LOCALES) {
 
     const target = path.join(outDir, locale, cat.slug)
     fs.mkdirSync(target, { recursive: true })
-    for (const d of docs) fs.writeFileSync(path.join(target, `${d.slug}.md`), d.text)
+    for (const d of docs) fs.writeFileSync(path.join(target, `${d.slug}.md`), withHeading(d))
   }
 
   fs.mkdirSync(path.join(outDir, locale), { recursive: true })

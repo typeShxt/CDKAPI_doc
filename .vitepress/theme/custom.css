@@ -377,10 +377,35 @@ html {
     max-width: 100%;
   }
 
-  .VPNavBar.has-sidebar .title {
-    padding: 0 16px 0 24px;
-    border-right: 1px solid var(--vp-c-border);
+  /* Opaque full-width backing so scrolled sidebar items never show through. */
+  .VPNavBar.has-sidebar::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-color: var(--cdk-surface);
     border-bottom: 1px solid var(--vp-c-border);
+    pointer-events: none;
+  }
+
+  .VPNavBar.has-sidebar .wrapper {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Outer cell only; the inner <a class="title"> must not repeat padding/border. */
+  .VPNavBar.has-sidebar .container > .title {
+    box-sizing: border-box;
+    width: var(--vp-sidebar-width);
+    padding: 0 16px 0 16px;
+    border-right: 1px solid var(--vp-c-border);
+  }
+
+  .VPNavBar.has-sidebar .container > .title .VPNavBarTitle,
+  .VPNavBar.has-sidebar .container > .title .title {
+    padding: 0;
+    border: 0;
+    justify-content: flex-start;
   }
 
   .VPNavBar.has-sidebar .content {
@@ -394,7 +419,8 @@ html {
 
   /* Sidebar: same surface as the top bar, no seam, its own scroll area. */
   .VPSidebar.VPSidebar {
-    padding: calc(var(--vp-nav-height) + 16px) 12px 32px 16px;
+    top: var(--vp-nav-height);
+    padding: 16px 12px 32px 16px;
     border-right: 0;
   }
 
