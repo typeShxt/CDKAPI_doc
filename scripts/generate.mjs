@@ -138,6 +138,12 @@ fs.writeFileSync(
   `---
 layout: false
 head:
+  - - script
+    - {}
+    - location.replace('/zh/')
+  - - style
+    - {}
+    - body{visibility:hidden}
   - - meta
     - 'http-equiv': refresh
       content: '0; url=/zh/'
