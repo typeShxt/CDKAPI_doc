@@ -686,3 +686,92 @@ html {
   border-bottom-color: var(--vp-c-text-1);
   color: var(--vp-c-text-1);
 }
+
+/* ---------- Prev / next pager ---------- */
+.VPDocFooter .prev-next {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 48px;
+  padding-top: 0;
+  border-top: 0;
+}
+.VPDocFooter .prev-next .pager { width: auto; }
+.VPDocFooter .pager-link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  padding: 16px 20px 16px 56px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background-color: var(--vp-c-bg);
+  transition: border-color 0.2s, background-color 0.2s, transform 0.2s;
+}
+.VPDocFooter .pager-link.next {
+  padding: 16px 56px 16px 20px;
+  text-align: right;
+  align-items: flex-end;
+}
+.VPDocFooter .pager-link:hover {
+  border-color: var(--cdk-brand-600);
+  background-color: var(--cdk-hover-bg);
+}
+.VPDocFooter .pager-link.prev:hover { transform: translateX(-2px); }
+.VPDocFooter .pager-link.next:hover { transform: translateX(2px); }
+
+/* Direction arrow in a small square, on the outer edge of each card. */
+.VPDocFooter .pager-link::after {
+  position: absolute;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin-top: -14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--vp-c-text-2);
+  transition: color 0.2s, border-color 0.2s;
+}
+.VPDocFooter .pager-link.prev::after { content: '←'; left: 16px; }
+.VPDocFooter .pager-link.next::after { content: '→'; right: 16px; }
+.VPDocFooter .pager-link:hover::after {
+  border-color: var(--cdk-brand-600);
+  color: var(--cdk-brand-600);
+}
+
+.VPDocFooter .pager-link .desc {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--vp-c-text-3);
+}
+.VPDocFooter .pager-link .title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--vp-c-text-1);
+}
+.VPDocFooter .pager-link.next .title { flex-direction: row-reverse; }
+.VPDocFooter .pager-link .title .cdk-nav-ico { color: var(--vp-c-text-3); }
+.VPDocFooter .pager-link:hover .title,
+.VPDocFooter .pager-link:hover .title .cdk-nav-ico { color: var(--cdk-brand-600); }
+.VPDocFooter .pager-link .cdk-nav-label {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 640px) {
+  .VPDocFooter .prev-next { grid-template-columns: 1fr; }
+}
