@@ -23,7 +23,7 @@ Provide context and named questions to receive machine-readable answers. One req
 
 ### 1. Open the decision workspace
 
-Open [Playground](https://cdkapi.com/dashboard/playground?workspace=decision), select **Decision**, then **Jev**. Check the group and choose a matching key at the top right. If the page reports a mismatch, use **Switch key**. Create a matching key in [API key management](/en/guides/api-keys) if needed.
+Open [Playground](https://cdkapi.com/playground), select **Decision**, then **Jev**. Check the group and choose a matching key at the top right. If the page reports a mismatch, use **Switch key**. Create a matching key in [API key management](/en/guides/api-keys) if needed.
 
 ![Decision workspace with Jev and the typesafe-off group selected](/img/guides/jev-workspace.png)
 

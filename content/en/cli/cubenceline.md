@@ -37,8 +37,8 @@ npm install -g @cdkapi/cubenceline
 
 ## 2. Configure the status bar
 
-**Windows**
-
+::::: tabs
+:::: tab Windows
 Find or create the `~/.claude/settings.json` file and add the following configuration:
 
 ```json
@@ -59,9 +59,9 @@ Find or create the `~/.claude/settings.json` file and add the following configur
 ::: warning
 Please replace `sk-user-example` with your API Key, and replace the `command` path with your actual `.claude` file path.
 :::
+::::
 
-**macOS**
-
+:::: tab macOS
 Find or create the `~/.claude/settings.json` file and add the following configuration:
 
 ```json
@@ -82,6 +82,8 @@ Find or create the `~/.claude/settings.json` file and add the following configur
 ::: info
 Please replace `sk-user-example` with the API Key created on the CDKAPI platform.
 :::
+::::
+:::::
 
 ---
 

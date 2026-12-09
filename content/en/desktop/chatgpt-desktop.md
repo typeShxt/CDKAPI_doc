@@ -15,7 +15,7 @@ This guide targets newer ChatGPT Desktop versions using Codex configuration. See
 
 ## Before you start
 
-Install or update [ChatGPT Desktop](https://chatgpt.com/download/) and prepare a [CDKAPI API key](/en/guides/api-keys) with GPT Responses access. Check the supported model ID in [Model Plaza](https://cdkapi.com/dashboard/model-plaza).
+Install or update [ChatGPT Desktop](https://chatgpt.com/download/) and prepare a [CDKAPI API key](/en/guides/api-keys) with GPT Responses access. Check the supported model ID in [Model Plaza](https://cdkapi.com/pricing).
 
 | Setting | Example |
 | --- | --- |
@@ -28,7 +28,7 @@ Install or update [ChatGPT Desktop](https://chatgpt.com/download/) and prepare a
 
 ### 1. Import the Codex configuration
 
-In [API key management](https://cdkapi.com/dashboard/keys), click **Import CC-Switch** for the matching key and select **Codex**. The desktop app reads the same configuration.
+In [API key management](https://cdkapi.com/keys), click **Import CC-Switch** for the matching key and select **Codex**. The desktop app reads the same configuration.
 
 ![CDKAPI key import into the Codex section of CC Switch](/img/guides/cc-switch-import.png)
 
@@ -81,7 +81,7 @@ Replace the example key, save and fully restart the app. This example reads the 
 
 1. Start a new local conversation and check the selected model.
 2. Send `hi` and wait for a complete reply.
-3. Check the matching time, model and key in CDKAPI [Usage analytics](https://cdkapi.com/dashboard/analytics). A matching record confirms CDKAPI handled the request.
+3. Check the matching time, model and key in CDKAPI [Usage analytics](https://cdkapi.com/usage-logs/common). A matching record confirms CDKAPI handled the request.
 
 A working model connection does not guarantee access to every desktop plugin or cloud feature; availability also depends on the client, account and provider.
 

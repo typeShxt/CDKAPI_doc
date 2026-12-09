@@ -40,7 +40,7 @@ npm install -g @openai/codex
 
 ### 1. Import your key
 
-Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/dashboard/keys), click **Import CC-Switch**, choose **Codex**, and confirm the import.
+Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/keys), click **Import CC-Switch**, choose **Codex**, and confirm the import.
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -82,23 +82,23 @@ Send `hi` and confirm that a reply arrives.
 
 Skip this if you configured CC Switch.
 
-:::: details Show manual configuration steps
-The examples use `gpt-6.1-sol`. Before configuring it, confirm in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) that your key’s group supports this model and the Responses protocol. To use another model, replace `model` with its exact ID from the current catalog.
+:::::::: details Show manual configuration steps
+The examples use `gpt-6.1-sol`. Before configuring it, confirm in [Model Plaza](https://cdkapi.com/pricing) that your key’s group supports this model and the Responses protocol. To use another model, replace `model` with its exact ID from the current catalog.
 
 Save two files in `.codex`: `auth.json` holds your key, and `config.toml` selects the model and endpoint. Back up existing files first. If you previously signed in with ChatGPT, the `auth.json` below switches authentication to your CDKAPI API key.
 
-**Windows**
-
-#### 1. Open Configuration Directory
-
+::::::: tabs
+:::::: tab Windows
+::::: steps
+:::: step Open Configuration Directory
 Go to the `.codex` folder in your user directory: `C:\Users\YourUsername\.codex`
 
 ::: warning
 If you cannot see the folder, you need to enable "Show hidden items" in File Explorer. If the folder doesn't exist, create it manually.
 :::
+::::
 
-#### 2. Create config.toml
-
+::: step Create config.toml
 Create `config.toml` file:
 
 **config.toml**
@@ -115,9 +115,9 @@ base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
+:::
 
-#### 3. Create auth.json
-
+::: step Create auth.json
 Create `auth.json` in the same `.codex` directory. Replace the example value with your CDKAPI key; keep the field name `OPENAI_API_KEY` unchanged.
 
 **auth.json**
@@ -127,23 +127,25 @@ Create `auth.json` in the same `.codex` directory. Replace the example value wit
   "OPENAI_API_KEY": "sk-user-replace-with-your-key"
 }
 ```
+:::
 
-#### 4. Verify Configuration
-
+::: step Verify Configuration
 Save both files, run `codex` in your project directory, and send `hi` to check the reply.
+:::
+:::::
+::::::
 
-**macOS / Linux**
-
-#### 1. Create Configuration Directory
-
+::::: tab macOS / Linux
+:::: steps
+::: step Create Configuration Directory
 Create configuration directory:
 
 ```bash
 mkdir -p ~/.codex
 ```
+:::
 
-#### 2. Create config.toml
-
+::: step Create config.toml
 Create `~/.codex/config.toml` file:
 
 **config.toml**
@@ -160,9 +162,9 @@ base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
+:::
 
-#### 3. Create auth.json
-
+::: step Create auth.json
 Create `auth.json` in the same `.codex` directory. Replace the example value with your CDKAPI key; keep the field name `OPENAI_API_KEY` unchanged.
 
 **auth.json**
@@ -172,10 +174,14 @@ Create `auth.json` in the same `.codex` directory. Replace the example value wit
   "OPENAI_API_KEY": "sk-user-replace-with-your-key"
 }
 ```
+:::
 
-#### 4. Verify Configuration
-
+::: step Verify Configuration
 Save both files, run `codex` in your project directory, and send `hi` to check the reply.
+:::
+::::
+:::::
+:::::::
 
 ---
 
@@ -184,7 +190,7 @@ Save both files, run `codex` in your project directory, and send `hi` to check t
 `cli_auth_credentials_store = "file"` selects `auth.json` for credentials, and `requires_openai_auth = true` lets the CDKAPI provider use that API key. Remove the old `env_key` field from the CDKAPI provider; no terminal key variable is needed. If you set a custom `CODEX_HOME`, place both files there. See [official authentication documentation](https://learn.chatgpt.com/docs/auth#alternative-model-providers).
 
 Run `codex --version` after installation. Inside the CLI, use `/status` to inspect session settings and confirm the intended model and provider.
-::::
+::::::::
 
 ## Advanced reading
 
@@ -194,7 +200,7 @@ Run `codex --version` after installation. Inside the CLI, use `/status` to inspe
 
 1. Start the client in an empty practice directory and check the model against the key group.
 2. Send `hi` and wait for the full reply.
-3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/dashboard/analytics). Tests may incur charges.
+3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/usage-logs/common). Tests may incur charges.
 4. After basic connectivity works, test file or tool features in the practice directory.
 
 **Success check**: a reply arrives and CDKAPI records the matching request. A startup screen alone does not verify integration.

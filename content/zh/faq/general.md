@@ -22,7 +22,7 @@ sort: 0
 ## API Key 相关
 
 ::: details API Key 丢失了怎么办？
-登录[密钥管理](https://cdkapi.com/dashboard/keys)，在对应卡片使用复制按钮。如果怀疑密钥已经泄露，立即停用旧密钥，创建新密钥并更新客户端，检查异常用量；迁移完成后再删除旧密钥。详见[密钥管理指南](/zh/guides/api-keys)。
+登录[密钥管理](https://cdkapi.com/keys)，在对应卡片使用复制按钮。如果怀疑密钥已经泄露，立即停用旧密钥，创建新密钥并更新客户端，检查异常用量；迁移完成后再删除旧密钥。详见[密钥管理指南](/zh/guides/api-keys)。
 :::
 
 ::: details 如何设置密钥权限和限额？
@@ -38,7 +38,7 @@ CDKAPI 支持创建多个 API Key，建议为不同的项目或环境（开发�
 ## 充值与计费
 
 ::: details 如何充值或购买额度？
-打开[钱包](https://cdkapi.com/dashboard/subscription)，按页面选择充值金额，在支付页面核对付款方式和金额。到账后检查余额与交易记录，详见[充值与额度](/zh/guides/wallet)。
+打开[钱包](https://cdkapi.com/wallet)，按页面选择充值金额，在支付页面核对付款方式和金额。到账后检查余额与交易记录，详见[充值与额度](/zh/guides/wallet)。
 :::
 
 ::: details CDKAPI 提供订阅套餐吗？
@@ -46,7 +46,7 @@ CDKAPI 按量计费，不提供月度订阅。您可以按需充值余额，调�
 :::
 
 ::: details 如何查看消费记录？
-进入[用量页面](https://cdkapi.com/dashboard/analytics)查看请求日志和扣费；充值交易记录在钱包内查看。详见[用量查询与排错](/zh/guides/usage)。
+进入[用量页面](https://cdkapi.com/usage-logs/common)查看请求日志和扣费；充值交易记录在钱包内查看。详见[用量查询与排错](/zh/guides/usage)。
 :::
 
 ::: details 邀请奖励如何使用？
@@ -90,7 +90,7 @@ CDKAPI 按量计费，不提供月度订阅。您可以按需充值余额，调�
 :::
 
 ::: details 如何查看 API 调用日志？
-进入[用量页面](https://cdkapi.com/dashboard/analytics)的日志区域，按时间、密钥或模型筛选，可以核对：
+进入[用量页面](https://cdkapi.com/usage-logs/common)的日志区域，按时间、密钥或模型筛选，可以核对：
 
 - 请求时间
 - 使用的模型

@@ -21,7 +21,7 @@ sort: 2
 
 ## 1. Prepare the app and key
 
-Open DeepSeek Harness and prepare a [CDKAPI API key](/en/guides/api-keys). Search for `gpt-6.1-sol` in the [Model Plaza](https://cdkapi.com/dashboard/model-plaza) and check that your key permits a group supporting **Responses**. Choose either setup method below.
+Open DeepSeek Harness and prepare a [CDKAPI API key](/en/guides/api-keys). Search for `gpt-6.1-sol` in the [Model Plaza](https://cdkapi.com/pricing) and check that your key permits a group supporting **Responses**. Choose either setup method below.
 
 ## Option 1: Configure inside Harness
 
@@ -65,7 +65,7 @@ Click **Fetch model list**, select `gpt-6.1-sol` or another available Codex mode
 
 ## 4. Choose a model and start chatting
 
-Create a session, open the model picker below the prompt, and select `gpt-6.1-sol` under **CDKAPI**. Send `hi` and wait for a reply. Check the matching request in [Usage analytics](https://cdkapi.com/dashboard/analytics).
+Create a session, open the model picker below the prompt, and select `gpt-6.1-sol` under **CDKAPI**. Send `hi` and wait for a reply. Check the matching request in [Usage analytics](https://cdkapi.com/usage-logs/common).
 
 ![DeepSeek Harness running CDKAPI gpt-6.1-sol with a successful reply to hi](/img/guides/harness-codex-chat.png)
 
@@ -77,5 +77,5 @@ Create a session, open the model picker below the prompt, and select `gpt-6.1-so
 | --- | --- |
 | CDKAPI missing from model picker | Confirm the provider has models and appears under Added in CC Switch |
 | 404 | Check protocol and URL; Codex models use Responses with a /v1 endpoint |
-| Model fetching fails | Check key and endpoint; confirm an available ID in the [Model Plaza](https://cdkapi.com/dashboard/model-plaza) |
+| Model fetching fails | Check key and endpoint; confirm an available ID in the [Model Plaza](https://cdkapi.com/pricing) |
 | 401 or model access denied | Check key status, group and model availability |

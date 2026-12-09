@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig, type DefaultTheme } from 'vitepress'
-import { cardsPlugin } from './cards'
+import { cardsPlugin, stepsAndTabsPlugin } from './cards'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -65,9 +65,12 @@ export default defineConfig({
   // Document bodies are written by administrators in the dashboard; raw HTML stays text.
   markdown: {
     lineNumbers: false,
+    // VitePress treats an empty label as unset, so a zero-width space hides the default label.
+    container: { tipLabel: '\u200b', warningLabel: '\u200b', dangerLabel: '\u200b', infoLabel: '\u200b' },
     config: (md) => {
       md.set({ html: false })
       md.use(cardsPlugin, cardIcons)
+      md.use(stepsAndTabsPlugin)
     },
   },
   // Dev server port. Override with `PORT=xxxx bun run dev`. Default avoids Vite's 5173.

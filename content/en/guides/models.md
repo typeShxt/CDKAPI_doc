@@ -7,7 +7,7 @@ sort: 5
 
 # Models and groups
 
-[Sign in](/en/guides/account) and open [Model Plaza](https://cdkapi.com/dashboard/model-plaza). A model determines capabilities; a group determines accessible models, protocols and billing configuration. The same model can have different pricing or availability across groups.
+[Sign in](/en/guides/account) and open [Model Plaza](https://cdkapi.com/pricing). A model determines capabilities; a group determines accessible models, protocols and billing configuration. The same model can have different pricing or availability across groups.
 
 ## Start with your use case
 
@@ -37,7 +37,7 @@ sort: 5
 
 Similar model names do not imply identical protocols. Groups may list formats such as Messages, Responses or Chat Completions; follow the current group information and client guide. “OpenAI support” alone does not establish compatibility with every client.
 
-Check the API address in [Supported Endpoints](https://cdkapi.com/dashboard/endpoints) or the [endpoint guide](/en/guides/endpoints), then follow the client guide for the required path. Website URLs, model identifiers and API addresses are separate settings.
+Check the API address in [API Info on the dashboard overview](https://cdkapi.com/dashboard/overview) or the [endpoint guide](/en/guides/endpoints), then follow the client guide for the required path. Website URLs, model identifiers and API addresses are separate settings.
 
 ![Model detail showing protocol, base pricing and group pricing](/img/guides/kimi-model-detail.png)
 
@@ -55,7 +55,7 @@ Use Model Plaza to choose, then verify actual consumption in [usage logs](/en/gu
 | --- | --- |
 | Cannot find a model | Check search terms and provider/group filters, plus current account and group availability. |
 | Visible model fails in a client | Check the key's group, exact model identifier, protocol and client restrictions. |
-| Group is degraded or under maintenance | Read [Service Status](https://cdkapi.com/dashboard/service-status); wait or select another compatible group as appropriate. |
+| Group is degraded or under maintenance | Read Service Status; wait or select another compatible group as appropriate. |
 | Cost changes after switching groups | New requests use the new group's pricing. Review its rates and your logs. |
 
 ## Next step

@@ -19,21 +19,23 @@ Follow the [beginner guide](/en/start/beginner) to have your first conversation 
 
 A **terminal** is a window where you type commands for your computer to run. A **browser** opens websites, and an **editor** changes files. Enter terminal commands in the terminal, not in a browser's address bar or a chat box. Some editors include a terminal panel, but we will use a separate system window for this exercise.
 
-**macOS**
-
+:::: tabs
+::: tab macOS
 1. Press **Command + Space** to open Spotlight search.
 2. Type `Terminal` and press Return to open the Terminal app.
 3. Look for a cursor where you can type. Text before it may include your username, location, and `%` or `$`. This is the **prompt**, not part of the command to copy.
 
 If the shortcut does not open search, open Terminal from **Applications → Utilities** instead.
+:::
 
-**Windows**
-
+::: tab Windows
 1. Open the **Start menu** and search for `PowerShell`.
 2. Open **Windows PowerShell** or **PowerShell** normally. You do not need “Run as administrator.”
 3. Look for a cursor after text such as `PS C:\Users\YourName>`. That text is the **prompt**, not part of the command to copy.
 
 If Windows Terminal opens, select its **PowerShell** tab. This page uses PowerShell, not Command Prompt (cmd).
+:::
+::::
 
 ## 2 Run your first command
 

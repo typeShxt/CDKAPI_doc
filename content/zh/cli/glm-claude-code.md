@@ -74,7 +74,7 @@ sort: 4
 claude
 ```
 
-通过 `/model glm-5.3` 确认模型，发送 `hi`。收到回复后，在 [CDKAPI 使用分析](https://cdkapi.com/dashboard/analytics)核对实际调用的模型。
+通过 `/model glm-5.3` 确认模型，发送 `hi`。收到回复后，在 [CDKAPI 使用分析](https://cdkapi.com/usage-logs/common)核对实际调用的模型。
 
 ![Claude Code 切换到 glm-5.3 后发送 hi 并成功收到回复](/img/guides/glm-claude-code-chat.png)
 

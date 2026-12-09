@@ -40,7 +40,7 @@ npm install -g @openai/codex
 
 ### 1. 导入密钥
 
-安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/dashboard/keys)点击 **Import CC-Switch**，选择 **Codex**，确认导入。
+安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/keys)点击 **Import CC-Switch**，选择 **Codex**，确认导入。
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -82,23 +82,23 @@ codex
 
 已用 CC Switch 完成配置可跳过。
 
-:::: details 展开手动配置步骤
-以下示例使用 `gpt-6.1-sol`。配置前，请在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认密钥所属分组支持该模型和 Responses 协议。换用其他模型时，将 `model` 改成模型广场中的完整 ID；型号和可用性以当前列表为准。
+:::::::: details 展开手动配置步骤
+以下示例使用 `gpt-6.1-sol`。配置前，请在[模型广场](https://cdkapi.com/pricing)确认密钥所属分组支持该模型和 Responses 协议。换用其他模型时，将 `model` 改成模型广场中的完整 ID；型号和可用性以当前列表为准。
 
 在 `.codex` 目录中保存两个文件：`auth.json` 存放密钥，`config.toml` 设置模型与接口地址。已有文件先备份；如果之前使用 ChatGPT 登录，下面的 `auth.json` 会将认证切换为 CDKAPI API Key。
 
-**Windows**
-
-#### 1. 打开配置目录
-
+::::::: tabs
+:::::: tab Windows
+::::: steps
+:::: step 打开配置目录
 进入用户目录下的 `.codex` 文件夹：`C:\Users\你的用户名\.codex`
 
 ::: warning
 如果看不到该文件夹，需要在资源管理器中开启"显示隐藏的项目"。如果没有该文件夹，需要手动创建。
 :::
+::::
 
-#### 2. 创建 config.toml
-
+::: step 创建 config.toml
 创建 `config.toml` 文件：
 
 **config.toml**
@@ -115,9 +115,9 @@ base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
+:::
 
-#### 3. 创建 auth.json
-
+::: step 创建 auth.json
 在同一个 `.codex` 目录创建 `auth.json`，将示例值替换为自己的 CDKAPI Key。字段名 `OPENAI_API_KEY` 保持不变。
 
 **auth.json**
@@ -127,23 +127,25 @@ requires_openai_auth = true
   "OPENAI_API_KEY": "sk-user-替换为你的密钥"
 }
 ```
+:::
 
-#### 4. 验证配置
-
+::: step 验证配置
 保存两个文件后，在项目目录运行 `codex`，输入 `hi`，确认收到回复。
+:::
+:::::
+::::::
 
-**macOS / Linux**
-
-#### 1. 创建配置目录
-
+::::: tab macOS / Linux
+:::: steps
+::: step 创建配置目录
 创建配置目录：
 
 ```bash
 mkdir -p ~/.codex
 ```
+:::
 
-#### 2. 创建 config.toml
-
+::: step 创建 config.toml
 创建 `~/.codex/config.toml` 文件：
 
 **config.toml**
@@ -160,9 +162,9 @@ base_url = "https://cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
+:::
 
-#### 3. 创建 auth.json
-
+::: step 创建 auth.json
 在同一个 `.codex` 目录创建 `auth.json`，将示例值替换为自己的 CDKAPI Key。字段名 `OPENAI_API_KEY` 保持不变。
 
 **auth.json**
@@ -172,10 +174,14 @@ requires_openai_auth = true
   "OPENAI_API_KEY": "sk-user-替换为你的密钥"
 }
 ```
+:::
 
-#### 4. 验证配置
-
+::: step 验证配置
 保存两个文件后，在项目目录运行 `codex`，输入 `hi`，确认收到回复。
+:::
+::::
+:::::
+:::::::
 
 ---
 
@@ -184,7 +190,7 @@ requires_openai_auth = true
 `cli_auth_credentials_store = "file"` 指定从 `auth.json` 读取认证，`requires_openai_auth = true` 让 CDKAPI 服务商使用其中的 API Key。删除 CDKAPI 配置中旧的 `env_key` 字段，无需再设置终端密钥变量。若自定义了 `CODEX_HOME`，两个文件都放到该目录。详见[官方认证说明](https://learn.chatgpt.com/docs/auth#alternative-model-providers)。
 
 安装后先运行 `codex --version`。启动后使用 `/status` 核对当前会话设置，确认模型和服务商符合预期。
-::::
+::::::::
 
 ## 进阶阅读
 
@@ -194,7 +200,7 @@ requires_openai_auth = true
 
 1. 在空的练习目录启动客户端，确认所选模型与密钥分组匹配。
 2. 输入 `hi`，等待完整回复。
-3. 打开 CDKAPI [用量页面](https://cdkapi.com/dashboard/analytics)，核对请求时间、模型、Key 和状态；测试也可能计费。
+3. 打开 CDKAPI [用量页面](https://cdkapi.com/usage-logs/common)，核对请求时间、模型、Key 和状态；测试也可能计费。
 4. 确认基础连接后，再在练习目录使用文件或工具功能。
 
 **完成标志**：收到回复，并能在 CDKAPI 找到对应请求。只出现启动界面不代表接入成功。

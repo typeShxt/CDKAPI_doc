@@ -7,7 +7,7 @@ sort: 5
 
 # 模型与分组
 
-先[登录](/zh/guides/account)，打开[模型广场](https://cdkapi.com/dashboard/model-plaza)。模型决定能力，分组决定可调用范围、接口协议与计费配置。同名模型在不同分组中的价格和可用情况可能不同。
+先[登录](/zh/guides/account)，打开[模型广场](https://cdkapi.com/pricing)。模型决定能力，分组决定可调用范围、接口协议与计费配置。同名模型在不同分组中的价格和可用情况可能不同。
 
 ## 选模型前先确定用途
 
@@ -37,7 +37,7 @@ sort: 5
 
 模型名字相似不代表协议相同。分组可能标记 Messages、Responses、Chat Completions 等接口格式；以当前页面和客户端教程为准。不要仅凭“支持 OpenAI”就认定所有客户端都兼容。
 
-API 地址从[支持的端点](https://cdkapi.com/dashboard/endpoints)或[线路说明](/zh/guides/endpoints)核对，再按客户端教程填写路径。官网地址、模型名称和 API 地址分别填在不同位置。
+API 地址从[控制台总览的「API 信息」](https://cdkapi.com/dashboard/overview)或[线路说明](/zh/guides/endpoints)核对，再按客户端教程填写路径。官网地址、模型名称和 API 地址分别填在不同位置。
 
 ![模型详情中的支持协议、基础价格与分组价格](/img/guides/kimi-model-detail.png)
 
@@ -55,7 +55,7 @@ API 地址从[支持的端点](https://cdkapi.com/dashboard/endpoints)或[线路
 | --- | --- |
 | 找不到模型 | 检查搜索词、厂商或分组筛选，确认当前账户与分组是否可用。 |
 | 模型可见但客户端不能调用 | 核对密钥分组、模型标识、协议与客户端使用限制。 |
-| 分组异常或维护 | 查看[服务运行状态](https://cdkapi.com/dashboard/service-status)，按提示等待或选择符合要求的其他分组。 |
+| 分组异常或维护 | 查看服务运行状态，按提示等待或选择符合要求的其他分组。 |
 | 改了分组后费用不同 | 新请求按新分组计费；重新核对价格和日志。 |
 
 ## 下一步

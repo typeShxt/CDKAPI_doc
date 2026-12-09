@@ -56,7 +56,7 @@ OpenCode 请直接看 [OpenCode + CC Switch 图文教程](/zh/tools/opencode)。
 
 ## 1. 从 CDKAPI 导入
 
-打开[API Key 页面](https://cdkapi.com/dashboard/keys)，点击密钥卡片上的 **Import CC-Switch**，选择 **Codex**，允许浏览器打开 CC Switch 并确认导入。
+打开[API Key 页面](https://cdkapi.com/keys)，点击密钥卡片上的 **Import CC-Switch**，选择 **Codex**，允许浏览器打开 CC Switch 并确认导入。
 
 ![CDKAPI 控制台中的 CC Switch 导入目标选择](/img/guides/cc-switch-import.png)
 
@@ -72,7 +72,7 @@ OpenCode 请直接看 [OpenCode + CC Switch 图文教程](/zh/tools/opencode)。
 
 ## 3. 设置默认模型
 
-核对请求地址为 `https://cdkapi.com/v1`，在 **默认模型** 填入当前密钥分组支持的完整模型 ID，见[模型广场](https://cdkapi.com/dashboard/model-plaza)。
+核对请求地址为 `https://cdkapi.com/v1`，在 **默认模型** 填入当前密钥分组支持的完整模型 ID，见[模型广场](https://cdkapi.com/pricing)。
 
 ![CC Switch 编辑页面中的默认模型](/img/guides/cc-switch-model.jpg)
 
@@ -96,7 +96,7 @@ Claude Code 和 Gemini 的导入地址为 `https://cdkapi.com`，不带 `/v1`。
 codex
 ```
 
-发送“请只回复连接成功”。收到回复后，到[使用分析](https://cdkapi.com/dashboard/analytics)核对本次请求即可。
+发送“请只回复连接成功”。收到回复后，到[使用分析](https://cdkapi.com/usage-logs/common)核对本次请求即可。
 
 ## 常见问题
 

@@ -40,7 +40,7 @@ agy --version
 
 ## 2. 准备 CDKAPI Key
 
-在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认所需 Gemini 模型支持原生协议，再创建对应分组的 [API Key](/zh/guides/api-keys)。不要照搬其他平台的分组名称。
+在[模型广场](https://cdkapi.com/pricing)确认所需 Gemini 模型支持原生协议，再创建对应分组的 [API Key](/zh/guides/api-keys)。不要照搬其他平台的分组名称。
 
 ## 3. 配置网关与模型
 

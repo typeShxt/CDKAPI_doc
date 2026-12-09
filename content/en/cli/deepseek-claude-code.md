@@ -72,7 +72,7 @@ Open a terminal in your project and run:
 claude
 ```
 
-Select the model with `/model deepseek-flash`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://cdkapi.com/dashboard/analytics).
+Select the model with `/model deepseek-flash`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://cdkapi.com/usage-logs/common).
 
 ![Claude Code successfully replies to hi after switching to deepseek-flash](/img/guides/deepseek-claude-code-chat.png)
 

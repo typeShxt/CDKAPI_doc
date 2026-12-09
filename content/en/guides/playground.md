@@ -7,7 +7,7 @@ sort: 7
 
 # Playground guide
 
-[Playground](https://cdkapi.com/dashboard/playground) lets you try enabled models in your browser. New users can start with [Your first AI chat](/en/start/beginner). Browser requests consume account credit; this is not a free testing endpoint.
+[Playground](https://cdkapi.com/playground) lets you try enabled models in your browser. New users can start with [Your first AI chat](/en/start/beginner). Browser requests consume account credit; this is not a free testing endpoint.
 
 ## Select a model, group and key
 

@@ -22,7 +22,7 @@ The examples use the API endpoint `https://cdkapi.com`. Codex requires `/v1` aft
 ## API Key Related
 
 ::: details What to do if I lost my API key?
-Open [API Keys](https://cdkapi.com/dashboard/keys) and use the copy button on the matching card. If you suspect exposure, disable the old key immediately, create a replacement, update clients and inspect unusual usage. Delete the old key after migration. See [API key management](/en/guides/api-keys).
+Open [API Keys](https://cdkapi.com/keys) and use the copy button on the matching card. If you suspect exposure, disable the old key immediately, create a replacement, update clients and inspect unusual usage. Delete the old key after migration. See [API key management](/en/guides/api-keys).
 :::
 
 ::: details How to set key permissions and limits?
@@ -38,7 +38,7 @@ CDKAPI supports creating multiple API keys. It's recommended to create independe
 ## Billing and Payment
 
 ::: details How to recharge or purchase credits?
-Open [Wallet](https://cdkapi.com/dashboard/subscription), select an amount and review the payment method and amount at checkout. Check your balance and transaction records afterward. See [Wallet and balance](/en/guides/wallet).
+Open [Wallet](https://cdkapi.com/wallet), select an amount and review the payment method and amount at checkout. Check your balance and transaction records afterward. See [Wallet and balance](/en/guides/wallet).
 :::
 
 ::: details Does CDKAPI offer subscriptions?
@@ -46,7 +46,7 @@ CDKAPI uses pay-as-you-go billing and does not offer monthly subscriptions. Rech
 :::
 
 ::: details How to view consumption records?
-Open [Usage](https://cdkapi.com/dashboard/analytics) for request logs and charges. Recharge transactions are in Wallet. See [Usage and troubleshooting](/en/guides/usage).
+Open [Usage](https://cdkapi.com/usage-logs/common) for request logs and charges. Recharge transactions are in Wallet. See [Usage and troubleshooting](/en/guides/usage).
 :::
 
 ::: details How do referral rewards work?
@@ -90,7 +90,7 @@ See the public [model catalog](https://cdkapi.com/models) for active model ident
 :::
 
 ::: details How to view API call logs?
-Open the logs section in [Usage](https://cdkapi.com/dashboard/analytics), filter by time, key or model, and inspect:
+Open the logs section in [Usage](https://cdkapi.com/usage-logs/common), filter by time, key or model, and inspect:
 
 - Request time
 - Model used

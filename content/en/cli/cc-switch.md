@@ -54,7 +54,7 @@ For OpenCode, use the [OpenCode + CC Switch walkthrough](/en/tools/opencode). Th
 
 ## 1. Import from CDKAPI
 
-Open [API keys](https://cdkapi.com/dashboard/keys), click **Import CC-Switch** on your key card, and select **Codex**. Allow the browser to open CC Switch and confirm the import.
+Open [API keys](https://cdkapi.com/keys), click **Import CC-Switch** on your key card, and select **Codex**. Allow the browser to open CC Switch and confirm the import.
 
 ![CDKAPI dialog for choosing a CC Switch import target](/img/guides/cc-switch-import.png)
 
@@ -70,7 +70,7 @@ Select **Codex** in the CC Switch sidebar, find **CDKAPI Codex**, and click the 
 
 ## 3. Set the default model
 
-Check the request URL is `https://cdkapi.com/v1`. Set **Default model** to a full model ID supported by your key group; see the [model plaza](https://cdkapi.com/dashboard/model-plaza).
+Check the request URL is `https://cdkapi.com/v1`. Set **Default model** to a full model ID supported by your key group; see the [model plaza](https://cdkapi.com/pricing).
 
 ![Default model field in the CC Switch editor](/img/guides/cc-switch-model.jpg)
 
@@ -94,7 +94,7 @@ Return to the list, click **Switch** on the CDKAPI card, and check that it shows
 codex
 ```
 
-Send “Reply only: connection successful.” After receiving a reply, check the matching request in [usage analytics](https://cdkapi.com/dashboard/analytics).
+Send “Reply only: connection successful.” After receiving a reply, check the matching request in [usage analytics](https://cdkapi.com/usage-logs/common).
 
 ## Common questions
 

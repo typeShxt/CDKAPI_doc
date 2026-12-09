@@ -579,3 +579,110 @@ html {
   color: var(--vp-c-text-2);
 }
 .vp-doc .cdk-cards-list > a.cdk-card + a.cdk-card { margin-top: 0; }
+
+/* The reference site shows no "#" permalink next to headings. */
+.vp-doc .header-anchor {
+  display: none;
+}
+
+/* Callout labels (INFO/TIP/...) are replaced by a zero-width space in config.ts,
+   so collapse the title line. No callout in the content uses a custom title. */
+.vp-doc .custom-block-title {
+  height: 0;
+  margin: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+
+/* Code blocks: the reference site shows no language tag in the corner. */
+.vp-doc div[class*='language-'] > span.lang {
+  display: none;
+}
+
+/* ---------- ::: steps (numbered timeline) ---------- */
+.vp-doc .cdk-steps {
+  position: relative;
+  margin: 32px 0;
+  counter-reset: cdk-step;
+}
+.vp-doc .cdk-step {
+  position: relative;
+  padding: 0 0 24px 44px;
+  counter-increment: cdk-step;
+}
+.vp-doc .cdk-step:last-child { padding-bottom: 0; }
+.vp-doc .cdk-step::before {
+  content: counter(cdk-step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 50%;
+  background: var(--vp-c-bg-soft);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+}
+.vp-doc .cdk-step::after {
+  content: '';
+  position: absolute;
+  left: 13px;
+  top: 28px;
+  bottom: -4px;
+  width: 1px;
+  background: var(--vp-c-divider);
+}
+.vp-doc .cdk-step:last-child::after { display: none; }
+.cdk-step-head {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 28px;
+  color: var(--vp-c-text-1);
+}
+.cdk-step-body > :first-child { margin-top: 0; }
+.cdk-step-body > :last-child { margin-bottom: 0; }
+
+/* ---------- ::: tabs (radio-driven, no JS) ---------- */
+.vp-doc .cdk-tabs { margin: 24px 0; }
+.cdk-tab-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.cdk-tab-bar {
+  display: flex;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+.cdk-tab-label {
+  margin-bottom: -1px;
+  padding: 8px 16px;
+  border-bottom: 2px solid transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--vp-c-text-3);
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+.cdk-tab-label:hover { color: var(--vp-c-text-2); }
+.cdk-tab-panel { display: none; padding-top: 16px; }
+
+/* data-i is the panel index; show the panel matching the checked radio. */
+.cdk-tabs:has(> .cdk-tab-radio:nth-of-type(1):checked) > .cdk-tab-panel[data-i='0'],
+.cdk-tabs:has(> .cdk-tab-radio:nth-of-type(2):checked) > .cdk-tab-panel[data-i='1'],
+.cdk-tabs:has(> .cdk-tab-radio:nth-of-type(3):checked) > .cdk-tab-panel[data-i='2'],
+.cdk-tabs:has(> .cdk-tab-radio:nth-of-type(4):checked) > .cdk-tab-panel[data-i='3'] { display: block; }
+
+.cdk-tabs:has(> .cdk-tab-radio:nth-of-type(1):checked) > .cdk-tab-bar > .cdk-tab-label:nth-child(1),
+.cdk-tabs:has(> .cdk-tab-radio:nth-of-type(2):checked) > .cdk-tab-bar > .cdk-tab-label:nth-child(2),
+.cdk-tabs:has(> .cdk-tab-radio:nth-of-type(3):checked) > .cdk-tab-bar > .cdk-tab-label:nth-child(3),
+.cdk-tabs:has(> .cdk-tab-radio:nth-of-type(4):checked) > .cdk-tab-bar > .cdk-tab-label:nth-child(4) {
+  border-bottom-color: var(--vp-c-text-1);
+  color: var(--vp-c-text-1);
+}

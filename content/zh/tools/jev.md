@@ -25,7 +25,7 @@ sort: 5
 
 ### 1. 打开决策工作区
 
-进入 [Playground](https://cdkapi.com/dashboard/playground?workspace=decision)，点击 **决策**，选择 **Jev**。核对模型分组，再在右上角选择属于该分组的 Key；若提示不匹配，点击页面提供的 **切换 Key**。
+进入 [Playground](https://cdkapi.com/playground)，点击 **决策**，选择 **Jev**。核对模型分组，再在右上角选择属于该分组的 Key；若提示不匹配，点击页面提供的 **切换 Key**。
 
 没有合适的 Key？先到[密钥管理](/zh/guides/api-keys)创建对应分组的密钥。
 

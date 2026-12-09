@@ -54,7 +54,7 @@ See the setup guide for your client for configuration examples. API request path
 
 ## Where to enter the URL
 
-Copy an API hostname from the dashboard [Endpoints page](https://cdkapi.com/dashboard/endpoints) or the route table above. `https://cdkapi.com/dashboard` is the management website, not an API endpoint.
+Copy an API hostname from the dashboard [Overview page (API Info panel)](https://cdkapi.com/dashboard/overview) or the route table above. `https://cdkapi.com/dashboard/overview` is the management website, not an API endpoint.
 
 Distinguish the API root, a client's Base URL and a complete request URL:
 

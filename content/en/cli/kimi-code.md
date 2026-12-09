@@ -51,7 +51,7 @@ Next, configure your CDKAPI model and key before starting Kimi Code.
 
 ## 2. Prepare a model and key
 
-Create a [CDKAPI API key](/en/guides/api-keys). Search for `kimi-k3.1-pro` in the [Model Plaza](https://cdkapi.com/dashboard/model-plaza). The example group currently supports **Messages**, so use **Anthropic Messages** below.
+Create a [CDKAPI API key](/en/guides/api-keys). Search for `kimi-k3.1-pro` in the [Model Plaza](https://cdkapi.com/pricing). The example group currently supports **Messages**, so use **Anthropic Messages** below.
 
 ![Kimi model group showing Messages support](/img/guides/kimi-model-detail.png)
 
@@ -108,7 +108,7 @@ Open a terminal in your project and run:
 kimi
 ```
 
-Use `/model` to select the CDKAPI Kimi model, then send `hi`. After receiving a reply, check the model and request in [CDKAPI usage analytics](https://cdkapi.com/dashboard/analytics).
+Use `/model` to select the CDKAPI Kimi model, then send `hi`. After receiving a reply, check the model and request in [CDKAPI usage analytics](https://cdkapi.com/usage-logs/common).
 
 ![Kimi Code terminal using kimi-k3 with a successful reply to hi](/img/guides/kimi-code-chat.png)
 

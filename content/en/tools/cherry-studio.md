@@ -22,7 +22,7 @@ sort: 3
 
 ## 1. Prepare the app and key
 
-Install [Cherry Studio](https://www.cherryai.com/), prepare a key on the CDKAPI [API Keys page](https://cdkapi.com/dashboard/keys). Fetch the model list directly after configuring the provider.
+Install [Cherry Studio](https://www.cherryai.com/), prepare a key on the CDKAPI [API Keys page](https://cdkapi.com/keys). Fetch the model list directly after configuring the provider.
 
 ## 2. Add the CDKAPI provider
 
@@ -51,7 +51,7 @@ Click **Sync models** (called **Fetch models** in some versions) to load the lis
 *After fetching, search for a model and click + to add it. Green rows are already added.*
 
 ::: details Manual entry if fetching fails or a model is missing
-Check the endpoint and key first. Confirm the model is available to your group in the [Model Plaza](https://cdkapi.com/dashboard/model-plaza), click **+**, enter its complete ID, and select **Chat** as the purpose.
+Check the endpoint and key first. Confirm the model is available to your group in the [Model Plaza](https://cdkapi.com/pricing), click **+**, enter its complete ID, and select **Chat** as the purpose.
 
 ![Cherry Studio manual model form](/img/guides/cherry-model.jpg)
 
@@ -60,7 +60,7 @@ Check the endpoint and key first. Confirm the model is available to your group i
 
 ## 4. Start a conversation
 
-Create a new chat, select your model under **CDKAPI**, and send `hi`. Check the matching request in [Usage analytics](https://cdkapi.com/dashboard/analytics) after receiving a reply.
+Create a new chat, select your model under **CDKAPI**, and send `hi`. Check the matching request in [Usage analytics](https://cdkapi.com/usage-logs/common) after receiving a reply.
 
 ![Cherry Studio using CDKAPI GPT-6.1 Sol with a successful reply to hi](/img/guides/cherry-codex-chat.png)
 

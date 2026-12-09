@@ -74,7 +74,7 @@ Open a terminal in your project and run:
 claude
 ```
 
-Select the model with `/model glm-5.3`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://cdkapi.com/dashboard/analytics).
+Select the model with `/model glm-5.3`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://cdkapi.com/usage-logs/common).
 
 ![Claude Code successfully replies to hi after switching to glm-5.3](/img/guides/glm-claude-code-chat.png)
 

@@ -72,7 +72,7 @@ Modify the `model` field in `config.toml` file, for example:
 model = "gpt-6.1-sol"
 ```
 
-This matches the [Codex setup guide](/en/cli/codex). Choose a model supported by your key’s group in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) and use its exact ID; a group name is not a model ID.
+This matches the [Codex setup guide](/en/cli/codex). Choose a model supported by your key’s group in [Model Plaza](https://cdkapi.com/pricing) and use its exact ID; a group name is not a model ID.
 :::
 
 ---

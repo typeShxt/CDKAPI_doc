@@ -30,47 +30,53 @@ The examples use the API endpoint `https://cdkapi.com/v1`. Keep `/v1` and any re
 
 ## 1. Install
 
-**Windows**
-
-#### 1. Run the Official Installer
-
+:::::: tabs
+::::: tab Windows
+:::: steps
+::: step Run the Official Installer
 Open PowerShell and run:
 
 ```powershell
 irm https://x.ai/cli/install.ps1 | iex
 ```
+:::
 
-#### 2. Verify the Installation
-
+::: step Verify the Installation
 Reopen PowerShell, then run:
 
 ```
 grok --version
 ```
+:::
+::::
+:::::
 
-**macOS / Linux / WSL**
-
-#### 1. Run the Official Installer
-
+::::: tab macOS / Linux / WSL
+:::: steps
+::: step Run the Official Installer
 Open a terminal and run:
 
 ```bash
 curl -fsSL https://x.ai/cli/install.sh | bash
 ```
+:::
 
-#### 2. Verify the Installation
-
+::: step Verify the Installation
 Reopen the terminal, then run:
 
 ```
 grok --version
 ```
+:::
+::::
+:::::
+::::::
 
 ---
 
 ## 2. Prepare a key
 
-Create a dedicated key on the [API Keys page](https://cdkapi.com/dashboard/keys), choosing a group that supports your model.
+Create a dedicated key on the [API Keys page](https://cdkapi.com/keys), choosing a group that supports your model.
 
 ![CDKAPI key creation form](/img/guides/create-api-key.jpg)
 
@@ -78,29 +84,31 @@ Create a dedicated key on the [API Keys page](https://cdkapi.com/dashboard/keys)
 
 ## 3. Configure
 
-#### 1. Create the Configuration File
-
-**Windows**
-
+:::::: steps
+::::: step Create the Configuration File
+:::: tabs
+::: tab Windows
 Grok Build reads `%USERPROFILE%\.grok\config.toml`. Create the directory and open the file from PowerShell:
 
 ```powershell
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.grok"
 notepad "$env:USERPROFILE\.grok\config.toml"
 ```
+:::
 
-**macOS / Linux / WSL**
-
+::: tab macOS / Linux / WSL
 Grok Build reads `~/.grok/config.toml`. Create the directory and open the file with your preferred editor:
 
 ```bash
 mkdir -p ~/.grok
 nano ~/.grok/config.toml
 ```
+:::
+::::
+:::::
 
-#### 2. Add the CDKAPI Model
-
-This example uses `grok-4.7`. Confirm in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) that your key’s group supports the model and the Responses protocol. If you choose another model, update the defaults, search model, model entry and verification commands together.
+:::: step Add the CDKAPI Model
+This example uses `grok-4.7`. Confirm in [Model Plaza](https://cdkapi.com/pricing) that your key’s group supports the model and the Responses protocol. If you choose another model, update the defaults, search model, model entry and verification commands together.
 
 Paste the following configuration into `config.toml`:
 
@@ -127,6 +135,8 @@ supports_reasoning_effort = true
 ::: warning
 Replace `Enter your key` with your CDKAPI API Key. Never share or commit your real key, screenshots containing it, or your completed configuration file.
 :::
+::::
+::::::
 
 ---
 

@@ -29,7 +29,7 @@ Gemini CLI currently has some usage issues, such as inability to properly call m
 :::
 
 ::: details Which Gemini models are supported?
-The [Gemini CLI setup guide](/en/cli/gemini-cli) uses `gemini-4-argon` as its example. You can choose another currently available Gemini model in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) and put its exact ID in `GEMINI_MODEL`. Confirm that your key’s group supports both the model and the Gemini protocol; a public catalog listing does not grant access to every key.
+The [Gemini CLI setup guide](/en/cli/gemini-cli) uses `gemini-4-argon` as its example. You can choose another currently available Gemini model in [Model Plaza](https://cdkapi.com/pricing) and put its exact ID in `GEMINI_MODEL`. Confirm that your key’s group supports both the model and the Gemini protocol; a public catalog listing does not grant access to every key.
 :::
 
 ---

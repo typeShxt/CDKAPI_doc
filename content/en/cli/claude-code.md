@@ -30,6 +30,10 @@ Read [Environment preparation](/en/start/environment) first. Back up existing se
 
 The npm / pnpm methods below require a suitable Node environment; the current npm package requires Node.js 22 or later. Alternatively use the native installer in the [official setup guide](https://code.claude.com/docs/en/setup). Run `claude --version` afterward.
 
+::: tabs
+
+:::
+
 ```bash
 npm install -g @anthropic-ai/claude-code
 ```
@@ -44,7 +48,7 @@ pnpm add -g @anthropic-ai/claude-code
 
 ### 1. Import your key
 
-Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/dashboard/keys), click **Import CC-Switch**, choose **Claude Code**, and confirm the import.
+Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/keys), click **Import CC-Switch**, choose **Claude Code**, and confirm the import.
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -76,13 +80,13 @@ Send `hi` and confirm that a reply arrives.
 
 Skip this if you configured CC Switch.
 
-:::: details Show manual configuration steps
+:::::::: details Show manual configuration steps
 ### Config file
 
-**Windows**
-
-#### 1. Open Configuration Directory
-
+::::::: tabs
+:::::: tab Windows
+::::: steps
+:::: step Open Configuration Directory
 Press `Win + R`, enter the following path to open the configuration directory:
 
 ```
@@ -92,9 +96,9 @@ Press `Win + R`, enter the following path to open the configuration directory:
 ::: warning
 If you cannot see the folder, you need to enable "Show hidden items" in File Explorer.
 :::
+::::
 
-#### 2. Create Configuration File
-
+:::: step Create Configuration File
 Create `settings.json` file:
 
 **settings.json**
@@ -116,15 +120,17 @@ Please replace `your-api-key-here` with the API Key created on the CDKAPI platfo
 ::: info
 Long conversations accumulate context usage. Check model limits and charges, and start a new conversation for a new task. Compaction does not guarantee a fixed context window or cost.
 :::
+::::
 
-#### 3. Verify Configuration
-
+::: step Verify Configuration
 Run `claude` in the terminal to verify the configuration.
+:::
+:::::
+::::::
 
-**macOS**
-
-#### 1. Open Configuration Directory
-
+:::::: tab macOS
+::::: steps
+::: step Open Configuration Directory
 Open Finder, press `Command + Shift + G`, enter:
 
 ```
@@ -132,9 +138,9 @@ Open Finder, press `Command + Shift + G`, enter:
 ```
 
 If the directory doesn't exist, run `mkdir -p ~/.claude` in the terminal to create it.
+:::
 
-#### 2. Create Configuration File
-
+:::: step Create Configuration File
 Create `settings.json` file:
 
 **settings.json**
@@ -156,10 +162,14 @@ Please replace `your-api-key-here` with the API Key created on the CDKAPI platfo
 ::: info
 Long conversations accumulate context usage. Check model limits and charges, and start a new conversation for a new task. Compaction does not guarantee a fixed context window or cost.
 :::
+::::
 
-#### 3. Verify Configuration
-
+::: step Verify Configuration
 Run `claude` in the terminal to verify the configuration.
+:::
+:::::
+::::::
+:::::::
 
 ---
 
@@ -167,7 +177,11 @@ Run `claude` in the terminal to verify the configuration.
 
 Only effective for the current terminal window, needs to be reconfigured after closing.
 
-**Windows**
+::::: tabs
+:::: tab Windows
+::: tabs
+
+:::
 
 ```powershell
 $env:ANTHROPIC_BASE_URL="https://cdkapi.com"
@@ -178,13 +192,19 @@ $env:ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 set ANTHROPIC_BASE_URL=https://cdkapi.com
 set ANTHROPIC_AUTH_TOKEN=your-api-key-here
 ```
+::::
 
-**macOS**
+:::: tab macOS
+::: tabs
+
+:::
 
 ```bash
 export ANTHROPIC_BASE_URL="https://cdkapi.com"
 export ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
+::::
+:::::
 
 ---
 
@@ -194,14 +214,14 @@ Verify one CLI request first. In VS Code settings, search for “Claude Code log
 
 ### Check model and settings
 
-Confirm your group supports Claude Code in [Model Plaza](https://cdkapi.com/dashboard/model-plaza). Start with `claude --model YOUR_MODEL_ID`, replacing the placeholder with an exact available ID. Do not assume default aliases work in every group. Use `/status` to inspect loaded configuration; project settings, flags or environment variables can override user settings. See [settings precedence](https://code.claude.com/docs/en/settings).
-::::
+Confirm your group supports Claude Code in [Model Plaza](https://cdkapi.com/pricing). Start with `claude --model YOUR_MODEL_ID`, replacing the placeholder with an exact available ID. Do not assume default aliases work in every group. Use `/status` to inspect loaded configuration; project settings, flags or environment variables can override user settings. See [settings precedence](https://code.claude.com/docs/en/settings).
+::::::::
 
 ## Verify the first request
 
 1. Start the client in an empty practice directory and check the model against the key group.
 2. Send `hi` and wait for the full reply.
-3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/dashboard/analytics). Tests may incur charges.
+3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/usage-logs/common). Tests may incur charges.
 4. After basic connectivity works, test file or tool features in the practice directory.
 
 **Success check**: a reply arrives and CDKAPI records the matching request. A startup screen alone does not verify integration.

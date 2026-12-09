@@ -72,7 +72,7 @@ sort: 2
 model = "gpt-6.1-sol"
 ```
 
-示例与[Codex 配置教程](/zh/cli/codex)一致。请在[模型广场](https://cdkapi.com/dashboard/model-plaza)选择密钥所属分组支持的模型，并使用完整模型 ID；不要将分组名称当作模型名称。
+示例与[Codex 配置教程](/zh/cli/codex)一致。请在[模型广场](https://cdkapi.com/pricing)选择密钥所属分组支持的模型，并使用完整模型 ID；不要将分组名称当作模型名称。
 :::
 
 ---

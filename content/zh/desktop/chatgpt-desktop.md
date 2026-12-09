@@ -17,7 +17,7 @@ sort: 2
 
 ## 开始前
 
-安装或更新 [ChatGPT Desktop](https://chatgpt.com/download/)，准备支持 GPT Responses 的 [CDKAPI API Key](/zh/guides/api-keys)。在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认分组支持所选模型。
+安装或更新 [ChatGPT Desktop](https://chatgpt.com/download/)，准备支持 GPT Responses 的 [CDKAPI API Key](/zh/guides/api-keys)。在[模型广场](https://cdkapi.com/pricing)确认分组支持所选模型。
 
 | 配置项 | 示例 |
 | --- | --- |
@@ -30,7 +30,7 @@ sort: 2
 
 ### 1. 导入 Codex 配置
 
-在 CDKAPI [密钥管理](https://cdkapi.com/dashboard/keys)找到对应 Key，点击 **Import CC-Switch**，选择 **Codex**。这里选择 Codex，是因为桌面应用读取同一套配置。
+在 CDKAPI [密钥管理](https://cdkapi.com/keys)找到对应 Key，点击 **Import CC-Switch**，选择 **Codex**。这里选择 Codex，是因为桌面应用读取同一套配置。
 
 ![在 CDKAPI 密钥页选择导入 CC Switch 的 Codex 配置](/img/guides/cc-switch-import.png)
 
@@ -83,7 +83,7 @@ experimental_bearer_token = "sk-user-example"
 
 1. 新建本地会话，确认当前使用配置中的模型。
 2. 发送 `hi`，等待完整回复。
-3. 到 CDKAPI [使用分析](https://cdkapi.com/dashboard/analytics)核对时间、模型和所用 Key。看到对应请求记录后，才能确认走的是 CDKAPI。
+3. 到 CDKAPI [使用分析](https://cdkapi.com/usage-logs/common)核对时间、模型和所用 Key。看到对应请求记录后，才能确认走的是 CDKAPI。
 
 模型接入成功不代表所有桌面插件或云端功能都可用；这些能力仍受客户端、账户和服务商支持范围影响。
 

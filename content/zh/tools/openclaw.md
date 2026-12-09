@@ -40,46 +40,48 @@ sort: 4
 curl -fsSL https://openclaw.ai/install.sh | bash
 ```
 
-#### 1. 安全声明 → Yes
-
+:::: steps
+::: step 安全声明 → Yes
 ![](/img/openclaw/01-disclaimer.png)
 
 *安全声明*
+:::
 
-#### 2. Setup mode → QuickStart
-
+::: step Setup mode → QuickStart
 ![](/img/openclaw/02-setup-mode.png)
 
 *QuickStart*
+:::
 
-#### 3. Model provider → Skip for now
-
+::: step Model provider → Skip for now
 CDKAPI 稍后通过配置文件接入,这里跳过。
 
 ![](/img/openclaw/03-quickstart-skip-provider.png)
 
 *Skip provider*
+:::
+::::
 
 ---
 
 ## 二、配置 Telegram Bot
 
-#### 1. Channel 选 Telegram (Bot API)
-
+:::: steps
+::: step Channel 选 Telegram (Bot API)
 ![](/img/openclaw/04-channel-telegram.png)
 
 *Telegram channel*
+:::
 
-#### 2. Default model 保持默认
-
+::: step Default model 保持默认
 直接回车，下一步会配置 CDKAPI 模型。
 
 ![](/img/openclaw/05-default-model.png)
 
 *默认模型*
+:::
 
-#### 3. 到 @BotFather 创建 Bot
-
+::: step 到 @BotFather 创建 Bot
 在 Telegram 搜索 **@BotFather**,发送 `/newbot`,根据提示起名(Display Name + username,username 必须以 `bot` 结尾)。
 
 ![](/img/openclaw/06-bot-newbot.png)
@@ -93,20 +95,22 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 *Bot Token*
 
 把 Token 粘回 OpenClaw 向导。
+:::
 
-#### 4. Web Search → Skip
-
+::: step Web Search → Skip
 向导最后一步,先跳过。装完后会回到终端,OpenClaw 已在后台启动 Gateway。
 
 ![](/img/openclaw/08-web-search-skip.png)
 
 *Skip Web Search*
+:::
+::::
 
 ---
 
 ## 三、获取 CDKAPI API Key
 
-在 [API Key 页](https://cdkapi.com/dashboard/keys)创建 Key，选择 **非 Max 分组**，复制密钥用于下一步。
+在 [API Key 页](https://cdkapi.com/keys)创建 Key，选择 **非 Max 分组**，复制密钥用于下一步。
 
 ![创建 CDKAPI 密钥](/img/guides/create-api-key.jpg)
 
@@ -119,7 +123,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 ::: info
 ##### 先确认模型和分组
 
-下方示例使用 `claude-opus-5-5` 和 `gpt-6.1-sol`，已于 **2026-11-02** 核对[公开模型目录](https://cdkapi.com/models)。实际使用前，请在登录后的[模型广场](https://cdkapi.com/dashboard/model-plaza)确认模型、密钥所属分组和接入协议匹配：Claude 使用 `anthropic-messages`，GPT 使用 `openai-responses`。这些示例不保证对所有密钥开放。
+下方示例使用 `claude-opus-5-5` 和 `gpt-6.1-sol`，已于 **2026-11-02** 核对[公开模型目录](https://cdkapi.com/models)。实际使用前，请在登录后的[模型广场](https://cdkapi.com/pricing)确认模型、密钥所属分组和接入协议匹配：Claude 使用 `anthropic-messages`，GPT 使用 `openai-responses`。这些示例不保证对所有密钥开放。
 :::
 
 ```json
@@ -232,16 +236,16 @@ openclaw gateway restart
 
 ## 五、Bot 配对并测试
 
-#### 1. 在 Bot 中发 /start
-
+:::: steps
+::: step 在 Bot 中发 /start
 Bot 第一次收到消息时还没绑定主人,会回复一段 Pairing Code 和一行待执行命令。
 
 ![](/img/openclaw/09-pairing-code.png)
 
 *Pairing code*
+:::
 
-#### 2. 本机执行 approve
-
+::: step 本机执行 approve
 复制 Bot 给出的命令,在你本机(OpenClaw 所在机器)的终端执行:
 
 ```
@@ -249,9 +253,9 @@ openclaw pairing approve telegram SX...
 ```
 
 成功后 Bot 就和本机 OpenClaw 完成绑定,之后这个 Telegram 账号发的消息都会被处理。
+:::
 
-#### 3. 切模型并发消息
-
+::: step 切模型并发消息
 回到 Telegram,在 Bot 里:
 
 - `/new` —— 开一个干净的新会话
@@ -262,3 +266,5 @@ openclaw pairing approve telegram SX...
 ![](/img/openclaw/10-telegram-chat.png)
 
 *Telegram 对话*
+:::
+::::

@@ -7,7 +7,7 @@ sort: 7
 
 # Playground 使用指南
 
-[Playground](https://cdkapi.com/dashboard/playground)用于直接在浏览器体验已开放的模型。第一次使用可先读[零基础入门](/zh/start/beginner)。网页体验同样使用账户额度，并非免费测试入口。
+[Playground](https://cdkapi.com/playground)用于直接在浏览器体验已开放的模型。第一次使用可先读[零基础入门](/zh/start/beginner)。网页体验同样使用账户额度，并非免费测试入口。
 
 ## 选择模型、分组和密钥
 

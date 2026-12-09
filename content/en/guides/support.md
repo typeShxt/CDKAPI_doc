@@ -7,11 +7,11 @@ sort: 9
 
 # Tickets and service status
 
-For failed requests, first check keys, balance, model and route using [Usage troubleshooting](/en/guides/usage). Use [Tickets](https://cdkapi.com/dashboard/tickets) for account, order or request issues requiring support.
+For failed requests, first check keys, balance, model and route using [Usage troubleshooting](/en/guides/usage). Use Tickets for account, order or request issues requiring support.
 
 ## Check status first
 
-Open [Service Status](https://cdkapi.com/dashboard/service-status) and inspect affected services, status descriptions and update time. Also check your actual model and group in [Model Plaza](https://cdkapi.com/dashboard/model-plaza).
+Open Service Status and inspect affected services, status descriptions and update time. Also check your actual model and group in [Model Plaza](https://cdkapi.com/pricing).
 
 A healthy status does not guarantee every request succeeds; an incident does not imply all models are unavailable. Match the model, group and error time. If status data fails to load, do not interpret missing or stale data as healthy.
 

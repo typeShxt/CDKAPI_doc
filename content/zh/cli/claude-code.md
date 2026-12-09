@@ -30,6 +30,10 @@ sort: 1
 
 以下保留 npm / pnpm 安装方式。当前 npm 包要求 Node.js 22 以上；不想安装 Node 时可按[官方安装说明](https://code.claude.com/docs/en/setup)选择原生安装。安装后执行 `claude --version`。
 
+::: tabs
+
+:::
+
 ```bash
 npm install -g @anthropic-ai/claude-code
 ```
@@ -44,7 +48,7 @@ pnpm add -g @anthropic-ai/claude-code
 
 ### 1. 导入密钥
 
-安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/dashboard/keys)点击 **Import CC-Switch**，选择 **Claude Code**，确认导入。
+安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/keys)点击 **Import CC-Switch**，选择 **Claude Code**，确认导入。
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -76,13 +80,13 @@ claude
 
 已用 CC Switch 完成配置可跳过。
 
-:::: details 展开手动配置步骤
+:::::::: details 展开手动配置步骤
 ### 配置文件
 
-**Windows**
-
-#### 1. 打开配置目录
-
+::::::: tabs
+:::::: tab Windows
+::::: steps
+:::: step 打开配置目录
 按 `Win + R`，输入以下路径打开配置目录：
 
 ```
@@ -92,9 +96,9 @@ claude
 ::: warning
 如果看不到该文件夹，需要在资源管理器中开启"显示隐藏的项目"。
 :::
+::::
 
-#### 2. 创建配置文件
-
+:::: step 创建配置文件
 创建 `settings.json` 文件：
 
 **settings.json**
@@ -116,15 +120,17 @@ claude
 ::: info
 长对话会累计上下文用量。先检查模型限制与费用，任务切换时新建对话；压缩并不保证固定的上下文窗口或费用。
 :::
+::::
 
-#### 3. 验证配置
-
+::: step 验证配置
 在终端运行 `claude` 验证配置。
+:::
+:::::
+::::::
 
-**macOS**
-
-#### 1. 打开配置目录
-
+:::::: tab macOS
+::::: steps
+::: step 打开配置目录
 打开 Finder，按 `Command + Shift + G`，输入：
 
 ```
@@ -132,9 +138,9 @@ claude
 ```
 
 如果目录不存在，在终端执行 `mkdir -p ~/.claude` 创建。
+:::
 
-#### 2. 创建配置文件
-
+:::: step 创建配置文件
 创建 `settings.json` 文件：
 
 **settings.json**
@@ -156,10 +162,14 @@ claude
 ::: info
 长对话会累计上下文用量。先检查模型限制与费用，任务切换时新建对话；压缩并不保证固定的上下文窗口或费用。
 :::
+::::
 
-#### 3. 验证配置
-
+::: step 验证配置
 在终端运行 `claude` 验证配置。
+:::
+:::::
+::::::
+:::::::
 
 ---
 
@@ -167,7 +177,11 @@ claude
 
 仅对当前终端窗口有效，关闭后需要重新配置。
 
-**Windows**
+::::: tabs
+:::: tab Windows
+::: tabs
+
+:::
 
 ```powershell
 $env:ANTHROPIC_BASE_URL="https://cdkapi.com"
@@ -178,13 +192,19 @@ $env:ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 set ANTHROPIC_BASE_URL=https://cdkapi.com
 set ANTHROPIC_AUTH_TOKEN=your-api-key-here
 ```
+::::
 
-**macOS**
+:::: tab macOS
+::: tabs
+
+:::
 
 ```bash
 export ANTHROPIC_BASE_URL="https://cdkapi.com"
 export ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
+::::
+:::::
 
 ---
 
@@ -194,14 +214,14 @@ export ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 
 ### 模型与配置检查
 
-在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认当前分组适用于 Claude Code，并选择完整模型 ID。可使用 `claude --model YOUR_MODEL_ID` 启动，替换占位符。不要假定默认模型别名在所有分组均可用。使用 `/status` 检查加载的配置；项目配置、命令行参数或环境变量可能覆盖用户设置，见[官方配置优先级](https://code.claude.com/docs/en/settings)。
-::::
+在[模型广场](https://cdkapi.com/pricing)确认当前分组适用于 Claude Code，并选择完整模型 ID。可使用 `claude --model YOUR_MODEL_ID` 启动，替换占位符。不要假定默认模型别名在所有分组均可用。使用 `/status` 检查加载的配置；项目配置、命令行参数或环境变量可能覆盖用户设置，见[官方配置优先级](https://code.claude.com/docs/en/settings)。
+::::::::
 
 ## 验证第一次调用
 
 1. 在空的练习目录启动客户端，确认所选模型与密钥分组匹配。
 2. 输入 `hi`，等待完整回复。
-3. 打开 CDKAPI [用量页面](https://cdkapi.com/dashboard/analytics)，核对请求时间、模型、Key 和状态；测试也可能计费。
+3. 打开 CDKAPI [用量页面](https://cdkapi.com/usage-logs/common)，核对请求时间、模型、Key 和状态；测试也可能计费。
 4. 确认基础连接后，再在练习目录使用文件或工具功能。
 
 **完成标志**：收到回复，并能在 CDKAPI 找到对应请求。只出现启动界面不代表接入成功。

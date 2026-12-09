@@ -37,9 +37,9 @@ CDKAPI 是连接 AI 工具与多家模型的统一 API 网关。无论是编程�
 
 ## CDKAPI 可以做什么
 
-你可以在 Claude Code、Codex、Gemini CLI 等兼容客户端中使用 CDKAPI，也可以按对应 API 协议接入自己的应用和 Agent 工作流。平台按实际使用量计费，当前模型、基础价格与可用状态可在[官网](https://cdkapi.com/models?view=pricing)和[控制台](https://cdkapi.com/dashboard)查看。
+你可以在 Claude Code、Codex、Gemini CLI 等兼容客户端中使用 CDKAPI，也可以按对应 API 协议接入自己的应用和 Agent 工作流。平台按实际使用量计费，当前模型、基础价格与可用状态可在[官网](https://cdkapi.com/models?view=pricing)和[控制台](https://cdkapi.com/dashboard/overview)查看。
 
-服务面向[支持的国家和地区](https://cdkapi.com/legal/supported-regions)。模型可用性和适用分组价格可能变化，请在调用前核对模型广场中的所选分组。
+服务面向[支持的国家和地区](https://cdkapi.com/regions)。模型可用性和适用分组价格可能变化，请在调用前核对模型广场中的所选分组。
 
 ![CDKAPI 模型广场的厂商筛选、模型卡片、价格与可用状态](/img/guides/platform-model-plaza.png)
 

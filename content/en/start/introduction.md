@@ -37,9 +37,9 @@ You do not need to understand APIs or use a terminal to begin. Choose the path t
 
 ## What you can do with CDKAPI
 
-Use CDKAPI with compatible clients such as Claude Code, Codex and Gemini CLI, or connect your own applications and Agent workflows through the corresponding API protocols. Billing is based on actual usage. Check current models, base rates and availability on the [website](https://cdkapi.com/models?view=pricing) and in the [console](https://cdkapi.com/dashboard).
+Use CDKAPI with compatible clients such as Claude Code, Codex and Gemini CLI, or connect your own applications and Agent workflows through the corresponding API protocols. Billing is based on actual usage. Check current models, base rates and availability on the [website](https://cdkapi.com/models?view=pricing) and in the [console](https://cdkapi.com/dashboard/overview).
 
-Services are available in [supported countries and regions](https://cdkapi.com/legal/supported-regions). Model availability and applicable group pricing can change; confirm your selected group in Model Plaza before sending requests.
+Services are available in [supported countries and regions](https://cdkapi.com/regions). Model availability and applicable group pricing can change; confirm your selected group in Model Plaza before sending requests.
 
 ![CDKAPI Model Plaza with vendor filters, model cards, pricing and availability](/img/guides/platform-model-plaza.png)
 

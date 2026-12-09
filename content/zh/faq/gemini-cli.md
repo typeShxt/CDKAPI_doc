@@ -29,7 +29,7 @@ Gemini CLI 目前存在一些使用问题，如无法正常调用模型或粘贴
 :::
 
 ::: details 支持哪些 Gemini 模型？
-[Gemini CLI 配置教程](/zh/cli/gemini-cli)使用 `gemini-4-argon` 作为示例。也可以在[模型广场](https://cdkapi.com/dashboard/model-plaza)选择当前可用的其他 Gemini 模型，将完整 ID 填入 `GEMINI_MODEL`。请同时确认密钥分组支持该模型和 Gemini 协议；公开目录中列出的模型不代表每把密钥都能调用。
+[Gemini CLI 配置教程](/zh/cli/gemini-cli)使用 `gemini-4-argon` 作为示例。也可以在[模型广场](https://cdkapi.com/pricing)选择当前可用的其他 Gemini 模型，将完整 ID 填入 `GEMINI_MODEL`。请同时确认密钥分组支持该模型和 Gemini 协议；公开目录中列出的模型不代表每把密钥都能调用。
 :::
 
 ---

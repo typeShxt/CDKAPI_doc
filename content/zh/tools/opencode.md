@@ -69,7 +69,7 @@ macOS 可在 Finder 按 `Command + Shift + G`，输入 `~/.config/opencode` 打�
 
 将 `sk-user-example` 替换为自己的 CDKAPI API Key 后保存。密钥保存在本机配置中，请勿分享。
 
-示例使用 **Responses** 协议。请确认密钥分组支持 `gpt-6.1-sol`；换模型时同步修改两处模型 ID，以[模型广场](https://cdkapi.com/dashboard/model-plaza)为准。
+示例使用 **Responses** 协议。请确认密钥分组支持 `gpt-6.1-sol`；换模型时同步修改两处模型 ID，以[模型广场](https://cdkapi.com/pricing)为准。
 
 ### 方式二：借助 CC Switch
 
@@ -126,7 +126,7 @@ opencode
 
 *OpenCode CLI 实际界面：在底部输入需求，并选择要使用的模型。*
 
-到 CDKAPI [使用分析](https://cdkapi.com/dashboard/analytics)查看对应请求的模型与 Token。下图是另一条连接测试的记录，费用以 CDKAPI 日志为准。
+到 CDKAPI [使用分析](https://cdkapi.com/usage-logs/common)查看对应请求的模型与 Token。下图是另一条连接测试的记录，费用以 CDKAPI 日志为准。
 
 ![CDKAPI 日志中的 gpt-6.1-sol 请求与 Token 用量](/img/guides/opencode-cdkapi-usage.jpg)
 

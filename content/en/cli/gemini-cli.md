@@ -42,7 +42,7 @@ See the [official installation requirements](https://geminicli.com/docs/get-star
 
 ### 1. Import your key
 
-Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/dashboard/keys), click **Import CC-Switch**, choose **Gemini CLI**, and confirm the import.
+Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/keys), click **Import CC-Switch**, choose **Gemini CLI**, and confirm the import.
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -66,19 +66,19 @@ gemini
 
 Skip this if you configured CC Switch.
 
-:::: details Show manual configuration steps
-The examples use `gemini-4-argon`. Before configuring it, confirm in [Model Plaza](https://cdkapi.com/dashboard/model-plaza) that your key’s group supports this model and the Gemini protocol. To use another model, set `GEMINI_MODEL` to its exact, currently available ID.
+:::::::: details Show manual configuration steps
+The examples use `gemini-4-argon`. Before configuring it, confirm in [Model Plaza](https://cdkapi.com/pricing) that your key’s group supports this model and the Gemini protocol. To use another model, set `GEMINI_MODEL` to its exact, currently available ID.
 
-**macOS / Linux**
-
-#### 1. Create Configuration Directory
-
+::::::: tabs
+:::::: tab macOS / Linux
+::::: steps
+::: step Create Configuration Directory
 ```bash
 mkdir -p ~/.gemini
 ```
+:::
 
-#### 2. Create .env File
-
+:::: step Create .env File
 Create `~/.gemini/.env` file:
 
 **.env**
@@ -92,9 +92,9 @@ GEMINI_MODEL=gemini-4-argon
 ::: info
 Please replace `your-api-key-here` with the API Key created on the CDKAPI platform.
 :::
+::::
 
-#### 3. Create settings.json
-
+::: step Create settings.json
 Create `~/.gemini/settings.json` file:
 
 **settings.json**
@@ -111,23 +111,25 @@ Create `~/.gemini/settings.json` file:
   }
 }
 ```
+:::
 
-#### 4. Verify Configuration
-
+::: step Verify Configuration
 Run `gemini` in the terminal to verify the configuration.
+:::
+:::::
+::::::
 
-**Windows**
-
-#### 1. Create Configuration Directory
-
+:::::: tab Windows
+::::: steps
+::: step Create Configuration Directory
 PowerShell:
 
 ```powershell
 mkdir $env:USERPROFILE\.gemini
 ```
+:::
 
-#### 2. Create .env File
-
+:::: step Create .env File
 Create `.env` file in the `%USERPROFILE%\.gemini\` directory:
 
 **.env**
@@ -141,9 +143,9 @@ GEMINI_MODEL=gemini-4-argon
 ::: info
 Please replace `your-api-key-here` with the API Key created on the CDKAPI platform.
 :::
+::::
 
-#### 3. Create settings.json
-
+::: step Create settings.json
 Create `settings.json` file:
 
 **settings.json**
@@ -160,23 +162,27 @@ Create `settings.json` file:
   }
 }
 ```
+:::
 
-#### 4. Verify Configuration
-
+::: step Verify Configuration
 Run `gemini` in the terminal to verify the configuration.
+:::
+:::::
+::::::
+:::::::
 
 ---
 
 ### Check configuration conflicts
 
 If prompted for authentication, select Gemini API Key. This setup uses a CDKAPI key and custom endpoint, not Google sign-in credit. A nearby project `.env` can be found before the user file; Gemini CLI loads the first matching file rather than merging all `.env` files. Also check existing shell variables. See [authentication and environment settings](https://geminicli.com/docs/get-started/authentication/).
-::::
+::::::::
 
 ## Verify the first request
 
 1. Start the client in an empty practice directory and check the model against the key group.
 2. Ask: “Reply only with Connection successful. Do not call tools or modify files.” Wait for the full reply.
-3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/dashboard/analytics). Tests may incur charges.
+3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/usage-logs/common). Tests may incur charges.
 4. After basic connectivity works, test file or tool features in the practice directory.
 
 **Success check**: a reply arrives and CDKAPI records the matching request. A startup screen alone does not verify integration.

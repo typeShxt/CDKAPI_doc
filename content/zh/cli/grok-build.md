@@ -30,47 +30,53 @@ sort: 8
 
 ## 1. 安装
 
-**Windows**
-
-#### 1. 运行官方安装脚本
-
+:::::: tabs
+::::: tab Windows
+:::: steps
+::: step 运行官方安装脚本
 打开 PowerShell 并运行：
 
 ```powershell
 irm https://x.ai/cli/install.ps1 | iex
 ```
+:::
 
-#### 2. 验证安装
-
+::: step 验证安装
 重新打开 PowerShell，然后运行：
 
 ```
 grok --version
 ```
+:::
+::::
+:::::
 
-**macOS / Linux / WSL**
-
-#### 1. 运行官方安装脚本
-
+::::: tab macOS / Linux / WSL
+:::: steps
+::: step 运行官方安装脚本
 打开终端并运行：
 
 ```bash
 curl -fsSL https://x.ai/cli/install.sh | bash
 ```
+:::
 
-#### 2. 验证安装
-
+::: step 验证安装
 重新打开终端，然后运行：
 
 ```
 grok --version
 ```
+:::
+::::
+:::::
+::::::
 
 ---
 
 ## 2. 准备密钥
 
-在 [API Key 页](https://cdkapi.com/dashboard/keys)创建专用 Key，选择支持目标模型的分组。
+在 [API Key 页](https://cdkapi.com/keys)创建专用 Key，选择支持目标模型的分组。
 
 ![CDKAPI 新建密钥表单](/img/guides/create-api-key.jpg)
 
@@ -78,29 +84,31 @@ grok --version
 
 ## 3. 配置
 
-#### 1. 创建配置文件
-
-**Windows**
-
+:::::: steps
+::::: step 创建配置文件
+:::: tabs
+::: tab Windows
 Grok Build 会读取 `%USERPROFILE%\.grok\config.toml`。在 PowerShell 中创建目录并打开文件：
 
 ```powershell
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.grok"
 notepad "$env:USERPROFILE\.grok\config.toml"
 ```
+:::
 
-**macOS / Linux / WSL**
-
+::: tab macOS / Linux / WSL
 Grok Build 会读取 `~/.grok/config.toml`。创建目录，然后使用常用编辑器打开文件：
 
 ```bash
 mkdir -p ~/.grok
 nano ~/.grok/config.toml
 ```
+:::
+::::
+:::::
 
-#### 2. 添加 CDKAPI 模型
-
-以下以 `grok-4.7` 为例。先在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认密钥分组支持该模型和 Responses 协议。换用其他型号时，需要同步修改默认模型、搜索模型、模型配置项和后面的验证命令。
+:::: step 添加 CDKAPI 模型
+以下以 `grok-4.7` 为例。先在[模型广场](https://cdkapi.com/pricing)确认密钥分组支持该模型和 Responses 协议。换用其他型号时，需要同步修改默认模型、搜索模型、模型配置项和后面的验证命令。
 
 将以下配置粘贴到 `config.toml`：
 
@@ -127,6 +135,8 @@ supports_reasoning_effort = true
 ::: warning
 请将 `输入您的key` 替换为 CDKAPI 平台创建的 API Key。请勿分享或提交真实密钥、包含密钥的截图，或填写完成的配置文件。
 :::
+::::
+::::::
 
 ---
 

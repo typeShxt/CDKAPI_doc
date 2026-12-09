@@ -7,7 +7,7 @@ sort: 3
 
 # Wallet and balance
 
-[Sign in](/en/guides/account) and open [Wallet](https://cdkapi.com/dashboard/subscription). Model requests, including Playground requests, consume account credit.
+[Sign in](/en/guides/account) and open [Wallet](https://cdkapi.com/wallet). Model requests, including Playground requests, consume account credit.
 
 ## Account balance versus key quota
 
@@ -85,7 +85,7 @@ Use the transaction history below the wallet, filter by transaction type, and lo
 | Balance left but requests return 402 | Check whether it dropped below the $1 admission threshold and top it up. |
 | Invalid or used redemption code | Check the input and source, and whether credit already arrived. Do not publish the full code. |
 
-Open a [ticket](https://cdkapi.com/dashboard/tickets) with the order number, time, amount and a redacted payment receipt. Hide card details and unrelated transactions.
+Open a ticket with the order number, time, amount and a redacted payment receipt. Hide card details and unrelated transactions.
 
 ## Next step
 

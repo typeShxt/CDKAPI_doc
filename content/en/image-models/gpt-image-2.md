@@ -17,7 +17,7 @@ Use `gpt-image-2` to generate images from text or edit a reference image. It wor
 
 ## Before you start
 
-Prepare a [CDKAPI API key](/en/guides/api-keys) with access to your image model and sufficient balance/quota. Check current models and groups in [Model Plaza](https://cdkapi.com/dashboard/model-plaza).
+Prepare a [CDKAPI API key](/en/guides/api-keys) with access to your image model and sufficient balance/quota. Check current models and groups in [Model Plaza](https://cdkapi.com/pricing).
 
 **API root:** `https://cdkapi.com`. Replace the non-working example `sk-user-example` with your own key.
 
@@ -25,7 +25,7 @@ Prepare a [CDKAPI API key](/en/guides/api-keys) with access to your image model 
 
 ### 1. Select an image model
 
-Open [Playground](https://cdkapi.com/dashboard/playground?workspace=image), switch to **Image**, choose `gpt-image-2` or another image model available to your group, then select a matching key. The screenshots demonstrate the related `gpt-image-2.5-sunburst` model.
+Open [Playground](https://cdkapi.com/playground), switch to **Image**, choose `gpt-image-2` or another image model available to your group, then select a matching key. The screenshots demonstrate the related `gpt-image-2.5-sunburst` model.
 
 ![Website image model and group selectors](/img/guides/playground-image-model.jpg)
 
@@ -152,7 +152,7 @@ Let curl set the multipart `Content-Type` automatically. After success, run `sav
 
 ## Usage and troubleshooting
 
-All three methods consume account credit. Check the model, time and actual charge in [Usage analytics](https://cdkapi.com/dashboard/analytics). See [pricing](/en/guides/pricing).
+All three methods consume account credit. Check the model, time and actual charge in [Usage analytics](https://cdkapi.com/usage-logs/common). See [pricing](/en/guides/pricing).
 
 | Issue | Action |
 | --- | --- |

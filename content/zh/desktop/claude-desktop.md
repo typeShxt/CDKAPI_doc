@@ -71,7 +71,7 @@ CC Switch 中 **Claude Desktop** 与 **Claude Code** 是两个独立入口，需
 
 ## 6. 核对用量
 
-打开 CDKAPI [使用分析 → 日志](https://cdkapi.com/dashboard/analytics)，按请求时间、模型和密钥核对记录。客户端可能额外发起连接检查、会话命名等请求；短消息也可能携带较多上下文和缓存写入，费用以日志为准。
+打开 CDKAPI [使用分析 → 日志](https://cdkapi.com/usage-logs/common)，按请求时间、模型和密钥核对记录。客户端可能额外发起连接检查、会话命名等请求；短消息也可能携带较多上下文和缓存写入，费用以日志为准。
 
 ![Claude Desktop 的 Fable 5 用量日志示例](/img/guides/desktop-usage.jpg)
 

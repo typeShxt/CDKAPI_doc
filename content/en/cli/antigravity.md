@@ -40,7 +40,7 @@ Skip installation if already installed. If the command is missing, check that `~
 
 ## 2. Prepare a CDKAPI key
 
-Check native Gemini protocol support in [Model Plaza](https://cdkapi.com/dashboard/model-plaza), then create an [API key](/en/guides/api-keys) for the appropriate group. Group names from other platforms do not apply to CDKAPI.
+Check native Gemini protocol support in [Model Plaza](https://cdkapi.com/pricing), then create an [API key](/en/guides/api-keys) for the appropriate group. Group names from other platforms do not apply to CDKAPI.
 
 ## 3. Configure the gateway and model
 

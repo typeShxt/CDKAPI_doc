@@ -40,46 +40,48 @@ The examples use the API endpoint `https://cdkapi.com`. OpenAI-compatible client
 curl -fsSL https://openclaw.ai/install.sh | bash
 ```
 
-#### 1. Security disclaimer → Yes
-
+:::: steps
+::: step Security disclaimer → Yes
 ![](/img/openclaw/01-disclaimer.png)
 
 *Disclaimer*
+:::
 
-#### 2. Setup mode → QuickStart
-
+::: step Setup mode → QuickStart
 ![](/img/openclaw/02-setup-mode.png)
 
 *QuickStart*
+:::
 
-#### 3. Model provider → Skip for now
-
+::: step Model provider → Skip for now
 CDKAPI is added through the config file later.
 
 ![](/img/openclaw/03-quickstart-skip-provider.png)
 
 *Skip provider*
+:::
+::::
 
 ---
 
 ## 2. Configure Telegram bot
 
-#### 1. Channel → Telegram (Bot API)
-
+:::: steps
+::: step Channel → Telegram (Bot API)
 ![](/img/openclaw/04-channel-telegram.png)
 
 *Telegram channel*
+:::
 
-#### 2. Keep the default model
-
+::: step Keep the default model
 CDKAPI will override this later — just press Enter.
 
 ![](/img/openclaw/05-default-model.png)
 
 *Default model*
+:::
 
-#### 3. Create the bot via @BotFather
-
+::: step Create the bot via @BotFather
 In Telegram, search for **@BotFather**, send `/newbot`, follow the prompts to set a display name and username (username must end with `bot`).
 
 ![](/img/openclaw/06-bot-newbot.png)
@@ -93,20 +95,22 @@ BotFather returns an HTTP API token (`digits:string`). **Keep it secret** — an
 *Bot token*
 
 Paste the token back into the OpenClaw wizard.
+:::
 
-#### 4. Web Search → Skip
-
+::: step Web Search → Skip
 Skip the last wizard prompt. After it finishes you're back in the terminal with the OpenClaw Gateway running in the background.
 
 ![](/img/openclaw/08-web-search-skip.png)
 
 *Skip Web Search*
+:::
+::::
 
 ---
 
 ## 3. Get a CDKAPI API Key
 
-Create a key on the [API Keys page](https://cdkapi.com/dashboard/keys). Choose a **non-Max group** and copy the key for the next step.
+Create a key on the [API Keys page](https://cdkapi.com/keys). Choose a **non-Max group** and copy the key for the next step.
 
 ![Create a CDKAPI key](/img/guides/create-api-key.jpg)
 
@@ -119,7 +123,7 @@ Edit `~/.openclaw/openclaw.json`. If the file has no `models` / `agents` fields 
 ::: info
 ##### Check the model and group first
 
-The examples use `claude-opus-5-5` and `gpt-6.1-sol`, checked against the [public model catalog](https://cdkapi.com/models) on **2026-11-02**. Before use, sign in to [Model Plaza](https://cdkapi.com/dashboard/model-plaza) and confirm that the model, your key's group, and the API protocol match: Claude uses `anthropic-messages`, and GPT uses `openai-responses`. These examples are not guaranteed to be available to every key.
+The examples use `claude-opus-5-5` and `gpt-6.1-sol`, checked against the [public model catalog](https://cdkapi.com/models) on **2026-11-02**. Before use, sign in to [Model Plaza](https://cdkapi.com/pricing) and confirm that the model, your key's group, and the API protocol match: Claude uses `anthropic-messages`, and GPT uses `openai-responses`. These examples are not guaranteed to be available to every key.
 :::
 
 ```json
@@ -232,16 +236,16 @@ openclaw gateway restart
 
 ## 5. Pair the bot and test
 
-#### 1. Send /start in the bot
-
+:::: steps
+::: step Send /start in the bot
 The bot has no owner yet, so it replies with a pairing code and the exact command to run.
 
 ![](/img/openclaw/09-pairing-code.png)
 
 *Pairing code*
+:::
 
-#### 2. Run approve locally
-
+::: step Run approve locally
 Copy the command and run it in the terminal on the machine where OpenClaw is installed:
 
 ```
@@ -249,9 +253,9 @@ openclaw pairing approve telegram SX...
 ```
 
 The bot is now bound to your OpenClaw instance and will start processing your messages.
+:::
 
-#### 3. Switch model and chat
-
+::: step Switch model and chat
 Back in Telegram:
 
 - `/new` — start a fresh session
@@ -262,3 +266,5 @@ Back in Telegram:
 ![](/img/openclaw/10-telegram-chat.png)
 
 *Telegram chat*
+:::
+::::

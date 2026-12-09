@@ -69,7 +69,7 @@ On macOS, press `Command + Shift + G` in Finder and enter `~/.config/opencode`.
 
 Replace `sk-user-example` with your own CDKAPI API key and save. The key is stored locally; do not share the configuration.
 
-This example uses **Responses**. Your key group must support `gpt-6.1-sol`; when changing models, update both model IDs using the [model plaza](https://cdkapi.com/dashboard/model-plaza).
+This example uses **Responses**. Your key group must support `gpt-6.1-sol`; when changing models, update both model IDs using the [model plaza](https://cdkapi.com/pricing).
 
 ### Method 2: Use CC Switch
 
@@ -126,7 +126,7 @@ Check that the bottom bar shows **GPT-6.1 Sol (CDKAPI)**, then send `hi`. To swi
 
 *The OpenCode CLI interface: enter your task at the bottom and select a model.*
 
-Open CDKAPI [usage analytics](https://cdkapi.com/dashboard/analytics) to check the model and tokens for your request. The image below shows a separate connection test; CDKAPI logs determine actual charges.
+Open CDKAPI [usage analytics](https://cdkapi.com/usage-logs/common) to check the model and tokens for your request. The image below shows a separate connection test; CDKAPI logs determine actual charges.
 
 ![CDKAPI usage log showing a gpt-6.1-sol request and token counts](/img/guides/opencode-cdkapi-usage.jpg)
 

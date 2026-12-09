@@ -42,7 +42,7 @@ npm install -g @google/gemini-cli
 
 ### 1. 导入密钥
 
-安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/dashboard/keys)点击 **Import CC-Switch**，选择 **Gemini CLI**，确认导入。
+安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/keys)点击 **Import CC-Switch**，选择 **Gemini CLI**，确认导入。
 
 ![](/img/guides/cc-switch-import.png)
 
@@ -66,19 +66,19 @@ gemini
 
 已用 CC Switch 完成配置可跳过。
 
-:::: details 展开手动配置步骤
-以下示例使用 `gemini-4-argon`。配置前，请在[模型广场](https://cdkapi.com/dashboard/model-plaza)确认密钥所属分组支持该模型和 Gemini 协议。换用其他模型时，将 `GEMINI_MODEL` 改成当前可用的完整模型 ID。
+:::::::: details 展开手动配置步骤
+以下示例使用 `gemini-4-argon`。配置前，请在[模型广场](https://cdkapi.com/pricing)确认密钥所属分组支持该模型和 Gemini 协议。换用其他模型时，将 `GEMINI_MODEL` 改成当前可用的完整模型 ID。
 
-**macOS / Linux**
-
-#### 1. 创建配置目录
-
+::::::: tabs
+:::::: tab macOS / Linux
+::::: steps
+::: step 创建配置目录
 ```bash
 mkdir -p ~/.gemini
 ```
+:::
 
-#### 2. 创建 .env 文件
-
+:::: step 创建 .env 文件
 创建 `~/.gemini/.env` 文件：
 
 **.env**
@@ -92,9 +92,9 @@ GEMINI_MODEL=gemini-4-argon
 ::: info
 请将 `your-api-key-here` 替换为 CDKAPI 平台创建的 API Key。
 :::
+::::
 
-#### 3. 创建 settings.json
-
+::: step 创建 settings.json
 创建 `~/.gemini/settings.json` 文件：
 
 **settings.json**
@@ -111,23 +111,25 @@ GEMINI_MODEL=gemini-4-argon
   }
 }
 ```
+:::
 
-#### 4. 验证配置
-
+::: step 验证配置
 在终端运行 `gemini` 验证配置。
+:::
+:::::
+::::::
 
-**Windows**
-
-#### 1. 创建配置目录
-
+:::::: tab Windows
+::::: steps
+::: step 创建配置目录
 PowerShell：
 
 ```powershell
 mkdir $env:USERPROFILE\.gemini
 ```
+:::
 
-#### 2. 创建 .env 文件
-
+:::: step 创建 .env 文件
 在 `%USERPROFILE%\.gemini\` 目录下创建 `.env` 文件：
 
 **.env**
@@ -141,9 +143,9 @@ GEMINI_MODEL=gemini-4-argon
 ::: info
 请将 `your-api-key-here` 替换为 CDKAPI 平台创建的 API Key。
 :::
+::::
 
-#### 3. 创建 settings.json
-
+::: step 创建 settings.json
 创建 `settings.json` 文件：
 
 **settings.json**
@@ -160,23 +162,27 @@ GEMINI_MODEL=gemini-4-argon
   }
 }
 ```
+:::
 
-#### 4. 验证配置
-
+::: step 验证配置
 在终端运行 `gemini` 验证配置。
+:::
+:::::
+::::::
+:::::::
 
 ---
 
 ### 配置冲突检查
 
 启动时如需选择认证方式，选择 Gemini API Key。本文使用 CDKAPI Key 和自定义端点，不使用 Google 账户登录额度。项目附近的 `.env` 可能先于用户目录被找到；Gemini CLI 使用首先找到的文件，不会把多份 `.env` 自动合并。还要检查当前终端是否已有同名环境变量。详见[认证与环境变量说明](https://geminicli.com/docs/get-started/authentication/)。
-::::
+::::::::
 
 ## 验证第一次调用
 
 1. 在空的练习目录启动客户端，确认所选模型与密钥分组匹配。
 2. 输入“请只回复连接成功，不调用工具、不修改文件”，等待完整回复。
-3. 打开 CDKAPI [用量页面](https://cdkapi.com/dashboard/analytics)，核对请求时间、模型、Key 和状态；测试也可能计费。
+3. 打开 CDKAPI [用量页面](https://cdkapi.com/usage-logs/common)，核对请求时间、模型、Key 和状态；测试也可能计费。
 4. 确认基础连接后，再在练习目录使用文件或工具功能。
 
 **完成标志**：收到回复，并能在 CDKAPI 找到对应请求。只出现启动界面不代表接入成功。

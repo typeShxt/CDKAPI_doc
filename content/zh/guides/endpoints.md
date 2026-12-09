@@ -54,7 +54,7 @@ CDKAPI 提供两条 API 线路，可按稳定性或延迟需求选择，再按�
 
 ## 地址填在哪里，如何核对
 
-从控制台[线路页面](https://cdkapi.com/dashboard/endpoints)或本文线路表复制 API 域名。`https://cdkapi.com/dashboard` 是管理页面，不是 API 地址。
+从控制台[总览页的「API 信息」](https://cdkapi.com/dashboard/overview)或本文线路表复制 API 域名。`https://cdkapi.com/dashboard/overview` 是管理页面，不是 API 地址。
 
 “根地址”“Base URL”和“完整请求地址”是不同层级。以同一线路为例：
 

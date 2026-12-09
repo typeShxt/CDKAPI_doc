@@ -17,7 +17,7 @@ sort: 0
 
 ## 使用前准备
 
-准备一个支持目标图片模型的 [CDKAPI API Key](/zh/guides/api-keys)，并确认余额和密钥额度足够。在[模型广场](https://cdkapi.com/dashboard/model-plaza)核对可用模型及分组；具体名称和价格以当前页面为准。
+准备一个支持目标图片模型的 [CDKAPI API Key](/zh/guides/api-keys)，并确认余额和密钥额度足够。在[模型广场](https://cdkapi.com/pricing)核对可用模型及分组；具体名称和价格以当前页面为准。
 
 **API 根地址**：`https://cdkapi.com`。密钥示例 `sk-user-example` 不可直接使用，请换成自己的 Key。
 
@@ -25,7 +25,7 @@ sort: 0
 
 ### 1. 选择图片模型
 
-打开 [Playground](https://cdkapi.com/dashboard/playground?workspace=image)，切换到 **图片**，选择 `gpt-image-2` 或分组中开放的图片型号，再选择匹配的 Key。下图演示同系列 `gpt-image-2.5-sunburst` 的操作。
+打开 [Playground](https://cdkapi.com/playground)，切换到 **图片**，选择 `gpt-image-2` 或分组中开放的图片型号，再选择匹配的 Key。下图演示同系列 `gpt-image-2.5-sunburst` 的操作。
 
 ![网站图片工作区选择模型和分组](/img/guides/playground-image-model.jpg)
 
@@ -152,7 +152,7 @@ curl --fail-with-body https://cdkapi.com/v1/images/edits -H "Authorization: Bear
 
 ## 用量与常见问题
 
-三种方式都会消耗账户额度。生成或编辑完成后，在[使用分析](https://cdkapi.com/dashboard/analytics)核对模型、时间和实际费用，价格说明见[定价说明](/zh/guides/pricing)。
+三种方式都会消耗账户额度。生成或编辑完成后，在[使用分析](https://cdkapi.com/usage-logs/common)核对模型、时间和实际费用，价格说明见[定价说明](/zh/guides/pricing)。
 
 | 问题 | 处理 |
 | --- | --- |

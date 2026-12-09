@@ -31,8 +31,8 @@ npm install -g @cdkapi/cubenceline
 
 ## 2. 添加状态栏配置
 
-**Windows**
-
+::::: tabs
+:::: tab Windows
 找到或创建 `~/.claude/settings.json` 文件，添加以下配置：
 
 ```json
@@ -53,9 +53,9 @@ npm install -g @cdkapi/cubenceline
 ::: warning
 请将 `sk-user-example` 替换为 API Key，并将 `command` 路径替换为你的 `.claude` 文件实际路径。
 :::
+::::
 
-**macOS**
-
+:::: tab macOS
 找到或创建 `~/.claude/settings.json` 文件，添加以下配置：
 
 ```json
@@ -76,6 +76,8 @@ npm install -g @cdkapi/cubenceline
 ::: info
 请将 `sk-user-example` 替换为 CDKAPI 平台创建的 API Key。
 :::
+::::
+:::::
 
 ---
 
