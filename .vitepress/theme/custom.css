@@ -362,6 +362,37 @@ html {
    sidebar away from the window edge on wide screens. Pin the shell to the left
    and let the content sit as a rounded panel beside it. */
 @media (min-width: 960px) {
+  /* VitePress adds `has-sidebar` to the bar from a post-render effect, so the
+     server HTML ships without it and the first paint falls back to the centred
+     layout — the title/logo then jumps left once the class lands. Anchor the
+     same layout to the server-rendered VPContent instead so paint one already
+     matches paint two. :has() is not used above the breakpoint, so browsers
+     without support simply keep the old post-hydration behaviour. */
+  html:has(.VPContent.has-sidebar) .VPNavBar .wrapper {
+    padding: 0;
+  }
+
+  html:has(.VPContent.has-sidebar) .VPNavBar .container {
+    max-width: 100%;
+  }
+
+  html:has(.VPContent.has-sidebar) .VPNavBar .container > .title {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    box-sizing: border-box;
+    width: var(--vp-sidebar-width);
+    height: var(--vp-nav-height);
+    padding: 0 16px;
+    border-right: 1px solid var(--vp-c-border);
+  }
+
+  html:has(.VPContent.has-sidebar) .VPNavBar .content {
+    padding-left: var(--vp-sidebar-width);
+    padding-right: 24px;
+  }
+
   .VPNavBar.has-sidebar,
   .VPNavBar.has-sidebar .title,
   .VPNavBar.has-sidebar .content-body,
