@@ -1,6 +1,6 @@
 ---
 title: "总览"
-summary: "CDKAPI 控制台的完整使用说明：注册登录、充值与额度、API Key 与分组、模型与线路选择、Playground 试跑，以及用量查询、开票与工单支持。"
+summary: "CDKAPI 控制台的完整使用说明：注册登录、充值与额度、API Key 与分组、模型与线路选择，以及用量查询、开票与工单支持。"
 icon: book-open
 sort: 0
 ---
@@ -23,7 +23,6 @@ CDKAPI 控制台的全部功能说明。按下面的顺序看，就是一个新�
 ::: cards
 - [模型与分组](/zh/guides/models)：在模型广场选择模型和分组，核对协议、使用限制、价格单位与运行状态。
 - [线路说明](/zh/guides/endpoints)：三种协议的 Base URL 分别填什么，以及地址填错时的典型报错。
-- [Playground 使用指南](/zh/guides/playground)：不装任何客户端，直接在网页里试模型、试分组、试密钥。
 :::
 
 ## 查账、对账与售后

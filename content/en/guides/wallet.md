@@ -7,7 +7,7 @@ sort: 3
 
 # Wallet and balance
 
-[Sign in](/en/guides/account) and open [Wallet](https://cdkapi.com/wallet). Model requests, including Playground requests, consume account credit.
+[Sign in](/en/guides/account) and open [Wallet](https://cdkapi.com/wallet). Model requests consume account credit.
 
 ## Account balance versus key quota
 

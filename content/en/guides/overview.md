@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-summary: "The whole CDKAPI dashboard: sign-up, wallet credit, API keys and groups, model and endpoint choice, the Playground, usage lookups, invoices and tickets."
+summary: "The whole CDKAPI dashboard: sign-up, wallet credit, API keys and groups, model and endpoint choice, usage lookups, invoices and tickets."
 icon: book-open
 sort: 0
 ---
@@ -20,7 +20,6 @@ Everything the CDKAPI dashboard does. Read it in this order and you have the who
 
 - [Models and groups](/en/guides/models)：Choose models and groups, check protocols and client restrictions, and understand pricing units and status.
 - [Endpoints](/en/guides/endpoints)：Which Base URL each of the three protocols takes, and what a wrong address looks like.
-- [Playground](/en/guides/playground)：Try a model, a group or a key straight from the browser, with no client to install.
 
 ## Billing and support
 

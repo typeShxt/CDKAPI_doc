@@ -7,33 +7,25 @@ sort: 6
 
 # Endpoints
 
-CDKAPI offers two API routes. Choose according to your stability or latency needs, then configure your client’s Base URL for its protocol.
+CDKAPI offers one API route. Configure your client's Base URL for its protocol.
 
 ---
 
 ## API endpoint
 
-### Cloudflare Enterprise route
-
 **`https://cdkapi.com`**
 
-Uses Cloudflare Enterprise for better global accessibility and stability. Recommended for users with higher stability requirements.
-
-### Multi-node load-balanced route
-
-**`https://cdkapi.com`**
-
-Uses multi-node load balancing for faster responses. Recommended for latency-sensitive workloads.
+Uses Cloudflare Enterprise for better global accessibility and stability.
 
 ---
 
-![Live endpoint list showing the cdkapi.com load-balanced route and cdkapi.com Cloudflare route](/img/guides/endpoints-cloudflare-load-balancing.png)
+![Live endpoint list showing the cdkapi.com API address](/img/guides/endpoints-cloudflare-load-balancing.png)
 
-*Copy the BASE\_URL for your chosen route, then follow your client’s configuration guide.*
+*Copy the API address (BASE\_URL), then follow your client’s configuration guide.*
 
 ## Base URL Configuration
 
-Both routes use the same path rules. The examples below use the tutorial default, `https://cdkapi.com`. For the Cloudflare Enterprise route, replace the hostname with `https://cdkapi.com`, preserving `/v1` or the specific request path.
+Different protocols use different paths, using `https://cdkapi.com` as an example:
 
 | Protocol | BASE\_URL | Clients |
 | --- | --- | --- |
@@ -54,9 +46,9 @@ See the setup guide for your client for configuration examples. API request path
 
 ## Where to enter the URL
 
-Copy an API hostname from the dashboard [Overview page (API Info panel)](https://cdkapi.com/dashboard/overview) or the route table above. `https://cdkapi.com/dashboard/overview` is the management website, not an API endpoint.
+Copy an API hostname from the dashboard [Overview page (API Info panel)](https://cdkapi.com/dashboard/overview) or the API endpoint above. `https://cdkapi.com/dashboard/overview` is the management website, not an API endpoint.
 
-Distinguish the API root, a client's Base URL and a complete request URL:
+Distinguish the API root, a client's Base URL and a complete request URL. Using the same hostname:
 
 | Purpose | Example |
 | --- | --- |
@@ -73,19 +65,19 @@ curl needs the complete request URL. Clients follow their own field rules. Cherr
 ## Update an old endpoint
 
 1. Record the current provider, protocol and URL so you can restore them.
-2. Replace the hostname in the same provider configuration, preserving the required `/v1` or other protocol path. Changing routes does not require a new key or model.
+2. Replace the hostname in the same provider configuration, preserving the required `/v1` or other protocol path. Changing the hostname does not require a new key or model.
 3. Save and restart the CLI or open a new client session.
 4. Send a short request and verify it in [Usage logs](/en/guides/usage). This can incur a charge.
 5. If it fails, record the error and time rather than retrying continuously.
 
-Changing the entry point does not fix model permissions, balance or an invalid key. If using a proxy, inspect its rules for the hostname and use a working network path.
+Changing the hostname does not fix model permissions, balance or an invalid key. If using a proxy, inspect its rules for the hostname and use a working network path.
 
 ## Diagnose by error type
 
 | Symptom | Check first |
 | --- | --- |
-| DNS, TLS or connection timeout | Hostname, network, proxy and route; keep certificate validation enabled |
-| 401 | Complete, enabled CDKAPI key; switching routes does not repair credentials |
+| DNS, TLS or connection timeout | Hostname, network and proxy; keep certificate validation enabled |
+| 401 | Complete, enabled CDKAPI key; changing the hostname does not repair credentials |
 | 403 or unavailable model | Group, model ID, region or client restrictions; read the actual error |
 | 404 | Repeated paths, wrong protocol or model routing; do not assume a network failure |
 | 429 | Request rate or capacity; follow the response guidance and retry after a delay |

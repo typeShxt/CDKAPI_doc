@@ -21,7 +21,6 @@ CDKAPI 是连接 AI 工具与多家模型的统一 API 网关。无论是编程�
 - [在线充值](/zh/guides/wallet)：按需补充账户余额，在控制台完成充值、查询交易记录与到账情况。
 - [企业级 Cloudflare 网关](/zh/guides/endpoints)：通过统一 API 入口连接业务系统、AI 应用与 Agent 工作流，集中管理模型接入。
 - [多模型接入](/zh/guides/models)：在模型广场对比厂商、协议、价格与可用状态，为不同任务选择合适的模型。
-- [在线 Playground](/zh/guides/playground)：无需安装客户端，在网页中对话、生成和编辑图片，快速体验模型能力。
 :::
 
 ## 第一次来 从这里开始

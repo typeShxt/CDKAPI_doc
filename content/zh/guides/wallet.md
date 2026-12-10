@@ -7,7 +7,7 @@ sort: 3
 
 # 充值与额度
 
-先[登录账户](/zh/guides/account)，再打开[钱包管理](https://cdkapi.com/wallet)。模型调用（包括 Playground）会消耗账户额度。
+先[登录账户](/zh/guides/account)，再打开[钱包管理](https://cdkapi.com/wallet)。模型调用会消耗账户额度。
 
 ## 先分清两种额度
 

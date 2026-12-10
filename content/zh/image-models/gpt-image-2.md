@@ -1,17 +1,16 @@
 ---
 title: "gpt-image-2（OpenAI）"
-summary: "通过 CDKAPI 网站、Cherry Studio 或直接调用 API 三种方式使用 gpt-image-2 生成与编辑图片，附实际操作截图、参数说明与计费方式。"
+summary: "通过 Cherry Studio 或直接调用 API 两种方式使用 gpt-image-2 生成与编辑图片，附实际操作截图、参数说明与计费方式。"
 icon: brands/openai.svg
 sort: 0
 ---
 
 # gpt-image-2 使用教程
 
-`gpt-image-2` 用于根据文字生成图片，也可以结合参考图进行编辑，适合插画、海报素材和产品图等场景。CDKAPI 提供网页体验、客户端接入和 API 调用三种方式。
+`gpt-image-2` 用于根据文字生成图片，也可以结合参考图进行编辑，适合插画、海报素材和产品图等场景。CDKAPI 提供客户端接入和 API 调用两种方式。
 
 | 使用方式 | 适合谁 |
 | --- | --- |
-| 网站 Playground | 不安装软件，直接生成和编辑图片 |
 | Cherry Studio | 在桌面客户端管理提示词和图片 |
 | 自己调用 API | 将绘图能力接入程序或工作流 |
 
@@ -21,41 +20,7 @@ sort: 0
 
 **API 根地址**：`https://cdkapi.com`。密钥示例 `sk-user-example` 不可直接使用，请换成自己的 Key。
 
-## 方式一：在网站上使用
-
-### 1. 选择图片模型
-
-打开 [Playground](https://cdkapi.com/playground)，切换到 **图片**，选择 `gpt-image-2` 或分组中开放的图片型号，再选择匹配的 Key。下图演示同系列 `gpt-image-2.5-sunburst` 的操作。
-
-![网站图片工作区选择模型和分组](/img/guides/playground-image-model.jpg)
-
-*核对模型、分组及 Key。*
-
-### 2. 输入描述并生成
-
-填写提示词，选择图片比例，点击 **生成图片**。例如：
-
-> 一只橙色小猫坐在窗边，窗外是蓝天和绿树，温暖的水彩插画，无文字。
-
-![网站填写提示词、选择比例并生成图片](/img/guides/playground-image-prompt.jpg)
-
-*写清主体、场景和风格。*
-
-### 3. 下载或继续编辑
-
-生成完成后点击 **下载图片**。要修改结果，点击 **编辑此图**；也可以通过 **新增图片**上传自己的参考图。填写修改要求，点击 **编辑图片**。
-
-![水彩小猫生成结果和下载入口](/img/guides/playground-image-result.jpg)
-
-*结果下方可下载图片、查看费用或继续编辑。*
-
-![添加参考图并填写冬日场景编辑要求](/img/guides/playground-image-edit.jpg)
-
-*例如：把窗外改成下雪的冬日，保留小猫和水彩风格。*
-
-更多操作见 [Playground 使用指南](/zh/guides/playground#%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90%E4%B8%8E%E7%BC%96%E8%BE%91)。
-
-## 方式二：在 Cherry Studio 中使用
+## 方式一：在 Cherry Studio 中使用
 
 ### 1. 配置图片服务商
 
@@ -88,13 +53,13 @@ sort: 0
 
 *确认是绘画工作区，并选中自己的服务商。*
 
-生成后在图片区域预览和缩放。当前版本此模型的附件入口显示“仅文档”，需要编辑参考图时，使用上面的网页方式或下面的 API 编辑接口。
+生成后在图片区域预览和缩放。当前版本此模型的附件入口显示“仅文档”，需要编辑参考图时，使用下面的 API 编辑接口。
 
 ![Cherry Studio 使用 gpt-image-2 实际生成的水彩小猫](/img/gpt-image-2/cherry-result.jpg)
 
 *确认图片正常返回后，可到 CDKAPI 使用分析核对费用。*
 
-## 方式三：自己调用 API
+## 方式二：自己调用 API
 
 下面示例使用 `gpt-image-2`。若改用其他型号，请填入模型广场或模型列表返回的完整 ID。
 
@@ -152,7 +117,7 @@ curl --fail-with-body https://cdkapi.com/v1/images/edits -H "Authorization: Bear
 
 ## 用量与常见问题
 
-三种方式都会消耗账户额度。生成或编辑完成后，在[使用分析](https://cdkapi.com/usage-logs/common)核对模型、时间和实际费用，价格说明见[定价说明](/zh/guides/pricing)。
+两种方式都会消耗账户额度。生成或编辑完成后，在[使用分析](https://cdkapi.com/usage-logs/common)核对模型、时间和实际费用，价格说明见[定价说明](/zh/guides/pricing)。
 
 | 问题 | 处理 |
 | --- | --- |

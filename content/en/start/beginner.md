@@ -1,18 +1,18 @@
 ---
 title: "Beginner: Your First AI Chat"
-summary: "No API or command-line experience needed: learn about keys, models, groups and credits, send a Playground chat and check its cost."
+summary: "No API or command-line experience needed: learn about keys, models, groups and credits, send your first chat in Cherry Studio and check its cost."
 icon: message-circle
 sort: 1
 ---
 
 # Beginner guide: your first AI chat
 
-Start in your browser, with no coding or software installation required. By the end, you will know how to choose a model, send your first message, check its cost and choose your next tutorial.
+No coding or command line needed: you will prepare your account and key on the website, then send your first message from Cherry Studio, a graphical chat client. By the end, you will know how to choose a model, check its cost and choose your next tutorial.
 
 ## Choose your path
 
-- **I want to try AI:** follow the browser walkthrough below.
-- **I want help with coding:** complete one browser chat, read [terminal basics](/en/start/terminal), then choose just one coding tool to install.
+- **I want to try AI:** follow the steps below to send your first chat.
+- **I want help with coding:** complete one chat first, read [terminal basics](/en/start/terminal), then choose just one coding tool to install.
 - **I already use APIs:** go straight to the [quick start](/en/start/quick-start).
 
 ## A few words you will see
@@ -22,18 +22,18 @@ You do not need to memorize these. Come back whenever a label is unfamiliar.
 | Term | What it means |
 | --- | --- |
 | Model | The AI that answers your question. Models differ in capabilities, price and availability. |
-| API | An interface software uses to send requests to AI and receive answers. The browser handles this for you during this walkthrough. |
+| API | An interface software uses to send requests to AI and receive answers. A client such as Cherry Studio handles this for you. |
 | API Key | A credential that lets a tool make requests against your usage allowance. It is separate from your login password and must not be shared. |
 | Group | The route and billing configuration used for a model. Each key belongs to one group, which affects available models and charges. |
 | Account credits / balance | Your account's allowance for paying for requests. Check the checkout screen for the payment amount and credits you will receive. |
 | Key quota | The usage limit for one key. Increasing it does not add credits to your account. |
 | Token | A unit used to measure text processed by a model, not a fixed number of words. Both input and output can incur charges. |
-| Base URL / API endpoint | The service address a client sends requests to. Playground handles it automatically; follow your tool's guide when configuring a client. |
+| Base URL / API endpoint | The service address a client sends requests to. This walkthrough uses `https://cdkapi.com` in Step 4; follow your tool's guide for other clients. |
 
 ::: info
 ##### Understand the cost first
 
-Playground model requests also consume account credits. Creating an account or key does not mean you have free usage credits. Start with one short question and check your selected model and group's rates before sending. See [pricing](/en/guides/pricing).
+Model requests sent from a client also consume account credits. Creating an account or key does not mean you have free usage credits. Start with one short question and check your selected model and group's rates before sending. See [pricing](/en/guides/pricing).
 :::
 
 ## Step 1 register and open the dashboard
@@ -52,55 +52,55 @@ Playground model requests also consume account credits. Creating an account or k
 
 Open [Wallet Management](https://cdkapi.com/wallet) and check your available account credits. If you need more, select **Recharge** on the wallet page. Review the payment amount, credits to be received and payment method before proceeding.
 
-**You are ready when:** the wallet shows available credits and Playground no longer reports insufficient balance. If a payment has not appeared yet, check the order status or contact support before making another payment.
+**You are ready when:** the wallet shows available credits. If a payment has not appeared yet, check the order status or contact support before making another payment.
 
 ![](/img/guides/wallet-recharge.png)
 
 *If needed, open Recharge and check the payment and credited amounts.*
 
-## Step 3 choose a model and group
+## Step 3 create a key and pick a model
 
-1. Open [Playground](https://cdkapi.com/playground) and select **Chat**. Start with a text conversation.
-2. Select **Select a model**, then choose an available text model and its group. You do not need to copy a model name from someone else's example.
-3. Check the model and group's rates and availability. Open [Model Plaza](https://cdkapi.com/pricing) if you want to compare options.
+1. Open [Key Management](https://cdkapi.com/keys), create a key, enter a name and quota limit, and choose a group. The group decides which models the key can use and how requests are billed.
+2. Copy the key after creating it. Keep it only on your own device; never share it or leave it visible in screenshots.
+3. Check the text models and prices available to that group in [Model Plaza](https://cdkapi.com/pricing). For your first try, pick one text model; do not just copy someone else's model name.
 
-**You are ready when:** your chosen model and group appear in the chat. If the list is empty or the model is unavailable, read the page's message and select an available model or group.
-
-![](/img/guides/playground-model-search.png)
-
-*Search for a model, check its group and switch to a matching key.*
-
-## Step 4 select or create a key
-
-The page asks for a key compatible with your model and group. If you do not have one, use **Create key** in the prompt banner. Playground creates a key for the selected group with a default quota.
-
-**You are ready when:** the chat has a usable key selected and no longer asks you to create or select one. Your browser handles the credential; you do not need to copy a secret or enter a Base URL here.
-
-If key creation reports insufficient balance, return to step 2. If there is no matching key, check whether you changed the model or group. You can also inspect a key's group and quota in [API Keys](https://cdkapi.com/keys).
-
-::: tip
-##### When you connect another tool later
-
-Follow the [quick start](/en/start/quick-start) to create and copy a key for your own client. Separate keys for different purposes make it easier to manage limits and investigate problems.
-:::
+**You are ready when:** the new key appears in your key list and you have noted the model you want. If you see an insufficient-balance message, return to Step 2; raising a key's quota does not add credits to your account.
 
 ![](/img/guides/create-api-key.jpg)
 
-*To create a key manually, set its name, limit and group in Key Management.*
+*In Key Management, choose a name, quota and group.*
+
+::: tip
+##### When you connect other tools later
+
+Use a separate key for each purpose so you can set limits and troubleshoot independently. See [API key management](/en/guides/api-keys).
+:::
+
+## Step 4 connect CDKAPI in Cherry Studio
+
+[Cherry Studio](https://www.cherryai.com/) is a graphical AI chat client. After installing it:
+
+1. Open **Settings → Model Services → Add provider**.
+2. Enter `CDKAPI` as the provider name and paste the key from the previous step. Expand **More settings**, enter `https://cdkapi.com` in **OpenAI Responses endpoint**, leave the other endpoints empty and select **Add**.
+3. Select **Sync models**, then search for and add the model you chose in Step 3.
+
+For every field, protocol choice and troubleshooting, see [Cherry Studio Chat Setup](/en/tools/cherry-studio).
+
+**You are ready when:** you can find and add your chosen model in the list. If syncing fails, check the address and key first, then use the manual option in that guide.
 
 ## Step 5 send your first message
 
-Enter this in the message box and select Send:
+Return to the chat page, start a new conversation, choose a model under **CDKAPI**, type the following and send it:
 
 ```
 hi
 ```
 
-Wait for the reply to finish before sending again. If an error appears, note its message and use the checks below.
+Wait for the reply to finish rather than sending repeatedly. If an error appears, note it and use the table below.
 
-**Success looks like:** a normal AI text reply with its actual cost available to view. Then open [Usage Analytics logs](https://cdkapi.com/usage-logs/common) to check the model, time, usage and cost of the request. If the record has not appeared yet, refresh a little later.
+**You are ready when:** you see a normal text reply. Then open the [usage log page](https://cdkapi.com/usage-logs/common) and check the model, time, usage and cost of that request. If the record has not appeared yet, refresh a little later.
 
-You have now completed the full flow: account → model and group → key → chat → usage record.
+After this round, you have completed the full path: account → key → model → chat → cost record.
 
 ![](/img/guides/usage-filters.jpg)
 
@@ -112,7 +112,7 @@ You have now completed the full flow: account → model and group → key → ch
 | --- | --- |
 | Insufficient balance | Check available credits in the wallet. Raising a key's quota does not add account credits. |
 | Key quota exceeded | Check this key's remaining quota and limit in Key Management, as well as your account balance. |
-| No model or matching key available | Check model availability and whether the key's group matches. Select or create a compatible key in Playground. |
+| No model or matching key available | Check model availability and whether the key's group matches. Create or switch to a compatible key in Key Management. |
 | A client reports 401 or Invalid API Key | Check for an unchanged example key, extra spaces or an invalidated key. |
 | 429 or too many requests | Stop repeated retries and try again later. If it continues, record the time, model and group for support. |
 | Connection failure or no normal reply | Note the error, check your connection and service status. In an external client, also check the endpoint and protocol against its setup guide. |
@@ -137,4 +137,3 @@ To understand charges and service addresses first, read [pricing](/en/guides/pri
 - [API key management](/en/guides/api-keys)
 - [Models and groups](/en/guides/models)
 - [Usage and troubleshooting](/en/guides/usage)
-- [Full Playground guide](/en/guides/playground)

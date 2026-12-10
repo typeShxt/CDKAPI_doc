@@ -34,6 +34,11 @@ const settings = readGenerated<{ locales: Record<string, LocaleSettings> }>('sit
 const sidebar = readGenerated<Record<string, SidebarItem[]>>('sidebar.json', {})
 const cardIcons = readGenerated<Record<string, string>>('icons.json', {})
 
+// Locale roots redirect to the first document, so the logo and language
+// switcher point straight at it instead of bouncing through a redirect.
+const homeLinks = readGenerated<Record<string, { link: string }[]>>('nav.json', {})
+const home = (locale: string) => homeLinks[locale]?.[0]?.link ?? `/${locale}/`
+
 // Top-right header links. Categories live in the sidebar, not the navbar.
 const utilityNav: Record<string, NavItem[]> = {
   zh: [
@@ -83,7 +88,7 @@ export default defineConfig({
     zh: {
       label: '简体中文',
       lang: 'zh-CN',
-      link: '/zh/',
+      link: home('zh'),
       title: settings.zh?.title ?? fallbackSettings.zh.title,
       description: settings.zh?.description ?? fallbackSettings.zh.description,
       themeConfig: {
@@ -106,7 +111,7 @@ export default defineConfig({
     en: {
       label: 'English',
       lang: 'en-US',
-      link: '/en/',
+      link: home('en'),
       title: settings.en?.title ?? fallbackSettings.en.title,
       description: settings.en?.description ?? fallbackSettings.en.description,
       themeConfig: {

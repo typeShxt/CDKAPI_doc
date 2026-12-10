@@ -13,7 +13,7 @@ sort: 5
 
 | Use case | What to check |
 | --- | --- |
-| Web text chat | Choose an available text model and test it in Playground. |
+| Web text chat | Choose an available text model and test it in a client such as Cherry Studio. |
 | Coding client | Follow its guide for the protocol and check group-specific client restrictions. |
 | Image generation | Check image capability, request format and billing units; see the [image guide](/en/image-models/gpt-image-2). |
 

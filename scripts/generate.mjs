@@ -132,7 +132,15 @@ for (const locale of LOCALES) {
   }
 
   fs.mkdirSync(path.join(outDir, locale), { recursive: true })
-  fs.copyFileSync(path.join(indexDir, locale, 'index.md'), path.join(outDir, locale, 'index.md'))
+  // The locale root is a landing page only; send visitors to the first document
+  // of the first category (the "start here" page) so /zh/ and / land there.
+  const home = nav[locale]?.[0]?.link
+  const indexFile = path.join(outDir, locale, 'index.md')
+  if (home) {
+    fs.writeFileSync(indexFile, redirectPage(home, locale === 'zh' ? 'Chinese documentation' : 'English documentation'))
+  } else {
+    fs.copyFileSync(path.join(indexDir, locale, 'index.md'), indexFile)
+  }
   site.locales[locale] = { ...SITE[locale], nav: [] }
 }
 
@@ -148,28 +156,32 @@ if (fs.existsSync(publicSrc)) {
   fs.cpSync(publicSrc, path.join(outDir, 'public'), { recursive: true })
 }
 
-// The site lives under /zh/ and /en/. Send the bare root to the default locale
-// instead of VitePress' fallback 404. `http-equiv` and `content` must be one
-// attribute object, otherwise the meta tag loses its target URL.
-fs.writeFileSync(
-  path.join(outDir, 'index.md'),
-  `---
+// Redirect stubs for the bare root and the locale roots. `layout: false` keeps
+// VitePress from wrapping them in the theme; the inline script redirects before
+// first paint and the hidden body keeps the fallback link from flashing.
+function redirectPage(href, label) {
+  return `---
 layout: false
 head:
   - - script
     - {}
-    - location.replace('/zh/')
+    - location.replace('${href}')
   - - style
     - {}
     - body{visibility:hidden}
   - - meta
     - 'http-equiv': refresh
-      content: '0; url=/zh/'
+      content: '0; url=${href}'
 ---
 # Redirecting
 
-[Open the Chinese documentation](/zh/)
+[Open the ${label}](${href})
 `
-)
+}
+
+// The site lives under /zh/ and /en/, and both roots redirect, so the bare root
+// goes straight to the default locale's first page instead of hopping twice.
+const defaultHome = nav.zh?.[0]?.link ?? '/zh/'
+fs.writeFileSync(path.join(outDir, 'index.md'), redirectPage(defaultHome, 'Chinese documentation'))
 
 console.log('generated VitePress source:', outDir)

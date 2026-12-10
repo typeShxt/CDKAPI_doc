@@ -21,7 +21,6 @@ CDKAPI is a unified API gateway connecting AI tools to multiple model providers.
 - [Online top-ups](/en/guides/wallet)：Add account credit when needed, then check transactions and payment status in the console.
 - [Enterprise Cloudflare gateway](/en/guides/endpoints)：Connect business systems, AI applications and Agent workflows through one API entry point with centralized model access.
 - [Multiple model providers](/en/guides/models)：Compare providers, protocols, pricing and availability in Model Plaza to choose a model for each task.
-- [Online Playground](/en/guides/playground)：Chat, generate images and edit them in your browser to try models without installing a client.
 :::
 
 ## Start here
