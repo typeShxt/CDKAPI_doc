@@ -1,5 +1,6 @@
 ---
 title: "Claude Code"
+seoTitle: "Claude Code FAQ: Errors and Troubleshooting"
 summary: "Diagnose Claude Code connection timeouts, 401 authentication failures, unavailable models and environment variables that never take effect, plus billing."
 icon: brands/claude-color.svg
 sort: 1

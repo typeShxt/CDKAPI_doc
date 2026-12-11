@@ -1,5 +1,6 @@
 ---
 title: "Codex"
+seoTitle: "Codex 常见问题：401 报错与配置排查"
 summary: "排查 Codex 接入 CDKAPI 时的连接超时、401 鉴权失败、模型不可用与配置文件不生效等常见报错，附带上下文管理技巧与按量计费问题。"
 icon: brands/codex-color.svg
 sort: 2

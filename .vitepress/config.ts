@@ -95,6 +95,8 @@ export default defineConfig({
   head: [['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }]],
   cleanUrls: true,
   lastUpdated: false,
+  // Short brand suffix so titles stay inside the ~32 CJK character display budget.
+  titleTemplate: ':title | CDKAPI',
   sitemap: {
     hostname: SITE_URL,
     // Redirect stubs (/, /zh/, /en/) are not canonical pages, keep them out of the sitemap.

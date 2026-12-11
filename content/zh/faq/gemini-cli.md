@@ -1,5 +1,6 @@
 ---
 title: "Gemini CLI"
+seoTitle: "Gemini CLI 常见问题：连接与鉴权排查"
 summary: "排查 Gemini CLI 接入 CDKAPI 时的连接失败、鉴权报错、模型名称不匹配与配置不生效等常见问题，附带上下文控制技巧与按量计费说明。"
 icon: brands/gemini-color.svg
 sort: 3
