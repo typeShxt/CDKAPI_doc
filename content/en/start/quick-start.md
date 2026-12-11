@@ -10,7 +10,7 @@ sort: 2
 This checklist is for readers who already know what an API is. The goal is the shortest path to a working key and a connected client.
 
 ::: tip
-##### New to AI tools?
+### New to AI tools? {.ignore-header}
 
 Start with the [beginner guide](/en/start/beginner): understand APIs, keys and credits, then have your first chat in the browser without installing anything. Read [terminal basics](/en/start/terminal) before installing a command-line tool for the first time.
 :::

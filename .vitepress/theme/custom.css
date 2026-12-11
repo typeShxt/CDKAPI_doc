@@ -594,6 +594,18 @@ html {
   overflow: hidden;
 }
 
+/* Callout headings are h3 for a clean heading outline, but keep the compact
+   h5-sized look they had before. `.ignore-header` also keeps them out of the
+   "On this page" outline. */
+.vp-doc .custom-block h3.ignore-header {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: normal;
+}
+
 /* Code blocks: the reference site shows no language tag in the corner. */
 .vp-doc div[class*='language-'] > span.lang {
   display: none;

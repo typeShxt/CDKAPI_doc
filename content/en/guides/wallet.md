@@ -23,7 +23,7 @@ An “unlimited” key has no key-specific quota ceiling; requests are still bil
 An account needs **$1** of balance before it may send a request. This is an admission threshold, not a minimum charge: at $0.80 even a request worth $0.002 is rejected during authentication.
 
 ::: warning
-##### The balance can go negative
+### The balance can go negative {.ignore-header}
 
 The threshold is checked once, when the request arrives. A long conversation started at exactly $1 is still billed in full, so the balance can end up negative — CDKAPI is postpaid. Once the debt passes $2 every request is rejected until a recharge brings the balance back above the threshold.
 :::
@@ -52,7 +52,7 @@ Both come back as HTTP `402`. A `401` or any other status is not a balance probl
 **Success check:** the order status matches your payment result and the available balance has updated. Creating an order or scanning a code alone does not mean payment succeeded.
 
 ::: info
-##### Use the current checkout figures
+### Use the current checkout figures {.ignore-header}
 
 Payment methods, conversion rates, minimum amounts and promotions can change. Review the live checkout instead of calculating credit from an old screenshot.
 :::

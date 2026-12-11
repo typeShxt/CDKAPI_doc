@@ -27,7 +27,7 @@ Only CDKAPI **non-Max** share groups are supported.
 :::
 
 ::: info
-##### Base URL and routes
+### Base URL and routes {.ignore-header}
 
 The examples use the API endpoint `https://cdkapi.com`. OpenAI-compatible clients such as Codex require `/v1` after the selected endpoint; Claude Code and Gemini CLI use the root URL. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
@@ -121,7 +121,7 @@ Create a key on the [API Keys page](https://cdkapi.com/keys). Choose a **non-Max
 Edit `~/.openclaw/openclaw.json`. If the file has no `models` / `agents` fields yet, append the block below; if they exist, merge the `providers` and `defaults` (the `models.mode: "merge"` setting handles deep merging across sources). **Replace `apiKey` with your own** and on macOS change `workspace` to `/Users/your-name/.openclaw/workspace`.
 
 ::: info
-##### Check the model and group first
+### Check the model and group first {.ignore-header}
 
 The examples use `claude-opus-5-5` and `gpt-6.1-sol`, checked against the [public model catalog](https://cdkapi.com/models) on **2026-11-02**. Before use, sign in to [Model Plaza](https://cdkapi.com/pricing) and confirm that the model, your key's group, and the API protocol match: Claude uses `anthropic-messages`, and GPT uses `openai-responses`. These examples are not guaranteed to be available to every key.
 :::

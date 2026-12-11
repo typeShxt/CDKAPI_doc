@@ -20,7 +20,7 @@ sort: 9
 **Platforms**: Windows, macOS and Linux, used alongside Claude Code. The examples below cover Windows and macOS.
 
 ::: info
-##### Base URL and routes
+### Base URL and routes {.ignore-header}
 
 The examples use the API endpoint `https://cdkapi.com`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::

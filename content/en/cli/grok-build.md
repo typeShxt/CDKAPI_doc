@@ -21,7 +21,7 @@ sort: 8
 **Platforms**: macOS, Linux, WSL and Windows PowerShell. This guide connects its terminal CLI to CDKAPI.
 
 ::: info
-##### Base URL and routes
+### Base URL and routes {.ignore-header}
 
 The examples use the API endpoint `https://cdkapi.com/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::

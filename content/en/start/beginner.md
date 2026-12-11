@@ -31,7 +31,7 @@ You do not need to memorize these. Come back whenever a label is unfamiliar.
 | Base URL / API endpoint | The service address a client sends requests to. This walkthrough uses `https://cdkapi.com` in Step 4; follow your tool's guide for other clients. |
 
 ::: info
-##### Understand the cost first
+### Understand the cost first {.ignore-header}
 
 Model requests sent from a client also consume account credits. Creating an account or key does not mean you have free usage credits. Start with one short question and check your selected model and group's rates before sending. See [pricing](/en/guides/pricing).
 :::
@@ -71,7 +71,7 @@ Open [Wallet Management](https://cdkapi.com/wallet) and check your available acc
 *In Key Management, choose a name, quota and group.*
 
 ::: tip
-##### When you connect other tools later
+### When you connect other tools later {.ignore-header}
 
 Use a separate key for each purpose so you can set limits and troubleshoot independently. See [API key management](/en/guides/api-keys).
 :::

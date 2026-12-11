@@ -10,7 +10,7 @@ sort: 3
 If a guide says “open a terminal and run this command” and you do not know where to start, this page is for you. You will check your location and create a practice folder. No software installation or API key is needed.
 
 ::: tip
-##### Just want to chat with AI first?
+### Just want to chat with AI first? {.ignore-header}
 
 Follow the [beginner guide](/en/start/beginner) to have your first conversation in a browser. You only need this page when you are ready to use a command-line tool.
 :::
@@ -50,7 +50,7 @@ pwd
 The basic pattern is **enter one command → press Enter → read the result → wait for the prompt to return**. A command can succeed without printing anything.
 
 ::: info
-##### Copy only the command
+### Copy only the command {.ignore-header}
 
 The code blocks on this page do not include prompts. In other guides, a leading `$`, `%`, or `PS ...>` may represent the prompt and should not be copied. Example output is not another command to run either.
 :::
@@ -99,7 +99,7 @@ An **environment variable** is a setting a tool reads, such as a service address
 - **Persistent settings** are saved in system settings or configuration files. You usually need to open a new terminal or restart the tool for them to take effect. Follow the instructions for your tool and operating system; do not paste the same configuration into every file.
 
 ::: warning
-##### Use your key only where it is needed
+### Use your key only where it is needed {.ignore-header}
 
 An API key can be used to make requests and spend credits. Keep real keys out of screenshots, public repositories, and support messages. If configuration fails, check the variable name and terminal type before copying more unfamiliar commands.
 :::

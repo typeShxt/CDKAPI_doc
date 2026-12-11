@@ -12,7 +12,7 @@ sort: 0
 如需咨询或获取帮助，请查看[售前与售后支持](#%E5%94%AE%E5%89%8D%E4%B8%8E%E5%94%AE%E5%90%8E%E6%94%AF%E6%8C%81)，选择对应的群入口。
 
 ::: info
-##### Base URL 与线路
+### Base URL 与线路 {.ignore-header}
 
 本文统一使用 API 地址 `https://cdkapi.com`。Codex 的 Base URL 需要在所选端点后加 `/v1`；Claude Code、Gemini CLI 使用根地址。Cherry Studio 等自动补全路径的客户端请按对应教程填写。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::

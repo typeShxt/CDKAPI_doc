@@ -21,7 +21,7 @@ sort: 8
 **平台支持**：macOS、Linux、WSL 与 Windows PowerShell。本教程使用终端 CLI，通过 CDKAPI 接入模型。
 
 ::: info
-##### Base URL 与线路
+### Base URL 与线路 {.ignore-header}
 
 本文统一使用 API 地址 `https://cdkapi.com/v1`。切换线路时保留 `/v1` 和具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::

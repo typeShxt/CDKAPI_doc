@@ -27,7 +27,7 @@ sort: 4
 :::
 
 ::: info
-##### Base URL 与线路
+### Base URL 与线路 {.ignore-header}
 
 本文统一使用 API 地址 `https://cdkapi.com`。OpenAI 兼容客户端（如 Codex）的 Base URL 需要在所选端点后加 `/v1`；Claude Code、Gemini CLI 使用根地址。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
@@ -121,7 +121,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 编辑 `~/.openclaw/openclaw.json`。如果文件里还没有 `models` / `agents` 字段就直接追加;已经有就把下面的 `providers` 和 `defaults` 合并进去(`models.mode: "merge"` 会自动跟其他源合并)。**记得把 `apiKey` 换成你自己的**,macOS 把 `workspace` 改成 `/Users/你的用户名/.openclaw/workspace`。
 
 ::: info
-##### 先确认模型和分组
+### 先确认模型和分组 {.ignore-header}
 
 下方示例使用 `claude-opus-5-5` 和 `gpt-6.1-sol`，已于 **2026-11-02** 核对[公开模型目录](https://cdkapi.com/models)。实际使用前，请在登录后的[模型广场](https://cdkapi.com/pricing)确认模型、密钥所属分组和接入协议匹配：Claude 使用 `anthropic-messages`，GPT 使用 `openai-responses`。这些示例不保证对所有密钥开放。
 :::

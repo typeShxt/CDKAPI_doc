@@ -30,7 +30,7 @@ Registration offers providers such as LinuxDo, Google and GitHub; use the option
 You do not need to fill in the email form's username, verification code or password for this method. For later sign-ins, use the same provider and the same provider account to avoid entering a different CDKAPI account.
 
 ::: info
-##### Invitation codes
+### Invitation codes {.ignore-header}
 
 An invitation link may prefill the code. Follow the page's requirement: a field marked required needs a valid code. See [pricing](/en/guides/pricing) for invitation reward rules.
 :::

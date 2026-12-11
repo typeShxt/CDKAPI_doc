@@ -29,7 +29,7 @@ sort: 0
 | Installers | [Latest release](https://github.com/farion1231/cc-switch/releases/latest) |
 
 ::: warning
-##### Check the address
+### Check the address {.ignore-header}
 
 The repository description states that **ccswitch.io is the only official website**. CC Switch holds the API keys for every client you manage with it, and a build from a lookalike site can send them elsewhere. Download from the two addresses above and nowhere else.
 :::

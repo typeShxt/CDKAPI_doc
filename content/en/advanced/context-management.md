@@ -8,7 +8,7 @@ sort: 0
 # Codex context management: setup and usage
 
 ::: info
-##### Current upstream status
+### Current upstream status {.ignore-header}
 
 Rechecked 2026-11-10: OpenAI's [configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference) still lists `features.context_management.experimental_mode`, but now describes it as "Experimental context-management setting. The feature is not currently available." The model-guide section that introduced the experiment has been removed. The setting below is still accepted, but it will most likely do nothing. This is an OpenAI-side experiment and is unrelated to CDKAPI routes or groups.
 :::

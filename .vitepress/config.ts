@@ -154,6 +154,26 @@ export default defineConfig({
     lineNumbers: false,
     // VitePress treats an empty label as unset, so a zero-width space hides the default label.
     container: { tipLabel: '\u200b', warningLabel: '\u200b', dangerLabel: '\u200b', infoLabel: '\u200b' },
+    // VitePress builds the permalink aria-label from the raw heading source, so an
+    // attribute block like `{.ignore-header}` would leak into it. Strip it.
+    anchor: {
+      permalink: (slug, opts, state, idx) => {
+        const raw = state.tokens[idx + 1]?.content ?? ''
+        const text = raw.replace(/\s*\{[^}]*\}\s*$/, '')
+        const linkTokens = [
+          Object.assign(new state.Token('link_open', 'a', 1), {
+            attrs: [
+              ['class', 'header-anchor'],
+              ['href', `#${slug}`],
+              ['aria-label', `Permalink to “${text}”`],
+            ],
+          }),
+          Object.assign(new state.Token('html_inline', '', 0), { content: '&#8203;' }),
+          new state.Token('link_close', 'a', -1),
+        ]
+        state.tokens[idx + 1].children?.push(...linkTokens)
+      },
+    },
     config: (md) => {
       md.set({ html: false })
       md.use(cardsPlugin, cardIcons)

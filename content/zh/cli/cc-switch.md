@@ -29,7 +29,7 @@ sort: 0
 | 下载安装包 | [最新 Release](https://github.com/farion1231/cc-switch/releases/latest) |
 
 ::: warning
-##### 认准官网
+### 认准官网 {.ignore-header}
 
 作者在仓库简介里写明**唯一官网是 ccswitch.io**。CC Switch 管理的是你所有客户端的 API 密钥，从仿冒站点下载的版本可能把密钥回传出去。只从上面两个地址下载。
 :::

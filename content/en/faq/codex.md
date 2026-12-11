@@ -12,7 +12,7 @@ Here are common questions and solutions when using Codex.
 For help, choose a channel under [pre-sales and after-sales support](/en/faq/general#pre-sales-and-after-sales-support).
 
 ::: info
-##### Base URL and routes
+### Base URL and routes {.ignore-header}
 
 The examples use the API endpoint `https://cdkapi.com/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::

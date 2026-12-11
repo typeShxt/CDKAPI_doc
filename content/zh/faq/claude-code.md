@@ -12,7 +12,7 @@ sort: 1
 如需获取支持，请查看[售前与售后支持](/zh/faq/general#%E5%94%AE%E5%89%8D%E4%B8%8E%E5%94%AE%E5%90%8E%E6%94%AF%E6%8C%81)，选择对应的群入口。
 
 ::: info
-##### Base URL 与线路
+### Base URL 与线路 {.ignore-header}
 
 本文统一使用 API 地址 `https://cdkapi.com`。切换线路时保留具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
