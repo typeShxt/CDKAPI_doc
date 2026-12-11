@@ -1,8 +1,12 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { defineConfig, type DefaultTheme } from 'vitepress'
+import { defineConfig, type DefaultTheme, type HeadConfig } from 'vitepress'
 import { cardsPlugin, stepsAndTabsPlugin } from './cards'
+
+const SITE_URL = 'https://doc.cdkapi.com'
+const LOCALE_LANG: Record<string, string> = { zh: 'zh-CN', en: 'en-US' }
+const DEFAULT_LOCALE = 'zh'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -44,13 +48,38 @@ const utilityNav: Record<string, NavItem[]> = {
   zh: [
     { text: '社群', link: '#' },
     { text: '官网', link: 'https://cdkapi.com' },
-    { text: '状态', link: '#' },
   ],
   en: [
     { text: 'Community', link: '#' },
     { text: 'Website', link: 'https://cdkapi.com' },
-    { text: 'Status', link: '#' },
   ],
+}
+
+// Canonical path for a source file: "zh/start/introduction.md" -> "/zh/start/introduction".
+// Locale roots and the bare root are redirect stubs, so they canonicalise to their target.
+function canonicalPath(relativePath: string): string {
+  const clean = relativePath.replace(/\.md$/, '')
+  if (clean === 'index') return home(DEFAULT_LOCALE)
+  const m = /^(zh|en)\/index$/.exec(clean)
+  if (m) return home(m[1])
+  return `/${clean}`
+}
+
+function isRedirectStub(relativePath: string): boolean {
+  return /^((zh|en)\/)?index\.md$/.test(relativePath)
+}
+
+// Locale counterparts that actually exist, so hreflang never points at a 404.
+function alternates(relativePath: string): { lang: string; href: string }[] {
+  const m = /^(zh|en)\/(.+)\.md$/.exec(relativePath)
+  if (!m || m[2] === 'index') return []
+  const result: { lang: string; href: string }[] = []
+  for (const locale of Object.keys(LOCALE_LANG)) {
+    if (existsSync(resolve(srcDir, locale, `${m[2]}.md`))) {
+      result.push({ lang: LOCALE_LANG[locale], href: `${SITE_URL}/${locale}/${m[2]}` })
+    }
+  }
+  return result
 }
 
 function footerFor(locale: string): DefaultTheme.Footer | undefined {
@@ -66,6 +95,59 @@ export default defineConfig({
   head: [['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }]],
   cleanUrls: true,
   lastUpdated: false,
+  sitemap: {
+    hostname: SITE_URL,
+    // Redirect stubs (/, /zh/, /en/) are not canonical pages, keep them out of the sitemap.
+    transformItems: (items) =>
+      items
+        .filter((item) => !/^(((zh|en)\/)?(index(\.html)?)?)$/.test(item.url))
+        .map((item) => {
+          const path = item.url.replace(/\.html$/, '')
+          const m = /^(zh|en)\/(.+)$/.exec(path)
+          if (!m || !existsSync(resolve(srcDir, 'zh', `${m[2]}.md`)) || !existsSync(resolve(srcDir, 'en', `${m[2]}.md`))) return item
+          const links = Object.entries(LOCALE_LANG).map(([locale, lang]) => ({
+            lang,
+            url: `${SITE_URL}/${locale}/${m[2]}`,
+          }))
+          links.push({ lang: 'x-default', url: `${SITE_URL}/${DEFAULT_LOCALE}/${m[2]}` })
+          return { ...item, links }
+        }),
+  },
+  // The generator writes `summary` frontmatter; use it as the per-page meta description
+  // so pages do not all inherit the same site-wide description. `pageData.description`
+  // is resolved before this hook runs, so it has to be set directly.
+  transformPageData(pageData) {
+    const fm = pageData.frontmatter
+    const summary = typeof fm.summary === 'string' ? fm.summary.trim() : ''
+    if (summary) {
+      fm.description = fm.description ?? summary
+      pageData.description = fm.description
+    }
+  },
+  transformHead({ pageData, title, description }) {
+    const rel = pageData.relativePath
+    if (rel === '404.md') return
+    const head: HeadConfig[] = []
+    head.push(['link', { rel: 'canonical', href: `${SITE_URL}${canonicalPath(rel)}` }])
+    if (isRedirectStub(rel)) return head
+    const alts = alternates(rel)
+    if (alts.length > 1) {
+      for (const a of alts) head.push(['link', { rel: 'alternate', hreflang: a.lang, href: a.href }])
+      const dflt = alts.find((a) => a.lang === LOCALE_LANG[DEFAULT_LOCALE])
+      if (dflt) head.push(['link', { rel: 'alternate', hreflang: 'x-default', href: dflt.href }])
+    }
+    const lang = pageData.relativePath.startsWith('en/') ? 'en_US' : 'zh_CN'
+    head.push(
+      ['meta', { property: 'og:type', content: 'article' }],
+      ['meta', { property: 'og:site_name', content: 'CDKAPI' }],
+      ['meta', { property: 'og:locale', content: lang }],
+      ['meta', { property: 'og:title', content: title }],
+      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:url', content: `${SITE_URL}${canonicalPath(rel)}` }],
+      ['meta', { name: 'twitter:card', content: 'summary' }],
+    )
+    return head
+  },
   ignoreDeadLinks: true,
   // Document bodies are written by administrators in the dashboard; raw HTML stays text.
   markdown: {
@@ -88,11 +170,13 @@ export default defineConfig({
     zh: {
       label: '简体中文',
       lang: 'zh-CN',
-      link: home('zh'),
+      // Must stay the locale root: VitePress swaps this prefix when building the language switcher URLs.
+      link: '/zh/',
       title: settings.zh?.title ?? fallbackSettings.zh.title,
       description: settings.zh?.description ?? fallbackSettings.zh.description,
       themeConfig: {
-        logo: '/logo.png',
+        logo: { src: '/logo.png', alt: 'CDKAPI' },
+        logoLink: home('zh'),
         nav: utilityNav.zh,
         sidebar: { '/zh/': sidebar['/zh/'] ?? [] },
         footer: footerFor('zh'),
@@ -111,11 +195,13 @@ export default defineConfig({
     en: {
       label: 'English',
       lang: 'en-US',
-      link: home('en'),
+      // Must stay the locale root: VitePress swaps this prefix when building the language switcher URLs.
+      link: '/en/',
       title: settings.en?.title ?? fallbackSettings.en.title,
       description: settings.en?.description ?? fallbackSettings.en.description,
       themeConfig: {
-        logo: '/logo.png',
+        logo: { src: '/logo.png', alt: 'CDKAPI' },
+        logoLink: home('en'),
         nav: utilityNav.en,
         sidebar: { '/en/': sidebar['/en/'] ?? [] },
         footer: footerFor('en'),

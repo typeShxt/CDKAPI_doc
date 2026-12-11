@@ -42,7 +42,7 @@ npm install -g @openai/codex
 
 安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/keys)点击 **Import CC-Switch**，选择 **Codex**，确认导入。
 
-![](/img/guides/cc-switch-import.png)
+![CC Switch 导入已有配置](/img/guides/cc-switch-import.png)
 
 *选择 Codex，允许浏览器打开 CC Switch。*
 
@@ -50,17 +50,17 @@ npm install -g @openai/codex
 
 在 CC Switch 左侧选择 **Codex**，核对导入的地址、密钥与模型，点击 CDKAPI 卡片的 **切换**，直到显示 **使用中**。
 
-![](/img/guides/cc-switch-providers.jpg)
+![CC Switch 中的供应商列表](/img/guides/cc-switch-providers.jpg)
 
 *找到 CDKAPI Codex，铅笔按钮用于编辑配置。*
 
 默认模型填写分组支持的完整 ID，协议选择 **Responses（原生）**。
 
-![](/img/guides/cc-switch-model.jpg)
+![CC Switch 中选择模型](/img/guides/cc-switch-model.jpg)
 
 *默认模型设置。*
 
-![](/img/guides/cc-switch-protocol.jpg)
+![CC Switch 中选择接口协议](/img/guides/cc-switch-protocol.jpg)
 
 *Codex 直连使用 Responses（原生）。*
 

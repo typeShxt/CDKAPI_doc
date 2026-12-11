@@ -37,7 +37,7 @@ sort: 2
 
 **完成标志**：创建后密钥出现在列表中，可以复制到客户端。完整步骤和更换密钥的方法见[API Key 管理](/zh/guides/api-keys)。
 
-![](/img/guides/create-api-key.jpg)
+![创建 API Key 页面](/img/guides/create-api-key.jpg)
 
 *创建密钥时检查名称、限额和模型分组。*
 :::

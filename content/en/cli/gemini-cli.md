@@ -44,7 +44,7 @@ See the [official installation requirements](https://geminicli.com/docs/get-star
 
 Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/keys), click **Import CC-Switch**, choose **Gemini CLI**, and confirm the import.
 
-![](/img/guides/cc-switch-import.png)
+![Importing an existing config in CC Switch](/img/guides/cc-switch-import.png)
 
 *Choose Gemini CLI and allow the browser to open CC Switch.*
 

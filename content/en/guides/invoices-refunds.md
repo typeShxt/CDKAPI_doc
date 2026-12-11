@@ -11,7 +11,7 @@ Check the invoice options in the recharge dialog before paying. When online requ
 
 If online invoice requests are closed and manual recharges are still eligible, select **Open a support ticket** in the Invoice section before paying. The draft includes your recharge amount. Submit it so support can arrange the recharge.
 
-![](/img/guides/invoice-help.png)
+![Invoice help entry](/img/guides/invoice-help.png)
 
 *Help Center guidance for ticket recharges and corporate payments.*
 

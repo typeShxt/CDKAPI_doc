@@ -6,7 +6,9 @@
     "contents": "node scripts/generate.mjs .src",
     "dev": "node scripts/generate.mjs .src && vitepress dev",
     "build": "node scripts/generate.mjs .src && vitepress build",
-    "preview": "vitepress preview"
+    "preview": "vitepress preview",
+    "seo:audit": "node scripts/seo-audit.mjs",
+    "seo:lengths": "node scripts/seo-lengths.mjs"
   },
   "devDependencies": {
     "lucide-static": "^1.89.0",

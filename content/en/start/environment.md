@@ -23,11 +23,11 @@ npm --version
 
 Compare the Node major version with your tool's requirements. Use a supported LTS rather than an end-of-life release. Check current [Claude Code](https://code.claude.com/docs/en/setup) and [Gemini CLI](https://geminicli.com/docs/get-started/installation/) requirements.
 
-![](/img/guides/node-download.jpg)
+![Node.js download page](/img/guides/node-download.jpg)
 
 *Select your operating system and LTS version on the official site; use one installation method.*
 
-![](/img/guides/node-installers.jpg)
+![Node.js installer download list](/img/guides/node-installers.jpg)
 
 *For an installer, check the system and architecture in the lower section before downloading.*
 

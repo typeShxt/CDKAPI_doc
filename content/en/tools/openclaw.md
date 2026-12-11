@@ -42,13 +42,13 @@ curl -fsSL https://openclaw.ai/install.sh | bash
 
 :::: steps
 ::: step Security disclaimer → Yes
-![](/img/openclaw/01-disclaimer.png)
+![OpenClaw disclaimer shown before setup](/img/openclaw/01-disclaimer.png)
 
 *Disclaimer*
 :::
 
 ::: step Setup mode → QuickStart
-![](/img/openclaw/02-setup-mode.png)
+![Choosing the setup mode](/img/openclaw/02-setup-mode.png)
 
 *QuickStart*
 :::
@@ -56,7 +56,7 @@ curl -fsSL https://openclaw.ai/install.sh | bash
 ::: step Model provider → Skip for now
 CDKAPI is added through the config file later.
 
-![](/img/openclaw/03-quickstart-skip-provider.png)
+![Skipping model provider setup in the quick start](/img/openclaw/03-quickstart-skip-provider.png)
 
 *Skip provider*
 :::
@@ -68,7 +68,7 @@ CDKAPI is added through the config file later.
 
 :::: steps
 ::: step Channel → Telegram (Bot API)
-![](/img/openclaw/04-channel-telegram.png)
+![Selecting Telegram as the messaging channel](/img/openclaw/04-channel-telegram.png)
 
 *Telegram channel*
 :::
@@ -76,7 +76,7 @@ CDKAPI is added through the config file later.
 ::: step Keep the default model
 CDKAPI will override this later — just press Enter.
 
-![](/img/openclaw/05-default-model.png)
+![Setting the default model](/img/openclaw/05-default-model.png)
 
 *Default model*
 :::
@@ -84,13 +84,13 @@ CDKAPI will override this later — just press Enter.
 ::: step Create the bot via @BotFather
 In Telegram, search for **@BotFather**, send `/newbot`, follow the prompts to set a display name and username (username must end with `bot`).
 
-![](/img/openclaw/06-bot-newbot.png)
+![Creating a bot with /newbot in BotFather](/img/openclaw/06-bot-newbot.png)
 
 */newbot*
 
 BotFather returns an HTTP API token (`digits:string`). **Keep it secret** — anyone with it can drive your bot.
 
-![](/img/openclaw/07-bot-token.png)
+![Copying the bot token from BotFather](/img/openclaw/07-bot-token.png)
 
 *Bot token*
 
@@ -100,7 +100,7 @@ Paste the token back into the OpenClaw wizard.
 ::: step Web Search → Skip
 Skip the last wizard prompt. After it finishes you're back in the terminal with the OpenClaw Gateway running in the background.
 
-![](/img/openclaw/08-web-search-skip.png)
+![Skipping web search setup](/img/openclaw/08-web-search-skip.png)
 
 *Skip Web Search*
 :::
@@ -240,7 +240,7 @@ openclaw gateway restart
 ::: step Send /start in the bot
 The bot has no owner yet, so it replies with a pairing code and the exact command to run.
 
-![](/img/openclaw/09-pairing-code.png)
+![Entering the pairing code to link the bot](/img/openclaw/09-pairing-code.png)
 
 *Pairing code*
 :::
@@ -263,7 +263,7 @@ Back in Telegram:
 - `/models codex` — switch to Codex
 - Send any message to test
 
-![](/img/openclaw/10-telegram-chat.png)
+![Chatting with the bot in Telegram](/img/openclaw/10-telegram-chat.png)
 
 *Telegram chat*
 :::

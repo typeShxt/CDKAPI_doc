@@ -44,7 +44,7 @@ sort: 1
 
 **完成标志**：能看到控制台菜单，并能打开「钱包管理」。如果还在登录页，先完成登录，再继续下面的步骤。
 
-![](/img/guides/account-register.jpg)
+![账号注册页面](/img/guides/account-register.jpg)
 
 *按页面提示完成注册，已有账户直接登录。*
 
@@ -54,7 +54,7 @@ sort: 1
 
 **完成标志**：钱包显示可用额度。支付后仍未到账时，先检查订单状态或联系支持，不要为了排查而重复付款。
 
-![](/img/guides/wallet-recharge.png)
+![钱包充值页面与充值金额选项](/img/guides/wallet-recharge.png)
 
 *额度不足时打开充值，核对金额与预计到账。*
 
@@ -66,7 +66,7 @@ sort: 1
 
 **完成标志**：密钥列表里能看到刚创建的 Key，并记下想使用的模型名称。如果提示余额不足，返回第二步；Key 的额度限制调大不会给账户充值。
 
-![](/img/guides/create-api-key.jpg)
+![创建 API Key 页面](/img/guides/create-api-key.jpg)
 
 *在密钥管理选择名称、额度和分组。*
 
@@ -102,7 +102,7 @@ hi
 
 完成这一轮，你就已经走通了「账户 → 密钥 → 模型 → 对话 → 费用记录」的完整流程。
 
-![](/img/guides/usage-filters.jpg)
+![用量统计页的筛选条件](/img/guides/usage-filters.jpg)
 
 *完成对话后，在使用分析筛选模型和时间核对记录。*
 

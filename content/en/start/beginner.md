@@ -44,7 +44,7 @@ Model requests sent from a client also consume account credits. Creating an acco
 
 **You are ready when:** you can see the dashboard menu and open Wallet Management. If you still see a sign-in page, finish signing in before continuing.
 
-![](/img/guides/account-register.jpg)
+![Account registration page](/img/guides/account-register.jpg)
 
 *Register using the form, or sign in with an existing account.*
 
@@ -54,7 +54,7 @@ Open [Wallet Management](https://cdkapi.com/wallet) and check your available acc
 
 **You are ready when:** the wallet shows available credits. If a payment has not appeared yet, check the order status or contact support before making another payment.
 
-![](/img/guides/wallet-recharge.png)
+![Wallet recharge page with amount options](/img/guides/wallet-recharge.png)
 
 *If needed, open Recharge and check the payment and credited amounts.*
 
@@ -66,7 +66,7 @@ Open [Wallet Management](https://cdkapi.com/wallet) and check your available acc
 
 **You are ready when:** the new key appears in your key list and you have noted the model you want. If you see an insufficient-balance message, return to Step 2; raising a key's quota does not add credits to your account.
 
-![](/img/guides/create-api-key.jpg)
+![Creating an API key](/img/guides/create-api-key.jpg)
 
 *In Key Management, choose a name, quota and group.*
 
@@ -102,7 +102,7 @@ Wait for the reply to finish rather than sending repeatedly. If an error appears
 
 After this round, you have completed the full path: account → key → model → chat → cost record.
 
-![](/img/guides/usage-filters.jpg)
+![Filters on the usage statistics page](/img/guides/usage-filters.jpg)
 
 *After chatting, filter usage records by model and time.*
 

@@ -42,13 +42,13 @@ curl -fsSL https://openclaw.ai/install.sh | bash
 
 :::: steps
 ::: step 安全声明 → Yes
-![](/img/openclaw/01-disclaimer.png)
+![OpenClaw 安装前的免责声明提示](/img/openclaw/01-disclaimer.png)
 
 *安全声明*
 :::
 
 ::: step Setup mode → QuickStart
-![](/img/openclaw/02-setup-mode.png)
+![选择设置模式](/img/openclaw/02-setup-mode.png)
 
 *QuickStart*
 :::
@@ -56,7 +56,7 @@ curl -fsSL https://openclaw.ai/install.sh | bash
 ::: step Model provider → Skip for now
 CDKAPI 稍后通过配置文件接入,这里跳过。
 
-![](/img/openclaw/03-quickstart-skip-provider.png)
+![快速开始中跳过模型供应商配置](/img/openclaw/03-quickstart-skip-provider.png)
 
 *Skip provider*
 :::
@@ -68,7 +68,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 
 :::: steps
 ::: step Channel 选 Telegram (Bot API)
-![](/img/openclaw/04-channel-telegram.png)
+![选择 Telegram 作为消息频道](/img/openclaw/04-channel-telegram.png)
 
 *Telegram channel*
 :::
@@ -76,7 +76,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 ::: step Default model 保持默认
 直接回车，下一步会配置 CDKAPI 模型。
 
-![](/img/openclaw/05-default-model.png)
+![设置默认模型](/img/openclaw/05-default-model.png)
 
 *默认模型*
 :::
@@ -84,13 +84,13 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 ::: step 到 @BotFather 创建 Bot
 在 Telegram 搜索 **@BotFather**,发送 `/newbot`,根据提示起名(Display Name + username,username 必须以 `bot` 结尾)。
 
-![](/img/openclaw/06-bot-newbot.png)
+![在 BotFather 中发送 /newbot 创建机器人](/img/openclaw/06-bot-newbot.png)
 
 */newbot*
 
 完成后 BotFather 返回 HTTP API Token(`数字:字符串`),**保管好,泄露后任何人都能控制你的 Bot**。
 
-![](/img/openclaw/07-bot-token.png)
+![复制 BotFather 生成的机器人 Token](/img/openclaw/07-bot-token.png)
 
 *Bot Token*
 
@@ -100,7 +100,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 ::: step Web Search → Skip
 向导最后一步,先跳过。装完后会回到终端,OpenClaw 已在后台启动 Gateway。
 
-![](/img/openclaw/08-web-search-skip.png)
+![跳过 Web 搜索配置](/img/openclaw/08-web-search-skip.png)
 
 *Skip Web Search*
 :::
@@ -240,7 +240,7 @@ openclaw gateway restart
 ::: step 在 Bot 中发 /start
 Bot 第一次收到消息时还没绑定主人,会回复一段 Pairing Code 和一行待执行命令。
 
-![](/img/openclaw/09-pairing-code.png)
+![输入配对码完成绑定](/img/openclaw/09-pairing-code.png)
 
 *Pairing code*
 :::
@@ -263,7 +263,7 @@ openclaw pairing approve telegram SX...
 - `/models codex` —— 切到 Codex
 - 发任意消息测试
 
-![](/img/openclaw/10-telegram-chat.png)
+![在 Telegram 中与机器人对话](/img/openclaw/10-telegram-chat.png)
 
 *Telegram 对话*
 :::

@@ -14,8 +14,8 @@ const outDir = path.resolve(process.argv[2] ?? 'dist-src')
 
 const LOCALES = ['zh', 'en']
 const SITE = {
-  zh: { title: 'CDKAPI 开发者文档', description: 'AI 模型 API 与数据 API 接入文档', footer: '' },
-  en: { title: 'CDKAPI Developer Docs', description: 'Documentation for the AI model API and the Data API', footer: '' },
+  zh: { title: 'CDKAPI 开发者文档', description: 'CDKAPI 官方开发者文档：一个 API Key 接入 Claude、GPT、Gemini 等模型，提供 Claude Code、Codex、Gemini CLI 等工具的安装配置教程、Base URL 与密钥设置、额度计费说明及常见问题排查。', footer: '' },
+  en: { title: 'CDKAPI Developer Docs', description: 'Official CDKAPI developer docs: use one API key for Claude, GPT, Gemini and more, with setup guides for Claude Code, Codex and Gemini CLI, base URL and key configuration, billing details and troubleshooting.', footer: '' },
 }
 
 const SLUG = /^[a-z0-9][a-z0-9-]{0,63}$/

@@ -34,7 +34,7 @@ sort: 3
 | API Key | 自己的 CDKAPI Key，例如 `sk-user-example`（示例不可用） |
 | OpenAI Responses 端点 | `https://cdkapi.com` |
 
-![](/img/guides/cherry-responses.jpg)
+![Cherry Studio 中添加 OpenAI Responses 端点](/img/guides/cherry-responses.jpg)
 
 *展开“更多设置”，填写 OpenAI Responses，核对 /v1/responses 后点击“添加”。*
 

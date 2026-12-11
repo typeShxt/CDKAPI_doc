@@ -104,7 +104,7 @@ An **environment variable** is a setting a tool reads, such as a service address
 An API key can be used to make requests and spend credits. Keep real keys out of screenshots, public repositories, and support messages. If configuration fails, check the variable name and terminal type before copying more unfamiliar commands.
 :::
 
-![](/img/codex_win1.png)
+![The .codex config folder path in Windows Explorer](/img/codex_win1.png)
 
 *Path example: Windows Explorer shows the user folder and .codex directory; this is a folder path, not a terminal command.*
 
@@ -126,7 +126,7 @@ npm --version
 
 A version number means the terminal can find that program. Compare it with the version required by your tool's guide. If the command cannot be found, follow that guide's installation instructions, then open a new terminal and check again. You do not need to install either program just for this practice exercise.
 
-![](/img/guides/node-download.jpg)
+![Node.js download page](/img/guides/node-download.jpg)
 
 *If your tool requires Node.js, choose your system and LTS on the official download page, then check the version.*
 

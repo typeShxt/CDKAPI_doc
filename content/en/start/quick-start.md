@@ -37,7 +37,7 @@ Each key binds to one group, and the group determines the available models and t
 
 **Success check:** the new key appears in the list and can be copied into your client. See [API key management](/en/guides/api-keys) for full instructions and replacement steps.
 
-![](/img/guides/create-api-key.jpg)
+![Creating an API key](/img/guides/create-api-key.jpg)
 
 *Check the name, limit and model group when creating a key.*
 :::

@@ -9,7 +9,7 @@ sort: 10
 
 打开[邀请页面](https://cdkapi.com/invite-rewards)，先阅读当前账户的邀请规则。邀请人和受邀人的奖励比例可能不同，优惠券、订单和活动条件也可能影响资格；不要把其他账户的比例当作自己的规则。
 
-![](/img/guides/invitation-rules.png)
+![邀请活动规则说明](/img/guides/invitation-rules.png)
 
 *分享前阅读当前账户规则，比例和期限以当前页面为准。*
 

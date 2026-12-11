@@ -23,11 +23,11 @@ npm --version
 
 比较 Node 主版本与目标工具要求。不要为了“兼容”安装已停止维护的旧版本；使用受支持的 LTS，并核对[Claude Code](https://code.claude.com/docs/en/setup)与[Gemini CLI](https://geminicli.com/docs/get-started/installation/)当前要求。
 
-![](/img/guides/node-download.jpg)
+![Node.js 官网下载页面](/img/guides/node-download.jpg)
 
 *官网下载页先选择操作系统和 LTS 版本；安装方式只选一种。*
 
-![](/img/guides/node-installers.jpg)
+![Node.js 安装包下载列表](/img/guides/node-installers.jpg)
 
 *使用安装包时，在页面下方核对系统和架构，再下载安装程序。*
 

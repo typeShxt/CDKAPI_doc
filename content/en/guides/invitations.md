@@ -9,7 +9,7 @@ sort: 10
 
 Open [Invitations](https://cdkapi.com/invite-rewards) and read the rules for your account. Inviter and invitee percentages can differ, and coupons, orders and program conditions can affect eligibility. Another account's rate is not necessarily yours.
 
-![](/img/guides/invitation-rules.png)
+![Invitation program rules](/img/guides/invitation-rules.png)
 
 *Read your current account rules; rates and periods follow the current page.*
 

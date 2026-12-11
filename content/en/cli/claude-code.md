@@ -50,7 +50,7 @@ pnpm add -g @anthropic-ai/claude-code
 
 Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/keys), click **Import CC-Switch**, choose **Claude Code**, and confirm the import.
 
-![](/img/guides/cc-switch-import.png)
+![Importing an existing config in CC Switch](/img/guides/cc-switch-import.png)
 
 *Choose Claude Code and allow the browser to open CC Switch.*
 
@@ -58,7 +58,7 @@ Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](h
 
 Select **Claude Code** in CC Switch. Edit the provider, set the request URL to `https://cdkapi.com`, check the key and model, and save. Then switch to the CDKAPI provider until it shows **In use**.
 
-![](/img/guides/cc-switch-claude-endpoint.jpg)
+![Claude endpoint field in CC Switch](/img/guides/cc-switch-claude-endpoint.jpg)
 
 *Check the request URL in the provider editor; Claude Code uses the root URL.*
 

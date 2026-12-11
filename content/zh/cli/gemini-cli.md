@@ -44,7 +44,7 @@ npm install -g @google/gemini-cli
 
 安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/keys)点击 **Import CC-Switch**，选择 **Gemini CLI**，确认导入。
 
-![](/img/guides/cc-switch-import.png)
+![CC Switch 导入已有配置](/img/guides/cc-switch-import.png)
 
 *选择 Gemini CLI，允许浏览器打开 CC Switch。*
 

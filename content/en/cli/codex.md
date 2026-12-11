@@ -42,7 +42,7 @@ npm install -g @openai/codex
 
 Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](https://cdkapi.com/keys), click **Import CC-Switch**, choose **Codex**, and confirm the import.
 
-![](/img/guides/cc-switch-import.png)
+![Importing an existing config in CC Switch](/img/guides/cc-switch-import.png)
 
 *Choose Codex and allow the browser to open CC Switch.*
 
@@ -50,17 +50,17 @@ Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](h
 
 Select **Codex** in CC Switch. Check the imported endpoint, key and model, then switch to the CDKAPI provider until it shows **In use**.
 
-![](/img/guides/cc-switch-providers.jpg)
+![Provider list in CC Switch](/img/guides/cc-switch-providers.jpg)
 
 *Find CDKAPI Codex; use the pencil to edit its configuration.*
 
 Set a model ID available to your key group and choose **Responses (native)**.
 
-![](/img/guides/cc-switch-model.jpg)
+![Choosing a model in CC Switch](/img/guides/cc-switch-model.jpg)
 
 *Default model setting.*
 
-![](/img/guides/cc-switch-protocol.jpg)
+![Choosing the API protocol in CC Switch](/img/guides/cc-switch-protocol.jpg)
 
 *Use Responses (native) for a direct Codex connection.*
 

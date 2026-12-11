@@ -50,7 +50,7 @@ pnpm add -g @anthropic-ai/claude-code
 
 安装并打开 [CC Switch](/zh/cli/cc-switch)。在 CDKAPI [API Key 页](https://cdkapi.com/keys)点击 **Import CC-Switch**，选择 **Claude Code**，确认导入。
 
-![](/img/guides/cc-switch-import.png)
+![CC Switch 导入已有配置](/img/guides/cc-switch-import.png)
 
 *选择 Claude Code，允许浏览器打开 CC Switch。*
 
@@ -58,7 +58,7 @@ pnpm add -g @anthropic-ai/claude-code
 
 在 CC Switch 左侧选择 **Claude Code**，编辑供应商，将请求地址设为 `https://cdkapi.com`，核对密钥与模型后保存，再点击 CDKAPI 卡片的 **切换**，直到显示 **使用中**。
 
-![](/img/guides/cc-switch-claude-endpoint.jpg)
+![CC Switch 中填写 Claude 接口地址](/img/guides/cc-switch-claude-endpoint.jpg)
 
 *在编辑供应商中核对请求地址，Claude Code 使用根地址。*
 

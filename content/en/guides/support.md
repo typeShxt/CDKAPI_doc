@@ -15,7 +15,7 @@ Open Service Status and inspect affected services, status descriptions and updat
 
 A healthy status does not guarantee every request succeeds; an incident does not imply all models are unavailable. Match the model, group and error time. If status data fails to load, do not interpret missing or stale data as healthy.
 
-![](/img/guides/service-status.png)
+![Group status and observation window on the service status page](/img/guides/service-status.png)
 
 *Check the group status, observation period and incident details; this image is not an availability guarantee.*
 
