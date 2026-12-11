@@ -1,3 +1,6 @@
 / /zh/start/introduction 301
 /zh/ /zh/start/introduction 301
 /en/ /en/start/introduction 301
+# The blog is Chinese only. The language switcher on a blog page points here, so send it
+# to the English home instead of a 404. Delete this rule once English articles exist.
+/en/blog/* /en/start/introduction 302

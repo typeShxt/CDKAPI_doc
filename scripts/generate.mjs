@@ -82,6 +82,76 @@ function withHeading(d) {
   return front + (front.endsWith('\n') ? '' : '\n') + head + body
 }
 
+// Blog: long-form articles in content/<locale>/blog. They are separate from the docs
+// categories, never appear in the docs sidebar, and get their own list page at /<locale>/blog/.
+const BLOG_TEXT = {
+  zh: {
+    title: '文章',
+    seoTitle: 'CDKAPI 文章：AI 中转站、模型接入与选型指南 | CDKAPI',
+    summary: 'CDKAPI 文章：讲清 AI API 中转站是什么、怎么选，以及 Claude、GPT、Gemini 等模型的接入思路。',
+    intro: '这里是 CDKAPI 的文章，讲背景、原理和选择方法。具体的安装与配置步骤请看[开发者文档](/zh/start/introduction)。',
+    by: '作者：',
+    published: '发布于 ',
+    updated: '更新于 ',
+  },
+  en: {
+    title: 'Articles',
+    seoTitle: 'CDKAPI Articles: AI API Gateways and Model Access | CDKAPI',
+    summary: 'CDKAPI articles on what an AI API gateway is, how to choose one, and how to connect Claude, GPT and Gemini.',
+    intro: 'Background, concepts and buying guidance. For install and setup steps, see the [developer docs](/en/start/introduction).',
+    by: 'By ',
+    published: 'Published ',
+    updated: 'Updated ',
+  },
+}
+
+const frontValue = (text, key) => new RegExp(`^${key}: (.*)$`, 'm').exec(text)?.[1]?.replace(/^"|"$/g, '').trim() ?? ''
+
+function readBlog(locale) {
+  const dir = path.join(contentDir, locale, 'blog')
+  if (!fs.existsSync(dir)) return []
+  return fs.readdirSync(dir)
+    .filter((f) => f.endsWith('.md'))
+    .map((f) => {
+      const slug = f.replace(/\.md$/, '')
+      if (!SLUG.test(slug)) throw new Error(`invalid blog slug: ${locale}/blog/${slug}`)
+      const text = fs.readFileSync(path.join(dir, f), 'utf8')
+      const date = frontValue(text, 'date')
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`blog post needs date: "YYYY-MM-DD": ${locale}/blog/${slug}`)
+      const title = frontValue(text, 'title')
+      if (!title) throw new Error(`blog post needs title: ${locale}/blog/${slug}`)
+      return { slug, title, summary: frontValue(text, 'summary'), date, updated: frontValue(text, 'updated') || date, author: frontValue(text, 'author') || 'CDKAPI', text }
+    })
+    .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))
+}
+
+// A byline right under the h1 keeps the dates in the crawlable page body.
+function withBlogMeta(p, t) {
+  const m = /^---\r?\n[\s\S]*?\r?\n---\r?\n?/.exec(p.text)
+  const front = m ? m[0] : ''
+  const body = p.text.slice(front.length)
+  const dates = `${t.published}${p.date}${p.updated !== p.date ? ` · ${t.updated}${p.updated}` : ''}`
+  const meta = `*${t.by}${p.author} · ${dates}*`
+  if (/^# .*$/m.test(body)) return front + body.replace(/^(# .*)$/m, `$1\n\n${meta}`)
+  return `${front}# ${p.title}\n\n${meta}\n\n${body}`
+}
+
+function blogIndex(locale, posts, t) {
+  const list = posts.map((p) => `## [${p.title}](/${locale}/blog/${p.slug})\n\n*${p.date}*\n\n${p.summary}\n`).join('\n')
+  return `---
+title: ${JSON.stringify(t.title)}
+seoTitle: ${JSON.stringify(t.seoTitle)}
+summary: ${JSON.stringify(t.summary)}
+aside: false
+---
+
+# ${t.title}
+
+${t.intro}
+
+${list}`
+}
+
 const categories = JSON.parse(fs.readFileSync(path.join(contentDir, 'categories.json'), 'utf8'))
 
 fs.rmSync(outDir, { recursive: true, force: true })
@@ -90,6 +160,7 @@ fs.mkdirSync(path.join(outDir, '.generated'), { recursive: true })
 const sidebar = {}
 const cardIcons = {}
 const nav = {}
+const blog = {}
 const site = { locales: {} }
 
 for (const locale of LOCALES) {
@@ -131,6 +202,16 @@ for (const locale of LOCALES) {
     for (const d of docs) fs.writeFileSync(path.join(target, `${d.slug}.md`), withHeading(d))
   }
 
+  const posts = readBlog(locale)
+  if (posts.length > 0) {
+    const t = BLOG_TEXT[locale]
+    const blogOut = path.join(outDir, locale, 'blog')
+    fs.mkdirSync(blogOut, { recursive: true })
+    for (const p of posts) fs.writeFileSync(path.join(blogOut, `${p.slug}.md`), withBlogMeta(p, t))
+    fs.writeFileSync(path.join(blogOut, 'index.md'), blogIndex(locale, posts, t))
+    blog[locale] = posts.map(({ slug, title, date }) => ({ slug, title, date }))
+  }
+
   fs.mkdirSync(path.join(outDir, locale), { recursive: true })
   // The locale root is a landing page only; send visitors to the first document
   // of the first category (the "start here" page) so /zh/ and / land there.
@@ -148,6 +229,7 @@ fs.writeFileSync(path.join(outDir, '.generated', 'site.json'), JSON.stringify(si
 fs.writeFileSync(path.join(outDir, '.generated', 'nav.json'), JSON.stringify(nav))
 fs.writeFileSync(path.join(outDir, '.generated', 'sidebar.json'), JSON.stringify(sidebar))
 fs.writeFileSync(path.join(outDir, '.generated', 'icons.json'), JSON.stringify(cardIcons))
+fs.writeFileSync(path.join(outDir, '.generated', 'blog.json'), JSON.stringify(blog))
 
 // Static assets (logo, favicon) live outside the generated tree so a rebuild
 // can wipe .src safely. VitePress serves public assets from <srcDir>/public.

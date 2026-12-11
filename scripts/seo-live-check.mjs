@@ -19,7 +19,8 @@ const check = async (url) => {
     if (!title) results.bad.push(`no title ${url}`)
     if (!desc || DEFAULT_DESC.test(desc)) results.bad.push(`default/empty desc ${url}`)
     if (/<meta name="robots"[^>]*noindex/i.test(html)) results.bad.push(`noindex ${url}`)
-    if (!hreflang.includes('zh-CN') || !hreflang.includes('en-US')) results.bad.push(`hreflang ${url} ${hreflang}`)
+    const single = /\/(zh|en)\/blog\//.test(url) // one-language articles carry no hreflang pair
+    if (!single && (!hreflang.includes('zh-CN') || !hreflang.includes('en-US'))) results.bad.push(`hreflang ${url} ${hreflang}`)
     results.ok++
   } catch (e) {
     results.bad.push(`error ${url} ${e.message}`)

@@ -39,6 +39,8 @@ for (const f of pages) {
 
 const bad = []
 for (const [rel, list] of alts) {
+  // Blog articles exist in one language only, so they have no counterpart to link to.
+  if (/^(zh|en)\/blog\//.test(rel)) continue
   const self = rel.replace(/\.html$/, '')
   const isZh = rel.startsWith('zh/')
   const counterpart = self.replace(/^(zh|en)\//, (_, l) => (isZh ? 'en/' : 'zh/'))

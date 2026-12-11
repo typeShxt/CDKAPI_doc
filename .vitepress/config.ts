@@ -37,6 +37,9 @@ const fallbackSettings: Record<string, LocaleSettings> = {
 const settings = readGenerated<{ locales: Record<string, LocaleSettings> }>('site.json', { locales: fallbackSettings }).locales
 const sidebar = readGenerated<Record<string, SidebarItem[]>>('sidebar.json', {})
 const cardIcons = readGenerated<Record<string, string>>('icons.json', {})
+// Locales that have blog articles (content/<locale>/blog). The blog is not part of the docs sidebar.
+const blogLocales = readGenerated<Record<string, { slug: string }[]>>('blog.json', {})
+const hasBlog = (locale: string) => (blogLocales[locale]?.length ?? 0) > 0
 
 // Locale roots redirect to the first document, so the logo and language
 // switcher point straight at it instead of bouncing through a redirect.
@@ -54,6 +57,18 @@ const utilityNav: Record<string, NavItem[]> = {
     { text: 'Website', link: 'https://cdkapi.com' },
   ],
 }
+
+const blogNavText: Record<string, string> = { zh: '文章', en: 'Articles' }
+const navFor = (locale: string): NavItem[] => [
+  ...(hasBlog(locale) ? [{ text: blogNavText[locale], link: `/${locale}/blog/` }] : []),
+  ...utilityNav[locale],
+]
+// An empty sidebar for /<locale>/blog/ makes VitePress render the blog without the docs sidebar.
+const sidebarFor = (locale: string): DefaultTheme.Sidebar => ({
+  ...(hasBlog(locale) ? { [`/${locale}/blog/`]: [] } : {}),
+  [`/${locale}/`]: sidebar[`/${locale}/`] ?? [],
+})
+const isBlogPost = (rel: string) => /^(zh|en)\/blog\/(?!index\.md$)[^/]+\.md$/.test(rel)
 
 // Canonical path for a source file: "zh/start/introduction.md" -> "/zh/start/introduction".
 // Locale roots and the bare root are redirect stubs, so they canonicalise to their target.
@@ -155,6 +170,35 @@ export default defineConfig({
       ['meta', { property: 'og:url', content: `${SITE_URL}${canonicalPath(rel)}` }],
       ['meta', { name: 'twitter:card', content: 'summary' }],
     )
+    if (isBlogPost(rel)) {
+      const fm = pageData.frontmatter
+      const url = `${SITE_URL}${canonicalPath(rel)}`
+      head.push(
+        ['meta', { property: 'article:published_time', content: String(fm.date) }],
+        ['meta', { property: 'article:modified_time', content: String(fm.updated ?? fm.date) }],
+        [
+          'script',
+          { type: 'application/ld+json' },
+          JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: fm.title,
+            description,
+            datePublished: String(fm.date),
+            dateModified: String(fm.updated ?? fm.date),
+            inLanguage: LOCALE_LANG[rel.slice(0, 2)],
+            mainEntityOfPage: url,
+            author: { '@type': 'Organization', name: fm.author ?? 'CDKAPI' },
+            publisher: {
+              '@type': 'Organization',
+              name: 'CDKAPI',
+              url: 'https://cdkapi.com',
+              logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
+            },
+          }),
+        ],
+      )
+    }
     return head
   },
   ignoreDeadLinks: true,
@@ -206,8 +250,8 @@ export default defineConfig({
       themeConfig: {
         logo: { src: '/logo.png', alt: 'CDKAPI' },
         logoLink: home('zh'),
-        nav: utilityNav.zh,
-        sidebar: { '/zh/': sidebar['/zh/'] ?? [] },
+        nav: navFor('zh'),
+        sidebar: sidebarFor('zh'),
         footer: footerFor('zh'),
         outline: { level: [2, 3], label: '本页目录' },
         docFooter: { prev: '上一页', next: '下一页' },
@@ -231,8 +275,8 @@ export default defineConfig({
       themeConfig: {
         logo: { src: '/logo.png', alt: 'CDKAPI' },
         logoLink: home('en'),
-        nav: utilityNav.en,
-        sidebar: { '/en/': sidebar['/en/'] ?? [] },
+        nav: navFor('en'),
+        sidebar: sidebarFor('en'),
         footer: footerFor('en'),
         outline: { level: [2, 3], label: 'On this page' },
       },

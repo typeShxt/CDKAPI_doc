@@ -15,9 +15,20 @@ const files = []
   }
 })(dist)
 
+// Paths that Cloudflare redirects (dist/_redirects) resolve for visitors, so they are not dead links.
+const redirectRules = fs.existsSync(path.join(dist, '_redirects'))
+  ? fs.readFileSync(path.join(dist, '_redirects'), 'utf8')
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter((l) => l && !l.startsWith('#'))
+      .map((l) => l.split(/\s+/)[0])
+  : []
+const redirected = (u) =>
+  redirectRules.some((r) => (r.endsWith('*') ? u.startsWith(r.slice(0, -1)) : u === r))
+
 const exists = (u) => {
   u = decodeURIComponent(u.split('#')[0].split('?')[0])
-  if (u === '/') return true
+  if (u === '/' || redirected(u)) return true
   const p = path.join(dist, u)
   return fs.existsSync(p) || fs.existsSync(p + '.html') || fs.existsSync(path.join(p, 'index.html'))
 }

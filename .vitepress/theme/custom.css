@@ -787,3 +787,70 @@ html {
 @media (max-width: 640px) {
   .VPDocFooter .prev-next { grid-template-columns: 1fr; }
 }
+
+/* ---------- Blog ---------- */
+/* Sign-up prompt under articles (components/BlogCta.vue). */
+.cdk-blog-cta {
+  margin-top: 40px;
+  padding: 20px 22px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg-soft);
+}
+
+.cdk-blog-cta p {
+  margin: 0;
+}
+
+.cdk-blog-cta-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--vp-c-text-1);
+}
+
+.cdk-blog-cta-body {
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 24px;
+  color: var(--vp-c-text-2);
+}
+
+.cdk-blog-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.cdk-blog-cta-actions a {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.cdk-blog-cta-primary {
+  background: var(--cdk-brand-600);
+  border: 1px solid var(--cdk-brand-600);
+  color: #fff;
+}
+
+.cdk-blog-cta-primary:hover {
+  background: var(--cdk-brand-700);
+  border-color: var(--cdk-brand-700);
+}
+
+.cdk-blog-cta-secondary {
+  border: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-1);
+}
+
+.cdk-blog-cta-secondary:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
