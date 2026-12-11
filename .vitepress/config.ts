@@ -77,6 +77,9 @@ function canonicalPath(relativePath: string): string {
   if (clean === 'index') return home(DEFAULT_LOCALE)
   const m = /^(zh|en)\/index$/.exec(clean)
   if (m) return home(m[1])
+  // A directory index is served at the directory URL ("zh/blog/index.md" -> "/zh/blog/"),
+  // which is also the form the sitemap uses.
+  if (clean.endsWith('/index')) return `/${clean.slice(0, -'index'.length)}`
   return `/${clean}`
 }
 

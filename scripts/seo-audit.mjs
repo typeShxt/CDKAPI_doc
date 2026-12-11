@@ -49,7 +49,8 @@ for (const f of files) {
   const title = /<title>([^<]*)<\/title>/.exec(html)?.[1]
   const desc = /<meta name="description" content="([^"]*)"/.exec(html)?.[1]
   const canon = /<link rel="canonical" href="([^"]*)"/.exec(html)?.[1]
-  const expect = `${SITE}/${rel.replace(/\.html$/, '')}`
+  // A directory index (e.g. zh/blog/index.html) is served at the directory URL, as in the sitemap.
+  const expect = `${SITE}/${rel.replace(/\.html$/, '').replace(/(^|\/)index$/, '$1')}`
   const lang = /<html lang="([^"]*)"/.exec(html)?.[1]
 
   if (!title) add('title', f, 'missing')
