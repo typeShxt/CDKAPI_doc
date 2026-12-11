@@ -1,6 +1,6 @@
 ---
 title: "Kimi · Kimi Code 配置"
-summary: "通过 CC Switch 或配置文件，把 CDKAPI 的 Kimi 模型接入 Kimi Code，选择 Messages 协议并开始编程。"
+summary: "通过 CDKAPI 中转 Kimi 等国产模型：用 CC Switch 或配置文件把 Kimi 接入 Kimi Code，选择 Messages 协议并开始编程。"
 icon: brands/kimi-color.svg
 sort: 6
 ---

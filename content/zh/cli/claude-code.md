@@ -1,6 +1,7 @@
 ---
 title: "Claude Code 安装配置"
-summary: "在 Windows、macOS 与 Linux 上安装 Claude Code 并接入 CDKAPI：用 CC Switch 一键导入或手动写配置，配置 VS Code 插件，验证第一次调用。"
+seoTitle: "Claude Code 安装配置：接入 Claude 中转站 | CDKAPI"
+summary: "在 Windows、macOS 与 Linux 上安装 Claude Code，并通过 CDKAPI 的 Claude 中转站接入，含 CC Switch 导入与手动配置。"
 icon: brands/claude-color.svg
 sort: 1
 ---

@@ -1,6 +1,7 @@
 ---
 title: "线路说明"
-summary: "CDKAPI 的 Claude、OpenAI 与 Gemini 三种协议各自该填哪个 Base URL，地址写在客户端的哪个位置、如何核对，以及旧地址失效后按报错类型排查。"
+seoTitle: "API 中转地址与 Base URL 配置说明 | CDKAPI"
+summary: "CDKAPI 的 API 中转地址说明：Claude、OpenAI、Gemini 三种协议各自该填哪个 Base URL，以及旧地址失效后如何排查。"
 icon: network
 sort: 6
 ---

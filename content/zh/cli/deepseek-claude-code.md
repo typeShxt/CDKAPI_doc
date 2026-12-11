@@ -1,6 +1,7 @@
 ---
 title: "DeepSeek · Claude Code 配置"
-summary: "使用 CC Switch 或 settings.json，将 CDKAPI 的 DeepSeek 模型接入 Claude Code，配置 Messages 协议和模型映射。"
+seoTitle: "DeepSeek 中转站：Claude Code 接入 DeepSeek | CDKAPI"
+summary: "通过 CDKAPI 的 DeepSeek 中转站，用 CC Switch 或 settings.json 把 DeepSeek 接入 Claude Code，配置协议与模型映射。"
 icon: brands/deepseek-color.svg
 sort: 3
 ---

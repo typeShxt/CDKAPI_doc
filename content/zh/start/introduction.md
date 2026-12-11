@@ -1,13 +1,14 @@
 ---
 title: "平台介绍"
-summary: "CDKAPI 是一个 AI API 网关：一个 API Key 即可调用 Claude、GPT、Gemini 等模型。从零基础教程开始，认识密钥、额度与终端，再接入编程工具。"
+seoTitle: "AI API 中转站：一个 Key 调用 Claude、GPT、Gemini | CDKAPI"
+summary: "CDKAPI 是 AI API 中转站：一个 Key 调用 Claude、GPT、Gemini 等模型，统一管理密钥、额度与计费，从零基础教程开始接入。"
 icon: compass
 sort: 0
 ---
 
 # CDKAPI 是什么？
 
-CDKAPI 是连接 AI 工具与多家模型的统一 API 网关。无论是编程助手、自有应用还是 Agent 工作流，都可以通过 CDKAPI 接入模型，在一个平台管理密钥、额度与使用费用。
+CDKAPI 是连接 AI 工具与多家模型的统一 API 网关，也就是常说的 AI API 中转站。无论是编程助手、自有应用还是 Agent 工作流，都可以通过 CDKAPI 接入模型，在一个平台管理密钥、额度与使用费用。
 
 ![业务系统、AI 应用、智能体和开发工具通过 CDKAPI API Gateway 接入多家模型，网关统一管理密钥、额度与计费](/img/guides/platform-gateway-flow.png)
 

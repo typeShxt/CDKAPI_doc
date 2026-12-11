@@ -1,6 +1,7 @@
 ---
 title: "Gemini CLI 安装配置"
-summary: "在 Windows、macOS 与 Linux 上安装 Gemini CLI 并接入 CDKAPI：用 CC Switch 一键导入或手动写配置，填好 Base URL 与 API Key，验证第一次调用。"
+seoTitle: "Gemini CLI 安装配置：接入 Gemini 中转站 | CDKAPI"
+summary: "安装 Gemini CLI 并接入 CDKAPI 的 Gemini 中转站：CC Switch 一键导入或手动写配置，填好 Base URL 与 API Key。"
 icon: brands/gemini-color.svg
 sort: 7
 ---

@@ -123,6 +123,13 @@ export default defineConfig({
       fm.description = fm.description ?? summary
       pageData.description = fm.description
     }
+    // `seoTitle` is the full search-result <title> (brand included). The sidebar
+    // and the page H1 keep using `title`, so short nav labels stay short.
+    const seoTitle = typeof fm.seoTitle === 'string' ? fm.seoTitle.trim() : ''
+    if (seoTitle) {
+      pageData.title = seoTitle
+      pageData.titleTemplate = ':title'
+    }
   },
   transformHead({ pageData, title, description }) {
     const rel = pageData.relativePath
