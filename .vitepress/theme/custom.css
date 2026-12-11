@@ -854,3 +854,52 @@ html {
   border-color: var(--vp-c-brand-1);
   color: var(--vp-c-brand-1);
 }
+
+/* Blog index cards */
+ul.cdk-blog-list {
+  list-style: none;
+  margin: 40px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 28px;
+}
+ul.cdk-blog-list li { margin: 0; }
+a.cdk-blog-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 26px 28px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  text-decoration: none !important;
+  transition: border-color 0.2s, transform 0.2s;
+}
+a.cdk-blog-card:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-2px);
+}
+.cdk-blog-card-date {
+  margin-bottom: 2px;
+  font-size: 13px;
+  color: var(--vp-c-text-3);
+  font-variant-numeric: tabular-nums;
+}
+.cdk-blog-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  color: var(--vp-c-text-1);
+}
+.cdk-blog-card:hover .cdk-blog-card-title { color: var(--vp-c-brand-1); }
+.cdk-blog-card-summary {
+  font-size: 14px;
+  line-height: 24px;
+  color: var(--vp-c-text-2);
+}
+.cdk-blog-card-more {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--vp-c-brand-1);
+}

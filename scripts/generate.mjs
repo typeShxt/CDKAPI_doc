@@ -137,19 +137,20 @@ function withBlogMeta(p, t) {
 }
 
 function blogIndex(locale, posts, t) {
-  const list = posts.map((p) => `## [${p.title}](/${locale}/blog/${p.slug})\n\n*${p.date}*\n\n${p.summary}\n`).join('\n')
+  // The cards are rendered by the BlogList theme component from this frontmatter (server-side, so links stay in the HTML).
+  const cards = posts.map((p) => ({ title: p.title, slug: p.slug, date: p.date, summary: p.summary }))
   return `---
 title: ${JSON.stringify(t.title)}
 seoTitle: ${JSON.stringify(t.seoTitle)}
 summary: ${JSON.stringify(t.summary)}
 aside: false
+posts: ${JSON.stringify(cards)}
 ---
 
 # ${t.title}
 
 ${t.intro}
-
-${list}`
+`
 }
 
 const categories = JSON.parse(fs.readFileSync(path.join(contentDir, 'categories.json'), 'utf8'))

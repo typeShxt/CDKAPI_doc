@@ -1,6 +1,7 @@
 import DefaultTheme from 'vitepress/theme'
 import { h } from 'vue'
 import DocSearchButton from './components/DocSearchButton.vue'
+import BlogList from './components/BlogList.vue'
 import BlogCta from './components/BlogCta.vue'
 import './custom.css'
 
@@ -11,7 +12,7 @@ export default {
       // Search field sits at the top of the left sidebar, like the reference site.
       'sidebar-nav-before': () => h(DocSearchButton),
       // Sign-up prompt under blog articles; renders nothing on other pages.
-      'doc-after': () => h(BlogCta),
+      'doc-after': () => [h(BlogList), h(BlogCta)],
     })
   },
 }
