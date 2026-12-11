@@ -110,5 +110,33 @@
   "name": "FAQ",
   "icon": "message-circle-question-mark",
   "sort": 8
+ },
+ {
+  "locale": "zh",
+  "slug": "ai-api",
+  "name": "API 接口",
+  "icon": "code",
+  "sort": 5
+ },
+ {
+  "locale": "en",
+  "slug": "ai-api",
+  "name": "API Reference",
+  "icon": "code",
+  "sort": 5
+ },
+ {
+  "locale": "zh",
+  "slug": "sdk",
+  "name": "SDK 接入",
+  "icon": "package",
+  "sort": 5.5
+ },
+ {
+  "locale": "en",
+  "slug": "sdk",
+  "name": "SDKs",
+  "icon": "package",
+  "sort": 5.5
  }
 ]

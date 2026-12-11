@@ -239,3 +239,5 @@ Validate credential-bearing configuration locally, not through an online validat
 ## Having Issues?
 
 Check the [Claude Code FAQ](/en/faq/claude-code), or get help through [pre-sales and after-sales support](/en/faq/general#pre-sales-and-after-sales-support).
+
+Want to call Claude from your own code? See [Claude API](/en/ai-api/claude).

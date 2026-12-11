@@ -240,3 +240,5 @@ export ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ## 遇到问题？
 
 查看 [Claude Code 常见问题](/zh/faq/claude-code) 文档，或通过[售前与售后支持](/zh/faq/general#%E5%94%AE%E5%89%8D%E4%B8%8E%E5%94%AE%E5%90%8E%E6%94%AF%E6%8C%81)获取帮助。
+
+想在自己的代码里直接调用 Claude？见 [Claude 接口](/zh/ai-api/claude)。

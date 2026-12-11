@@ -84,3 +84,5 @@ Changing the hostname does not fix model permissions, balance or an invalid key.
 | 5xx | Save time and request identifier, check service status and use bounded retries or a ticket |
 
 Opening the API root in a browser is not a chat test. API requests usually need the correct method, authentication and body. A reachable root does not prove a model request works.
+
+Full request examples per format: [OpenAI-compatible API](/en/ai-api/openai), [Claude API](/en/ai-api/claude), [Gemini API](/en/ai-api/gemini).

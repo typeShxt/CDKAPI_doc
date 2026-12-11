@@ -85,3 +85,5 @@ CDKAPI 提供一条 API 线路，按客户端使用的协议配置 Base URL。
 | 5xx | 保存时间和请求标识，查看服务状态，稍后有限重试或提交工单 |
 
 浏览器直接打开 API 根地址没有聊天结果是正常的；接口通常需要正确方法、鉴权与请求体。根地址能打开也不能证明模型调用成功。
+
+各协议的完整请求示例见 [OpenAI 兼容接口](/zh/ai-api/openai)、[Claude 接口](/zh/ai-api/claude)、[Gemini 接口](/zh/ai-api/gemini)。

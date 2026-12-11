@@ -218,3 +218,5 @@ Validate credential-bearing configuration locally, not through an online validat
 ## Having Issues?
 
 Check the [FAQ](/en/faq/general), or get help through [pre-sales and after-sales support](/en/faq/general#pre-sales-and-after-sales-support).
+
+Want to call GPT from your own code? See [OpenAI-compatible API](/en/ai-api/openai) and [Python and Node.js examples](/en/sdk/python-node-curl).

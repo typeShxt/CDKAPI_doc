@@ -51,17 +51,33 @@
 
 Gemini 和 Claude 是唯二明显上涨的簇，Gemini 相关词 13 期内翻了约 3 倍，应优先补内容。
 
-## 4. 第二阶段候选（待确认）
+## 4. 第二阶段进度
 
-按优先级：
+### 第一批（已完成）
 
-1. **Gemini API 中转接入**：承接 gemini中转、gemini 中转站、gemini api 中转站（约 2,500），是趋势最好的簇。
-2. **Claude / GPT API 中转接入**：对应未构建的 `content/zh/ai-api/claude.md`、`openai.md`，承接 claude api 中转、gpt api中转站。
-3. **什么是 API 中转站**：承接 ai中转站是什么 497、中转站是什么意思 347、中转站是什么 326。纯解释型内容，不夸大，适合做入口页。
-4. **国产模型中转汇总**：把 DeepSeek、GLM、Kimi 合并到一页，承接国模中转站、deepseek 中转站、大模型中转站。
-5. **如何验证中转站返回的是真模型**：承接中转站检测网站 118、claude中转站检测 37。只写可复现的验证方法，不点名其他平台。
-6. **如何选择 API 中转站**：承接推荐、测评、排行类合计约 23,000。建议写成选型标准，不做“把 CDKAPI 排第一”的排行榜；这类页面容易被判低质，也有广告合规风险。
+启用了原本未构建的 `ai-api`、`sdk` 两个分类，把已有的简短接口说明扩充成完整教程，中英文共 10 页：
 
-不建议做的词：免费api中转站 601、便宜的中转站 15（与定价模式不符，写了会误导）、github中转站 249、ai视频中转站 34（业务不覆盖）、antigravity 中转站 16（量太小，现有 Antigravity 页面已覆盖）。
+| 页面 | 承接关键词 | 内容 |
+|---|---|---|
+| `/zh/ai-api/gemini` | gemini中转、gemini 中转站、gemini api 中转站 | 地址与认证、首个请求、模型查询、限制、报错排查 |
+| `/zh/ai-api/claude` | claude api 中转、claude 中转站 | 同上，Messages 格式 |
+| `/zh/ai-api/openai` | gpt api中转站、api中转、chatgpt中转 | 路由表、Chat Completions、Responses、流式、报错排查 |
+| `/zh/ai-api/models` | — | 三种格式的模型列表查询、模型名位置 |
+| `/zh/sdk/python-node-curl` | — | 环境变量、Python/Node.js 普通与流式示例、报错排查 |
 
-第 1–2 项取决于 `ai-api` 目录是否启用，需要你先定。
+依据：只使用项目内已有文档中的接口、请求头和限制（例如 `count_tokens`、`countTokens` 未开放）。`cdkapi.com` 从本机无法连通，接口未做在线实测。
+
+内链：Claude Code、Codex、Gemini CLI、线路说明四个教程页末尾已加指向对应接口页的链接。
+
+### 后续候选（待确认）
+
+1. **什么是 API 中转站**：承接 ai中转站是什么 497、中转站是什么意思 347、中转站是什么 326。纯解释型内容，适合做入口页。
+2. **国产模型中转汇总**：把 DeepSeek、GLM、Kimi 合并到一页，承接国模中转站、deepseek 中转站、大模型中转站。
+3. **如何验证中转站返回的是真模型**：承接中转站检测网站 118、claude中转站检测 37。只写可复现的验证方法，不点名其他平台。
+4. **如何选择 API 中转站**：承接推荐、测评、排行类合计约 23,000。建议写成选型标准，不做“把 CDKAPI 排第一”的排行榜。
+
+不建议做的词：免费api中转站 601、便宜的中转站 15（与定价模式不符）、github中转站 249、ai视频中转站 34（业务不覆盖）、antigravity 中转站 16（量太小）。
+
+### 未处理的旧目录
+
+`billing`、`data-api`、`quick-start`、`ai-tools`、`welcome` 仍未加入分类。它们的内容与现有页面重复或较旧（例如 `welcome/introduction` 与 `start/introduction` 同名），启用前需要逐个确认。
