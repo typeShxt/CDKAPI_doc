@@ -73,23 +73,23 @@
 .dark {
   color-scheme: dark;
 
-  --vp-c-bg: #111827;
-  --vp-c-bg-alt: #0f172a;
-  --vp-c-bg-soft: #1f2937;
-  --vp-c-bg-elv: #1f2937;
+  --vp-c-bg: #18181b;
+  --vp-c-bg-alt: #1c1c1f;
+  --vp-c-bg-soft: #202023;
+  --vp-c-bg-elv: #202023;
   --vp-sidebar-bg-color: #27272a;
   --vp-nav-bg-color: #27272a;
-  --vp-code-block-bg: #0b1220;
-  --vp-code-copy-code-bg: #1f2937;
-  --vp-code-copy-code-hover-bg: #334155;
+  --vp-code-block-bg: #111113;
+  --vp-code-copy-code-bg: #27272a;
+  --vp-code-copy-code-hover-bg: #3f3f46;
 
   --vp-c-text-1: #f1f5f9;
   --vp-c-text-2: #cbd5e1;
   --vp-c-text-3: #94a3b8;
 
-  --vp-c-divider: #1f2937;
-  --vp-c-border: #334155;
-  --vp-c-gutter: #1f2937;
+  --vp-c-divider: #27272a;
+  --vp-c-border: #3f3f46;
+  --vp-c-gutter: #27272a;
 
   --vp-c-brand-1: #60a5fa;
   --vp-c-brand-2: #3b82f6;
@@ -97,7 +97,7 @@
   --vp-c-brand-soft: rgba(37, 99, 235, 0.22);
 
   --vp-c-default-1: #f1f5f9;
-  --vp-c-default-soft: #1f2937;
+  --vp-c-default-soft: #27272a;
   --vp-c-tip-soft: rgba(37, 99, 235, 0.16);
 
   --cdk-hover-bg: rgba(96, 165, 250, 0.08);
@@ -105,8 +105,8 @@
   --cdk-selected-text: #60a5fa;
   --cdk-group-title: #94a3b8;
   --cdk-icon: #94a3b8;
-  --cdk-table-header: #1f2937;
-  --cdk-scrollbar: #334155;
+  --cdk-table-header: #202023;
+  --cdk-scrollbar: #3f3f46;
   --cdk-surface: #27272a;
   --cdk-panel-bg: #18181b;
   --cdk-panel-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
@@ -127,7 +127,7 @@
 }
 
 .VPNavBar .logo {
-  height: 22px;
+  height: 34px;
   margin-right: 10px;
 }
 
@@ -902,4 +902,10 @@ a.cdk-blog-card:hover {
   font-size: 14px;
   font-weight: 500;
   color: var(--vp-c-brand-1);
+}
+
+/* VitePress's aside curtain is filled with --vp-c-bg, which differs from the
+   content panel colour and showed up as a stray block at the bottom right. */
+.VPDoc .aside-curtain {
+  background: var(--cdk-panel-bg);
 }

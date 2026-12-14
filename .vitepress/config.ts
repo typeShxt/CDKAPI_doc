@@ -110,7 +110,7 @@ export default defineConfig({
   outDir,
   cacheDir,
   appearance: 'dark',
-  head: [['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }]],
+  head: [['link', { rel: 'icon', type: 'image/x-icon', href: '/cdkapi-favicon-v6.ico' }]],
   cleanUrls: true,
   lastUpdated: false,
   // Short brand suffix so titles stay inside the ~32 CJK character display budget.
@@ -251,7 +251,7 @@ export default defineConfig({
       title: settings.zh?.title ?? fallbackSettings.zh.title,
       description: settings.zh?.description ?? fallbackSettings.zh.description,
       themeConfig: {
-        logo: { src: '/logo.png', alt: 'CDKAPI' },
+        logo: { light: '/cdkapi-logo-v6.png', dark: '/cdkapi-logo-v6-dark.png', alt: 'CDKAPI' },
         logoLink: home('zh'),
         nav: navFor('zh'),
         sidebar: sidebarFor('zh'),
@@ -276,7 +276,7 @@ export default defineConfig({
       title: settings.en?.title ?? fallbackSettings.en.title,
       description: settings.en?.description ?? fallbackSettings.en.description,
       themeConfig: {
-        logo: { src: '/logo.png', alt: 'CDKAPI' },
+        logo: { light: '/cdkapi-logo-v6.png', dark: '/cdkapi-logo-v6-dark.png', alt: 'CDKAPI' },
         logoLink: home('en'),
         nav: navFor('en'),
         sidebar: sidebarFor('en'),
