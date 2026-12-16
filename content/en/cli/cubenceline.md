@@ -22,7 +22,7 @@ sort: 9
 ::: info
 ### Base URL and routes {.ignore-header}
 
-The examples use the API endpoint `https://cdkapi.com`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://www.cdkapi.com`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -45,7 +45,7 @@ Find or create the `~/.claude/settings.json` file and add the following configur
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
   },
   "statusLine": {
@@ -68,7 +68,7 @@ Find or create the `~/.claude/settings.json` file and add the following configur
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
   },
   "statusLine": {

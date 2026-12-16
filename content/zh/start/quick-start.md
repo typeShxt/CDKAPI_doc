@@ -7,12 +7,12 @@ sort: 2
 
 # CDKAPI 快速开始
 
-这份清单适合已经了解 API 的用户，目标是用最短路径拿到一把可用密钥并把客户端接上。
+适合已经了解 API 的用户：拿一把可用密钥，把客户端接上。
 
 ::: tip
 ### 第一次接触 AI 工具？ {.ignore-header}
 
-从[零基础入门](/zh/start/beginner)开始：先看懂 API、密钥和额度，再在网页里完成第一次对话，不需要安装任何软件。准备安装命令行工具时，可以先读[终端基础](/zh/start/terminal)。
+第一次接触 AI 工具？从[零基础入门](/zh/start/beginner)开始，不用安装任何软件。要用命令行工具，先读[终端基础](/zh/start/terminal)。
 :::
 
 ## 配置流程
@@ -37,19 +37,19 @@ sort: 2
 
 **完成标志**：创建后密钥出现在列表中，可以复制到客户端。完整步骤和更换密钥的方法见[API Key 管理](/zh/guides/api-keys)。
 
-![创建 API Key 页面](/img/guides/create-api-key.jpg)
+![创建 API Key 页面](/img/guides/create-api-key.png)
 
 *创建密钥时检查名称、限额和模型分组。*
 :::
 
 ::: step 配置客户端
-选择下面的一种，按对应教程安装并填入 Base URL 和刚创建的密钥；不必全部安装。各协议对应的接入地址见[线路说明](/zh/guides/endpoints)。
+下面选一种，按对应教程安装并填入 Base URL 和刚创建的密钥。各协议对应的接入地址见[线路说明](/zh/guides/endpoints)。
 
 - [Claude Code](/zh/cli/claude-code)：Anthropic 官方命令行工具
 - [Codex](/zh/cli/codex)：OpenAI 官方命令行工具
 - [Gemini CLI](/zh/cli/gemini-cli)：Google 官方命令行工具
 
-更多客户端和图像模型的接入方式，见左侧导航的「官方客户端」「客户端集成」分类。
+更多客户端和图像模型见左侧的「官方客户端」「客户端集成」。
 :::
 ::::
 
@@ -66,10 +66,3 @@ sort: 2
 - [售前 TG 群](https://t.me/+2NwwNIbNKUE2NjY5)：咨询接入方式、模型和价格。
 - [售后 TG 群入口](https://t.me/cdkapiwatchdogbot)：先在机器人中验证订单号，再按提示加入售后群。
 - [售后 QQ 群](https://qm.qq.com/q/LtqENEojCu)：获取售后与技术支持。
-
-## 接下来读什么
-
-- [线路说明](/zh/guides/endpoints)
-- [模型与分组](/zh/guides/models)
-- [定价说明](/zh/guides/pricing)
-- [用量查询与排错](/zh/guides/usage)

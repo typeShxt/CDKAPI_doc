@@ -32,13 +32,13 @@ This walkthrough uses **GPT models with Responses**. Open **Settings → Model s
 | --- | --- |
 | Provider name | `CDKAPI` |
 | API key | Your CDKAPI key; `sk-user-example` is only a placeholder |
-| OpenAI Responses endpoint | `https://cdkapi.com` |
+| OpenAI Responses endpoint | `https://www.cdkapi.com` |
 
 ![Adding the OpenAI Responses endpoint in Cherry Studio](/img/guides/cherry-responses.jpg)
 
 *Expand More settings, enter OpenAI Responses, check /v1/responses, then click Add.*
 
-Select **Responses** for GPT models. In this example, fill only **OpenAI Responses** and leave OpenAI and Anthropic blank. The preview should show `https://cdkapi.com/v1/responses`. Enable the saved provider.
+Select **Responses** for GPT models. In this example, fill only **OpenAI Responses** and leave OpenAI and Anthropic blank. The preview should show `https://www.cdkapi.com/v1/responses`. Enable the saved provider.
 
 Configure other models for their own protocol: Claude uses Anthropic Messages; use the ordinary OpenAI endpoint for models requiring Chat Completions.
 

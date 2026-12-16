@@ -3,6 +3,7 @@ import { h } from 'vue'
 import DocSearchButton from './components/DocSearchButton.vue'
 import BlogList from './components/BlogList.vue'
 import BlogCta from './components/BlogCta.vue'
+import { setupInlineCopy } from './inline-copy'
 import './custom.css'
 
 export default {
@@ -14,5 +15,8 @@ export default {
       // Sign-up prompt under blog articles; renders nothing on other pages.
       'doc-after': () => [h(BlogList), h(BlogCta)],
     })
+  },
+  enhanceApp({ router }: { router: any }) {
+    setupInlineCopy(router)
   },
 }

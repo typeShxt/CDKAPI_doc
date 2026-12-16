@@ -1,62 +1,56 @@
 ---
 title: "Invitations & Referrals"
-summary: "Share a referral link to earn rewards, read the reward records and frozen state, convert earnings to balance or withdraw, and why promo codes do not stack."
+summary: "Share a referral link to earn rewards, read the reward records, settlement ratio and frozen state, convert earnings to balance or withdraw, and why rewards do not stack with promo codes."
 icon: gift
 sort: 10
 ---
 
 # Invitations and rewards
 
-Open [Invitations](https://cdkapi.com/invite-rewards) and read the rules for your account. Inviter and invitee percentages can differ, and coupons, orders and program conditions can affect eligibility. Another account's rate is not necessarily yours.
-
-![Invitation program rules](/img/guides/invitation-rules.png)
-
-*Read your current account rules; rates and periods follow the current page.*
+Open the [Invitations page](https://cdkapi.com/invite-rewards) to see the rules for your account. Inviter and invitee percentages can differ, and coupons, orders and program conditions can affect eligibility. Do not assume another account's rate is yours.
 
 ## Share your link
 
-1. Wait for policy and invitation-code data to load.
-2. Use Copy Code or Copy Link. Share the complete link without rebuilding it or removing its code parameter.
+1. Wait for the page rules and invitation code to load.
+2. Use Copy code or Copy link. Share the complete link; do not rebuild it or remove the invitation-code parameter by hand.
 3. Ask the recipient to register through it and check the invitation code during registration.
-4. Inspect invitation records afterward. An account's enabled status does not establish payment or a reward.
+4. Return to invitation records to check the association. An account's enabled status does not mean the recipient has paid or that a reward has been generated.
 
-**Success check**: the copied link contains your code, and the relationship appears after qualifying registration. A click alone is not a completed invitation.
+**Success check**: the copied link contains your invitation code, and after the recipient completes a qualifying registration the association can be checked in invitation records. Clicking the link alone is not a completed invitation.
 
-## Understand rewards
+## Reward records
 
-Review the summary and expand records to inspect the order, reward role, historical percentage, original reward and refund adjustments. Use [Commission Records](https://cdkapi.com/invite-rewards) for the full history.
+View the reward summary on the Invitations page and open record details to verify the order, reward role, historical percentage, original reward and refund adjustments.
 
 | Information | Meaning |
 | --- | --- |
-| Frozen | Not yet available; inspect freeze and settlement times |
-| Thawed / settled | Reward settlement progressed; this is not confirmation of a cash payout |
-| Cancelled | Reward cancelled; inspect the explanation and refund adjustment |
-| Available amount | Amount eligible for conversion or withdrawal subject to current rules |
-| Processing amount | Withdrawals pending or processing; do not count them again as available |
+| Frozen | The reward has not reached the usable stage; check the freeze and settlement times in the record |
+| Unfrozen / settled | The reward has entered the corresponding settlement stage; this does not mean cash has been withdrawn |
+| Cancelled | This reward was cancelled; check the explanation and refund adjustment |
+| Available amount | Amount currently eligible for qualifying balance conversion or withdrawal |
+| Processing amount | Amount already in a pending or processing withdrawal; do not count it again as available |
 
-Refunds can change net rewards. Read refund adjustments and any debt notice rather than relying only on cumulative totals. Retry failed policy loads; missing data does not mean zero rewards or established eligibility.
+Order refunds may affect net rewards. If there is a refund adjustment or a debt notice, read the details first rather than relying only on the cumulative reward total. If the rules fail to load, retry; do not treat empty values as zero rewards or as established eligibility.
 
 ## Convert to account balance
 
-1. Check that conversion is available and read its current minimum and restrictions.
-2. Enter an amount and review the CNY amount, conversion rate and resulting account credit.
-3. Submit once, wait for confirmation and reconcile available rewards with Wallet balance.
+1. Read the current minimum and restrictions.
+2. Enter the amount to convert and check the CNY amount, conversion ratio and resulting credit in the preview.
+3. Confirm and submit once, then check available rewards and the wallet balance.
 
-Conversion funds platform usage and is separate from a cash withdrawal. Their minimum amounts may differ. Do not infer the conversion rate from recharge checkout amounts.
+Balance conversion is for platform spending and is different from a cash withdrawal.
 
 ## Request a withdrawal
 
-1. Open withdrawal and check its minimum, available amount and payment method.
-2. Enter the amount and recipient account; verify the recipient before submitting.
-3. After submission, follow withdrawal records. Do not submit again merely because payment is not immediate.
+1. Click withdraw and check the current minimum, withdrawable amount and payment method.
+2. Enter the amount and recipient account in the form; verify the account before submitting.
+3. After submission, check progress in withdrawal records. Do not apply again merely because payment is not immediate.
 
 | Withdrawal status | Next step |
 | --- | --- |
-| Pending / processing | Wait and follow record updates |
-| Review required | Follow instructions or ask support through a ticket |
-| Completed | Reconcile the actual receipt in the destination account |
-| Rejected | Read the reason and address it through the available workflow |
+| Pending / processing | Wait and check record updates |
+| Review required | Supply information as instructed, or ask support |
+| Completed | Verify the actual receipt in the destination account |
+| Rejected | Read the reason, fix the issue and follow the workflow the page allows |
 
-**Success check**: conversion is verified through Wallet balance; cash withdrawal through its record and actual receipt. These are different outcomes.
-
-Amounts, freeze periods, percentages and payment methods follow the current page. This guide promises no fixed income or payment deadline. Report discrepancies with record identifiers and times through [Tickets](/en/guides/support).
+If a record is inconsistent, provide the relevant identifiers and times and verify through [support](/en/guides/support).

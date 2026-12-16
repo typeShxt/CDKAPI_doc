@@ -22,7 +22,7 @@ sort: 2
 
 | 配置项 | 示例 |
 | --- | --- |
-| API 地址 | `https://cdkapi.com/v1` |
+| API 地址 | `https://www.cdkapi.com/v1` |
 | 接口格式 | **Responses（原生）** |
 | 模型 | `gpt-6.1-sol`，以当前分组可用 ID 为准 |
 | API Key | 自己的 Key，例如 `sk-user-example`（示例不可用） |
@@ -72,7 +72,7 @@ model = "gpt-6.1-sol"
 
 [model_providers.cdkapi]
 name = "CDKAPI"
-base_url = "https://cdkapi.com/v1"
+base_url = "https://www.cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = false
 experimental_bearer_token = "sk-user-example"

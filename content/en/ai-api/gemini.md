@@ -16,7 +16,7 @@ Just want Gemini in your terminal? See [Gemini CLI setup](/en/cli/gemini-cli) in
 
 | Item | Value |
 | --- | --- |
-| API root | `https://cdkapi.com` |
+| API root | `https://www.cdkapi.com` |
 | Route | `POST /v1beta/models/{model}:{action}` |
 | Common actions | `generateContent` (single response), `streamGenerateContent` (streaming) |
 | Auth | `x-goog-api-key: sk-YOUR_KEY` header, or the `key` query parameter |
@@ -30,7 +30,7 @@ Prefer the header. A key in the query string ends up in the full URL, where logs
 Replace `MODEL_NAME` with a Gemini model available to your group, and `sk-YOUR_KEY` with your key:
 
 ```bash
-curl "https://cdkapi.com/v1beta/models/MODEL_NAME:generateContent" \
+curl "https://www.cdkapi.com/v1beta/models/MODEL_NAME:generateContent" \
   -H "x-goog-api-key: sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"contents": [{"parts": [{"text": "Hello"}]}]}'
@@ -41,7 +41,7 @@ The model name goes in the URL path, not the body. This is the easiest place to 
 ## List available models
 
 ```bash
-curl "https://cdkapi.com/v1beta/models" -H "x-goog-api-key: sk-YOUR_KEY"
+curl "https://www.cdkapi.com/v1beta/models" -H "x-goog-api-key: sk-YOUR_KEY"
 ```
 
 Returns the Gemini-format model list. Which models you can call depends on the group bound to the key; see [Models](/en/ai-api/models) and [Models and groups](/en/guides/models).

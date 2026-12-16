@@ -33,7 +33,7 @@ Select **Claude Desktop → Add provider**, search for `CDKAPI`, and select the 
 
 *Check that the header says Claude Desktop, then select CDKAPI.*
 
-Enter your **API key** (`sk-user-example` is a non-working placeholder), set the endpoint to `https://cdkapi.com`, and select **Direct** access.
+Enter your **API key** (`sk-user-example` is a non-working placeholder), set the endpoint to `https://www.cdkapi.com`, and select **Direct** access.
 
 ## 3. Fetch models and save
 
@@ -67,7 +67,7 @@ Type `hi`, send it, and wait for a reply.
 
 ![Claude Desktop responds to hi using Fable 5](/img/guides/desktop-success.jpg)
 
-*A completed reply verifies a real model conversation. Choose a model available to your key group.*
+*A completed reply verifies a real model conversation.*
 
 ## 6. Check usage
 

@@ -29,7 +29,7 @@ Only CDKAPI **non-Max** share groups are supported.
 ::: info
 ### Base URL and routes {.ignore-header}
 
-The examples use the API endpoint `https://cdkapi.com`. OpenAI-compatible clients such as Codex require `/v1` after the selected endpoint; Claude Code and Gemini CLI use the root URL. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://www.cdkapi.com`. OpenAI-compatible clients such as Codex require `/v1` after the selected endpoint; Claude Code and Gemini CLI use the root URL. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -112,7 +112,7 @@ Skip the last wizard prompt. After it finishes you're back in the terminal with 
 
 Create a key on the [API Keys page](https://cdkapi.com/keys). Choose a **non-Max group** and copy the key for the next step.
 
-![Create a CDKAPI key](/img/guides/create-api-key.jpg)
+![Create a CDKAPI key](/img/guides/create-api-key.png)
 
 *Choose a non-Max group that supports your model.*
 
@@ -132,7 +132,7 @@ The examples use `claude-opus-5-5` and `gpt-6.1-sol`, checked against the [publi
     "mode": "merge",
     "providers": {
       "cdkapi": {
-        "baseUrl": "https://cdkapi.com",
+        "baseUrl": "https://www.cdkapi.com",
         "apiKey": "sk-user-replace-with-your-own-key",
         "api": "anthropic-messages",
         "models": [
@@ -156,7 +156,7 @@ The examples use `claude-opus-5-5` and `gpt-6.1-sol`, checked against the [publi
         ]
       },
       "cdkapi-codex": {
-        "baseUrl": "https://cdkapi.com/v1",
+        "baseUrl": "https://www.cdkapi.com/v1",
         "apiKey": "sk-user-replace-with-your-own-key",
         "api": "openai-responses",
         "models": [

@@ -14,7 +14,7 @@ For questions or help, choose a channel under [pre-sales and after-sales support
 ::: info
 ### Base URL and routes {.ignore-header}
 
-The examples use the API endpoint `https://cdkapi.com`. Codex requires `/v1` after the selected endpoint; Claude Code and Gemini CLI use the root URL. For clients that append paths automatically, such as Cherry Studio, follow their dedicated guide. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://www.cdkapi.com`. Codex requires `/v1` after the selected endpoint; Claude Code and Gemini CLI use the root URL. For clients that append paths automatically, such as Cherry Studio, follow their dedicated guide. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---

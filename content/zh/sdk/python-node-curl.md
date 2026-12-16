@@ -26,14 +26,14 @@ npm install openai        # Node.js
 不要把密钥直接写进代码或提交到仓库。OpenAI SDK 会自动读取下面两个环境变量：
 
 ```bash
-export OPENAI_BASE_URL="https://cdkapi.com/v1"
+export OPENAI_BASE_URL="https://www.cdkapi.com/v1"
 export OPENAI_API_KEY="sk-YOUR_KEY"
 ```
 
 Windows PowerShell：
 
 ```powershell
-$env:OPENAI_BASE_URL="https://cdkapi.com/v1"
+$env:OPENAI_BASE_URL="https://www.cdkapi.com/v1"
 $env:OPENAI_API_KEY="sk-YOUR_KEY"
 ```
 
@@ -44,7 +44,7 @@ $env:OPENAI_API_KEY="sk-YOUR_KEY"
 ```python
 from openai import OpenAI
 
-client = OpenAI(base_url="https://cdkapi.com/v1", api_key="sk-YOUR_KEY")
+client = OpenAI(base_url="https://www.cdkapi.com/v1", api_key="sk-YOUR_KEY")
 resp = client.chat.completions.create(
     model="MODEL_NAME",
     messages=[{"role": "user", "content": "你好"}],
@@ -70,7 +70,7 @@ for chunk in stream:
 ```javascript
 import OpenAI from "openai";
 
-const client = new OpenAI({ baseURL: "https://cdkapi.com/v1", apiKey: "sk-YOUR_KEY" });
+const client = new OpenAI({ baseURL: "https://www.cdkapi.com/v1", apiKey: "sk-YOUR_KEY" });
 const resp = await client.chat.completions.create({
   model: "MODEL_NAME",
   messages: [{ role: "user", content: "你好" }],

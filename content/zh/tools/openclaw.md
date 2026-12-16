@@ -29,7 +29,7 @@ sort: 4
 ::: info
 ### Base URL 与线路 {.ignore-header}
 
-本文统一使用 API 地址 `https://cdkapi.com`。OpenAI 兼容客户端（如 Codex）的 Base URL 需要在所选端点后加 `/v1`；Claude Code、Gemini CLI 使用根地址。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
+本文统一使用 API 地址 `https://www.cdkapi.com`。OpenAI 兼容客户端（如 Codex）的 Base URL 需要在所选端点后加 `/v1`；Claude Code、Gemini CLI 使用根地址。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
 
 ---
@@ -112,7 +112,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 
 在 [API Key 页](https://cdkapi.com/keys)创建 Key，选择 **非 Max 分组**，复制密钥用于下一步。
 
-![创建 CDKAPI 密钥](/img/guides/create-api-key.jpg)
+![创建 CDKAPI 密钥](/img/guides/create-api-key.png)
 
 *选择非 Max 分组，并确认支持要使用的模型。*
 
@@ -132,7 +132,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
     "mode": "merge",
     "providers": {
       "cdkapi": {
-        "baseUrl": "https://cdkapi.com",
+        "baseUrl": "https://www.cdkapi.com",
         "apiKey": "sk-user-替换成你自己的-key",
         "api": "anthropic-messages",
         "models": [
@@ -156,7 +156,7 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
         ]
       },
       "cdkapi-codex": {
-        "baseUrl": "https://cdkapi.com/v1",
+        "baseUrl": "https://www.cdkapi.com/v1",
         "apiKey": "sk-user-替换成你自己的-key",
         "api": "openai-responses",
         "models": [

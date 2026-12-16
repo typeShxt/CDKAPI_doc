@@ -72,13 +72,13 @@ OpenCode 请直接看 [OpenCode + CC Switch 图文教程](/zh/tools/opencode)。
 
 ## 3. 设置默认模型
 
-核对请求地址为 `https://cdkapi.com/v1`，在 **默认模型** 填入当前密钥分组支持的完整模型 ID，见[模型广场](https://cdkapi.com/pricing)。
+核对请求地址为 `https://www.cdkapi.com/v1`，在 **默认模型** 填入当前密钥分组支持的完整模型 ID，见[模型广场](https://cdkapi.com/pricing)。
 
 ![CC Switch 编辑页面中的默认模型](/img/guides/cc-switch-model.jpg)
 
 *选择自己分组可用的模型，无需照抄截图中的名称。*
 
-Claude Code 和 Gemini 的导入地址为 `https://cdkapi.com`，不带 `/v1`。换线路见[线路说明](/zh/guides/endpoints)。
+Claude Code 和 Gemini 的导入地址为 `https://www.cdkapi.com`，不带 `/v1`。换线路见[线路说明](/zh/guides/endpoints)。
 
 ## 4. 确认协议并保存
 

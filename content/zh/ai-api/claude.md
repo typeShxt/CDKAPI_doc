@@ -16,7 +16,7 @@ CDKAPI 提供 Anthropic Messages 格式的接口，请求体与 Anthropic 官方
 
 | 项目 | 值 |
 | --- | --- |
-| API 根地址 | `https://cdkapi.com` |
+| API 根地址 | `https://www.cdkapi.com` |
 | 路由 | `POST /v1/messages` |
 | 认证 | 请求头 `x-api-key: sk-YOUR_KEY`，同时带上 `anthropic-version`；也可以用 `Authorization: Bearer sk-YOUR_KEY` |
 
@@ -27,7 +27,7 @@ CDKAPI 提供 Anthropic Messages 格式的接口，请求体与 Anthropic 官方
 把 `MODEL_NAME` 换成你的分组下可用的模型名，`sk-YOUR_KEY` 换成自己的密钥：
 
 ```bash
-curl https://cdkapi.com/v1/messages \
+curl https://www.cdkapi.com/v1/messages \
   -H "x-api-key: sk-YOUR_KEY" \
   -H "anthropic-version: 2023-06-01" \
   -H "Content-Type: application/json" \
@@ -45,7 +45,7 @@ Messages 格式要求填写 `max_tokens`，这一点和 OpenAI 的 Chat Completi
 请求头同时带有 `x-api-key` 和 `anthropic-version` 时，`GET /v1/models` 返回 Claude 格式的模型列表：
 
 ```bash
-curl https://cdkapi.com/v1/models \
+curl https://www.cdkapi.com/v1/models \
   -H "x-api-key: sk-YOUR_KEY" \
   -H "anthropic-version: 2023-06-01"
 ```
@@ -62,7 +62,7 @@ curl https://cdkapi.com/v1/models \
 | 表现 | 优先检查 |
 | --- | --- |
 | 401 / 鉴权失败 | 密钥是否完整复制、是否已停用；请求头是否为 `x-api-key` 或 `Authorization: Bearer` |
-| 404 / 路径重复 | 完整地址应为 `https://cdkapi.com/v1/messages`。客户端只要根地址时，不要再手动加 `/v1` |
+| 404 / 路径重复 | 完整地址应为 `https://www.cdkapi.com/v1/messages`。客户端只要根地址时，不要再手动加 `/v1` |
 | 模型不可用 | 模型名是否与模型列表一致；该模型是否在密钥绑定的分组内 |
 | 连接超时 | 本机网络与代理规则，详见[线路说明](/zh/guides/endpoints) |
 

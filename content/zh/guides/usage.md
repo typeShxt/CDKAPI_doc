@@ -11,24 +11,18 @@ sort: 8
 
 ## 找到一次调用
 
-1. 在使用分析选择覆盖调用时间的日期范围，打开日志页签。
-2. 在 API Key 筛选中选择对应密钥；不确定时先选全部密钥。
-3. 调整每页条数并翻页，查找目标时间与模型的记录。密钥卡片上的查看日志入口也可帮助定位。
+1. 在使用分析选择覆盖调用时间的日期范围。
+2. 在 API Key 筛选中选择对应密钥。
+3. 调整每页条数并翻页，查找目标时间与模型的记录。
 4. 核对模型、时间、状态、token 用量和费用，查看页面提供的费用与用量明细。
 
 ![使用分析的日期、日志页签、密钥筛选和表头](/img/guides/usage-filters.jpg)
 
-*图 1：右上角选日期，日志页签中选密钥和每页条数；真实调用记录已裁去。*
-
-**完成标志**：找到对应调用记录并核对模型和费用。查不到记录时先扩大日期范围、取消密钥筛选并刷新；不要直接认定请求免费或未发出。
+**完成标志**：找到对应调用记录并核对模型和费用。查不到记录时先扩大日期范围、取消密钥筛选并刷新。
 
 ### 调整日期并看懂表格
 
 点击右上角的日期按钮，分别选择「开始日期」和「结束日期」，让范围覆盖请求发生时间。查不到时先扩大范围，再确认密钥筛选。
-
-![开始日期与结束日期选择面板](/img/guides/usage-dates.png)
-
-*图 2：起止日期分别选择；截图日期仅作演示，请使用实际调用日期。*
 
 | 列名 | 用来核对什么 |
 | --- | --- |
@@ -44,7 +38,7 @@ sort: 8
 使用现有 API Key 发送 `GET` 请求，将示例 `sk-user-example` 替换为自己的完整密钥。`Authorization` 可以直接填写 Key，也支持 `Bearer sk-user-example`。
 
 ```bash
-curl "https://cdkapi.com/api/v1/user/subscription-info" \
+curl "https://www.cdkapi.com/api/v1/user/subscription-info" \
   -H "Authorization: sk-user-example" \
   -H "Accept: application/json"
 ```
@@ -66,7 +60,7 @@ curl "https://cdkapi.com/api/v1/user/subscription-info" \
 ```
 ({
   request: {
-    url: "https://cdkapi.com/api/v1/user/subscription-info",
+    url: "https://www.cdkapi.com/api/v1/user/subscription-info",
     method: "GET",
     headers: {
       Accept: "application/json",
@@ -103,8 +97,8 @@ curl "https://cdkapi.com/api/v1/user/subscription-info" \
 
 | 现象 | 先检查 | 下一步 |
 | --- | --- | --- |
-| 402 / 账户余额不足 | [钱包](/zh/guides/wallet)余额是否仍在 $1 以上 | 调用的准入门槛是 $1，低于这个数就会被拒绝；充值补足见[充值与额度](/zh/guides/wallet)。 |
-| 402 / 账户欠费已超出上限 | 余额是否已是负数 | 欠费超过 $2 后会全部拒绝；充值后欠费先被冲抵。 |
+| 402 / 账户余额不足 | [钱包](/zh/guides/wallet)的可用余额 | 充值补足后重试，见[充值与额度](/zh/guides/wallet)。 |
+| 402 / 账户欠费已超出上限 | 余额是否已是负数 | 充值后欠费先被冲抵，余额转正再重试。 |
 | 密钥额度不足 | [密钥](/zh/guides/api-keys)的已用额度与上限 | 按需调整上限，同时保留足够账户余额。 |
 | 401 / Invalid API Key | 是否复制完整、是否多了空格、是否停用或已删除 | 更新客户端凭证，再发一条短请求验证。 |
 | 模型不存在或协议不支持 | 模型标识、密钥分组、客户端协议 | 按[模型与分组](/zh/guides/models)重新匹配。 |
@@ -114,9 +108,9 @@ curl "https://cdkapi.com/api/v1/user/subscription-info" \
 
 错误原因以返回的具体信息为准；同一个状态码可能有不同原因。
 
-## 如何提交有效工单
+## 联系客服前先准备这些
 
-打开工单，提供：
+带上这些信息：
 
 - 问题发生时间与时区、使用的客户端及版本。
 - 模型名称、分组名称、脱敏密钥标识或密钥名称。
@@ -129,4 +123,4 @@ curl "https://cdkapi.com/api/v1/user/subscription-info" \
 
 修正配置后只发一条短请求，确认正常回复和日志记录，再恢复日常使用。工具专属问题继续查看[常见问题](/zh/faq/general)。
 
-- [工单与服务状态](/zh/guides/support)
+- [联系客服与服务状态](/zh/guides/support)

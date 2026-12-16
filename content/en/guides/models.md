@@ -25,7 +25,7 @@ sort: 5
 4. Review units, input/output and cache pricing, and any applicable group multipliers or time rules.
 5. Note the model and group, then [create or edit a key](/en/guides/api-keys) for that group.
 
-![Model search, provider and group filters, and model cards](/img/guides/models-search.jpg)
+![Model search, provider and group filters, and model cards](/img/guides/models-search.png)
 
 *Figure 1: Search first, then filter by provider or group.*
 
@@ -38,10 +38,6 @@ sort: 5
 Similar model names do not imply identical protocols. Groups may list formats such as Messages, Responses or Chat Completions; follow the current group information and client guide. “OpenAI support” alone does not establish compatibility with every client.
 
 Check the API address in [API Info on the dashboard overview](https://cdkapi.com/dashboard/overview) or the [endpoint guide](/en/guides/endpoints), then follow the client guide for the required path. Website URLs, model identifiers and API addresses are separate settings.
-
-![Model detail showing protocol, base pricing and group pricing](/img/guides/kimi-model-detail.png)
-
-*Figure 2: Details separate base and group prices. Check protocol, billing unit and multiplier.*
 
 ## Read pricing units
 

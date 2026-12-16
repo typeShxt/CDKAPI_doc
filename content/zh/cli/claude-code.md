@@ -57,7 +57,7 @@ pnpm add -g @anthropic-ai/claude-code
 
 ### 2. 切换到 CDKAPI
 
-在 CC Switch 左侧选择 **Claude Code**，编辑供应商，将请求地址设为 `https://cdkapi.com`，核对密钥与模型后保存，再点击 CDKAPI 卡片的 **切换**，直到显示 **使用中**。
+在 CC Switch 左侧选择 **Claude Code**，编辑供应商，将请求地址设为 `https://www.cdkapi.com`，核对密钥与模型后保存，再点击 CDKAPI 卡片的 **切换**，直到显示 **使用中**。
 
 ![CC Switch 中填写 Claude 接口地址](/img/guides/cc-switch-claude-endpoint.jpg)
 
@@ -108,7 +108,7 @@ claude
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "your-api-key-here",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   }
 }
@@ -150,7 +150,7 @@ claude
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "your-api-key-here",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   }
 }
@@ -185,12 +185,12 @@ claude
 :::
 
 ```powershell
-$env:ANTHROPIC_BASE_URL="https://cdkapi.com"
+$env:ANTHROPIC_BASE_URL="https://www.cdkapi.com"
 $env:ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
 
 ```bash
-set ANTHROPIC_BASE_URL=https://cdkapi.com
+set ANTHROPIC_BASE_URL=https://www.cdkapi.com
 set ANTHROPIC_AUTH_TOKEN=your-api-key-here
 ```
 ::::
@@ -201,7 +201,7 @@ set ANTHROPIC_AUTH_TOKEN=your-api-key-here
 :::
 
 ```bash
-export ANTHROPIC_BASE_URL="https://cdkapi.com"
+export ANTHROPIC_BASE_URL="https://www.cdkapi.com"
 export ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
 ::::

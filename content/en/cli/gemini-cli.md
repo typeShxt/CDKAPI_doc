@@ -1,5 +1,6 @@
 ---
 title: "Gemini CLI Setup"
+seoTitle: "Gemini CLI Setup: Connect to the Gemini API Gateway | CDKAPI"
 summary: "Install Gemini CLI on Windows, macOS or Linux and point it at CDKAPI: import a profile with CC Switch or write the config by hand, then verify a request."
 icon: brands/gemini-color.svg
 sort: 7
@@ -52,7 +53,7 @@ Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](h
 
 Select **Gemini CLI** in CC Switch. Check the imported endpoint, key and model, then switch to the CDKAPI provider until it shows **In use**.
 
-Use `https://cdkapi.com` without `/v1`, and a Gemini model ID supported by your key group.
+Use `https://www.cdkapi.com` without `/v1`, and a Gemini model ID supported by your key group.
 
 ### 3. Start the client
 
@@ -84,7 +85,7 @@ Create `~/.gemini/.env` file:
 **.env**
 
 ```ini
-GOOGLE_GEMINI_BASE_URL=https://cdkapi.com
+GOOGLE_GEMINI_BASE_URL=https://www.cdkapi.com
 GEMINI_API_KEY=your-api-key-here
 GEMINI_MODEL=gemini-4-argon
 ```
@@ -135,7 +136,7 @@ Create `.env` file in the `%USERPROFILE%\.gemini\` directory:
 **.env**
 
 ```ini
-GOOGLE_GEMINI_BASE_URL=https://cdkapi.com
+GOOGLE_GEMINI_BASE_URL=https://www.cdkapi.com
 GEMINI_API_KEY=your-api-key-here
 GEMINI_MODEL=gemini-4-argon
 ```

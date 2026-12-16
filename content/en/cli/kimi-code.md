@@ -51,11 +51,7 @@ Next, configure your CDKAPI model and key before starting Kimi Code.
 
 ## 2. Prepare a model and key
 
-Create a [CDKAPI API key](/en/guides/api-keys). Search for `kimi-k3.1-pro` in the [Model Plaza](https://cdkapi.com/pricing). The example group currently supports **Messages**, so use **Anthropic Messages** below.
-
-![Kimi model group showing Messages support](/img/guides/kimi-model-detail.png)
-
-*Choose the protocol supported by the group. Current prices and permissions may change.*
+Create a [CDKAPI API key](/en/guides/api-keys). Search for `kimi-k3.1-pro` in the [Model Plaza](https://cdkapi.com/pricing). The example group currently supports **Messages**, so use **Anthropic Messages** below. Check the card's group info for the protocols it actually supports.
 
 ## 3. Configure the model
 
@@ -65,7 +61,7 @@ Open **CC Switch → Kimi Code → Add provider**, search for **CDKAPI**, and en
 
 | Setting | Value |
 | --- | --- |
-| API URL | `https://cdkapi.com` |
+| API URL | `https://www.cdkapi.com` |
 | API format | **Anthropic Messages** |
 | Model ID | `kimi-k3.1-pro` |
 
@@ -88,7 +84,7 @@ default_model = "cdkapi/kimi-k3.1-pro"
 
 [providers.cdkapi]
 type = "anthropic"
-base_url = "https://cdkapi.com"
+base_url = "https://www.cdkapi.com"
 api_key = "sk-user-example"
 
 [models."cdkapi/kimi-k3.1-pro"]

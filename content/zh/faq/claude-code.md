@@ -15,7 +15,7 @@ sort: 1
 ::: info
 ### Base URL 与线路 {.ignore-header}
 
-本文统一使用 API 地址 `https://cdkapi.com`。切换线路时保留具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
+本文统一使用 API 地址 `https://www.cdkapi.com`。切换线路时保留具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
 
 ---
@@ -63,7 +63,7 @@ sort: 1
 ::: details 提示 API Key 无效怎么办？
 1. 确认 API Key 已正确复制，没有多余的空格
 2. 确认 API Key 未过期，在 CDKAPI 控制台检查密钥状态
-3. 确认 `ANTHROPIC_BASE_URL` 与所选线路的根地址一致，例如大陆线路 `https://cdkapi.com`
+3. 确认 `ANTHROPIC_BASE_URL` 与所选线路的根地址一致，例如大陆线路 `https://www.cdkapi.com`
 :::
 
 ---
@@ -72,7 +72,7 @@ sort: 1
 
 ::: details 连接超时或网络错误怎么办？
 1. 检查网络连接是否正常
-2. 确认 `ANTHROPIC_BASE_URL` 与所选线路的根地址一致，例如大陆线路 `https://cdkapi.com`
+2. 确认 `ANTHROPIC_BASE_URL` 与所选线路的根地址一致，例如大陆线路 `https://www.cdkapi.com`
 3. 如果使用代理，确保代理配置正确
 4. 尝试关闭 VPN 或代理后重试
 :::

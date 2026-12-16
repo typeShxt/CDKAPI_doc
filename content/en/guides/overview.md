@@ -1,49 +1,52 @@
 ---
 title: "Overview"
-summary: "The whole CDKAPI dashboard: sign-up, wallet credit, API keys and groups, model and endpoint choice, usage lookups, invoices and tickets."
+summary: "A complete tour of the CDKAPI console: registration, wallet and credit, API keys and groups, model and endpoint choice, usage lookups, refunds and support."
 icon: book-open
 sort: 0
 ---
 
 # Website Guides
 
-Everything the CDKAPI dashboard does. Read it in this order and you have the whole path a new account takes: sign up, make a call, then check the bill.
+How the console works, ordered the way a new account goes from sign-up to calling models and checking the bill.
 
-## Get the account working
+## Get your account working first
 
-- [Account registration and login](/en/guides/account)：Register, sign in, recover your password, and troubleshoot verification or third-party authorization.
-- [Wallet and balance](/en/guides/wallet)：Check your balance, recharge or redeem credit, find transactions, and resolve missing credit.
-- [Pricing](/en/guides/pricing)：Pay-as-you-go rates, billing units and group multipliers, so you can work out what a call costs.
-- [API key management](/en/guides/api-keys)：Create and copy keys, choose groups and quota limits, disable keys, and replace exposed credentials.
+::: cards
+- [Registration and login](/en/guides/account)：Register with email or a third-party account, sign in and recover passwords; handles verification and authorization issues.
+- [Wallet and balance](/en/guides/wallet)：Check balance, recharge and redemption records, tell account credit from key limits, and resolve missing credit.
+- [Pricing](/en/guides/pricing)：Pay-as-you-go rates, billing units and group multipliers, so you can work out what one call costs.
+- [API key management](/en/guides/api-keys)：Create and copy keys, set groups and quotas, enable or disable keys, and replace exposed credentials.
+:::
 
-## Pick a model and an endpoint
+## Pick a model and configure an endpoint
 
-- [Models and groups](/en/guides/models)：Choose models and groups, check protocols and client restrictions, and understand pricing units and status.
-- [Endpoints](/en/guides/endpoints)：Which Base URL each of the three protocols takes, and what a wrong address looks like.
+::: cards
+- [Models and groups](/en/guides/models)：Choose models and groups in Model Plaza; check protocols, usage limits, price units and status.
+- [Endpoints](/en/guides/endpoints)：Which Base URL each of the three protocols takes, and typical errors when an address is wrong.
+:::
 
-## Billing and support
+## Billing, reconciliation and after-sales
 
-- [Usage and troubleshooting](/en/guides/usage)：Find request logs and actual costs, and diagnose balance, key, protocol and service errors.
-- [Invoices and refunds](/en/guides/invoices-refunds)：Request an invoice, understand the service fee, and see what refunds cover and how long they take.
-- [Invitations and rewards](/en/guides/invitations)：Invite links, reward rates and withdrawals, including why they cannot stack with a promo code.
-- [Tickets and service status](/en/guides/support)：Check the status page first, then what a useful ticket needs to contain.
+::: cards
+- [Usage and troubleshooting](/en/guides/usage)：Find request logs and actual costs, and diagnose failed requests by balance, key, protocol and service status.
+- [Refunds](/en/guides/invoices-refunds)：Check orders and missing credit, plus what refunds cover and when funds arrive.
+- [Invitations and rewards](/en/guides/invitations)：Invite links, reward rates and withdrawal rules, and why rewards cannot stack with promo codes.
+- [Support and service status](/en/guides/support)：Check the status page first, and what to prepare before contacting support.
+:::
 
-## Client integrations
+## Third-party client integrations
 
-To point an existing client at CDKAPI, go straight to its setup page:
-
-- [Magpie](/en/tools/magpie) — manage providers and select models for coding tools
-- [Cherry Studio](/en/tools/cherry-studio) — desktop GUI client, chat and image generation
+- [Magpie](/en/tools/magpie) — manage providers and switch models for coding tools
+- [Cherry Studio](/en/tools/cherry-studio) — desktop GUI client with chat and image generation
 - [OpenCode CLI](/en/tools/opencode) — open-source terminal coding tool
-- [DeepSeek Harness · Codex](/en/tools/deepseek-harness) — per-project tasks with visible execution traces
-- [OpenClaw](/en/tools/openclaw) — long-running agent that reads files and runs commands
+- [DeepSeek Harness · Codex](/en/tools/deepseek-harness) — connect Codex models through the Responses API
+- [OpenClaw](/en/tools/openclaw) — long-running Agent that reads/writes files and runs commands
+- [DeepSeek · Claude Code](/en/cli/deepseek-claude-code) — use DeepSeek in Claude Code through the Messages API
+- [Kimi · Kimi Code](/en/cli/kimi-code) — use CDKAPI Kimi models in Kimi Code
+- [GLM · Claude Code](/en/cli/glm-claude-code) — use GLM in Claude Code through the Messages API
 
-For command-line tools, official desktop clients, image models and structured decisions, see Supported Tools on the [introduction page](/en/start/introduction) or the matching section in the sidebar.
+For command-line tools, official desktop clients, image models and structured decisions, see "Supported Tools" on [Platform Overview](/en/start/introduction) or the left sidebar.
 
 ## Having issues?
 
-Start with the [FAQ](/en/faq/general), which groups error messages by client. If nothing there fits, open a [ticket](/en/guides/support).
-
-- [DeepSeek · Claude Code](/en/cli/deepseek-claude-code)：Use DeepSeek in Claude Code through the Messages API.
-- [Kimi · Kimi Code](/en/cli/kimi-code)：Use CDKAPI Kimi models in Kimi Code.
-- [GLM · Claude Code](/en/cli/glm-claude-code)：Use GLM in Claude Code through the Messages API.
+Start with the [FAQ](/en/faq/general), which collects error references by client; if that does not solve it, [contact support](/en/guides/support).

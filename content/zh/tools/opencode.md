@@ -54,7 +54,7 @@ macOS 可在 Finder 按 `Command + Shift + G`，输入 `~/.config/opencode` 打�
       "name": "CDKAPI",
       "package": "@opencode/ai/providers/openai-compatible/responses",
       "settings": {
-        "baseURL": "https://cdkapi.com/v1",
+        "baseURL": "https://www.cdkapi.com/v1",
         "apiKey": "sk-user-example"
       },
       "models": {
@@ -89,7 +89,7 @@ macOS 可在 Finder 按 `Command + Shift + G`，输入 `~/.config/opencode` 打�
   "name": "CDKAPI",
   "package": "@opencode/ai/providers/openai-compatible/responses",
   "settings": {
-    "baseURL": "https://cdkapi.com/v1",
+    "baseURL": "https://www.cdkapi.com/v1",
     "apiKey": "sk-user-example"
   },
   "models": {

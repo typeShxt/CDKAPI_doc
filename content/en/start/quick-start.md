@@ -7,12 +7,12 @@ sort: 2
 
 # CDKAPI quick start
 
-This checklist is for readers who already know what an API is. The goal is the shortest path to a working key and a connected client.
+This checklist is for readers who already know what an API is: get a working key and connect your client.
 
 ::: tip
 ### New to AI tools? {.ignore-header}
 
-Start with the [beginner guide](/en/start/beginner): understand APIs, keys and credits, then have your first chat in the browser without installing anything. Read [terminal basics](/en/start/terminal) before installing a command-line tool for the first time.
+New to AI tools? Start with the [beginner guide](/en/start/beginner) — no software installation needed. To use a command-line tool, read [terminal basics](/en/start/terminal) first.
 :::
 
 ## Setup Process
@@ -37,19 +37,19 @@ Each key binds to one group, and the group determines the available models and t
 
 **Success check:** the new key appears in the list and can be copied into your client. See [API key management](/en/guides/api-keys) for full instructions and replacement steps.
 
-![Creating an API key](/img/guides/create-api-key.jpg)
+![Creating an API key](/img/guides/create-api-key.png)
 
 *Check the name, limit and model group when creating a key.*
 :::
 
 ::: step Configure a client
-Choose one of the tutorials below, install the tool and enter the base URL and the key you just created; you do not need all of them. The base URL for each protocol is listed in [Endpoints](/en/guides/endpoints).
+Choose one tutorial below, install the tool and enter the base URL and the key you just created. The base URL for each protocol is listed in [Endpoints](/en/guides/endpoints).
 
 - [Claude Code](/en/cli/claude-code)：Anthropic's official command-line tool
 - [Codex](/en/cli/codex)：OpenAI's official command-line tool
 - [Gemini CLI](/en/cli/gemini-cli)：Google's official command-line tool
 
-For other clients and image models, see the Official Clients and Client Integrations sections in the sidebar.
+For other clients and image models, see Official Clients and Client Integrations in the left sidebar.
 :::
 ::::
 

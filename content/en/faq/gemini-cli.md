@@ -15,7 +15,7 @@ For help, choose a channel under [pre-sales and after-sales support](/en/faq/gen
 ::: info
 ### Base URL and routes {.ignore-header}
 
-The examples use the API endpoint `https://cdkapi.com`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://www.cdkapi.com`. Keep any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -68,6 +68,6 @@ Gemini models typically don't have built-in internet capabilities. If you need i
 
 ::: details What to do about connection timeout?
 1. Check if network connection is normal
-2. Confirm `GOOGLE_GEMINI_BASE_URL` matches the root URL of your selected route, such as `https://cdkapi.com` for Mainland China
+2. Confirm `GOOGLE_GEMINI_BASE_URL` matches the root URL of your selected route, such as `https://www.cdkapi.com` for Mainland China
 3. If using a proxy, ensure proxy configuration is correct
 :::

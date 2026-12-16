@@ -54,7 +54,7 @@ On macOS, press `Command + Shift + G` in Finder and enter `~/.config/opencode`.
       "name": "CDKAPI",
       "package": "@opencode/ai/providers/openai-compatible/responses",
       "settings": {
-        "baseURL": "https://cdkapi.com/v1",
+        "baseURL": "https://www.cdkapi.com/v1",
         "apiKey": "sk-user-example"
       },
       "models": {
@@ -89,7 +89,7 @@ Install a [current CC Switch release](https://github.com/farion1231/cc-switch) w
   "name": "CDKAPI",
   "package": "@opencode/ai/providers/openai-compatible/responses",
   "settings": {
-    "baseURL": "https://cdkapi.com/v1",
+    "baseURL": "https://www.cdkapi.com/v1",
     "apiKey": "sk-user-example"
   },
   "models": {

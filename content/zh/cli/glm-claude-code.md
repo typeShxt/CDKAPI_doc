@@ -17,11 +17,7 @@ sort: 4
 
 ## 1. 选择支持 Messages 的分组
 
-准备 [CDKAPI API Key](/zh/guides/api-keys)，在模型广场搜索 `glm-5.3`，选择支持 **Messages** 的分组。当前 `glm-off(base0.5x)` 支持 Messages；另一个带 `response` 的分组不能直接套用本教程。
-
-![GLM 模型不同分组支持的接口，Messages 与 Responses 分开展示](/img/guides/glm-messages-groups.png)
-
-*Claude Code 需要 Messages，不能只看模型名称。分组以当前页面为准。*
+准备 [CDKAPI API Key](/zh/guides/api-keys)，在模型广场搜索 `glm-5.3`，选择支持 **Messages** 的分组。当前 `glm-off(base0.5x)` 支持 Messages；另一个带 `response` 的分组不能直接套用本教程。Claude Code 需要 Messages，不能只看模型名称。
 
 ## 2. 配置模型（二选一）
 
@@ -31,7 +27,7 @@ sort: 4
 
 ![CC Switch 中添加 CDKAPI GLM，填写密钥与 API 地址](/img/guides/glm-ccs-endpoint.jpg)
 
-*API 地址填写 https://cdkapi.com，不加 /v1。*
+*API 地址填写 https://www.cdkapi.com，不加 /v1。*
 
 展开高级设置，按下表核对。点击 **获取模型列表**选择 `glm-5.3`；若需手动填写，以模型广场中的完整 ID 为准。
 
@@ -56,7 +52,7 @@ sort: 4
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "ANTHROPIC_MODEL": "glm-5.3",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-5.3",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-5.3",

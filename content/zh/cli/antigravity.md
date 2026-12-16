@@ -55,7 +55,7 @@ agy --version
 | 配置项 | 填写内容 |
 | --- | --- |
 | 名称 | `CDKAPI` |
-| API 地址 | `https://cdkapi.com` |
+| API 地址 | `https://www.cdkapi.com` |
 | API Key | 你的 CDKAPI Key，例如 `sk-user-替换为你的密钥` |
 | 协议 | **Gemini 原生（genai）** |
 
@@ -107,7 +107,7 @@ macOS / Linux：`~/.gemini/config/config.json`
 {
   "gateway": {
     "enabled": true,
-    "url": "https://cdkapi.com",
+    "url": "https://www.cdkapi.com",
     "wireProtocol": "genai",
     "apiKey": "sk-user-替换为你的密钥",
     "customHeaders": {
@@ -128,7 +128,7 @@ macOS / Linux：`~/.gemini/config/config.json`
 }
 ```
 
-- **地址**：填 `https://cdkapi.com` 根地址，不加 `/v1` 或 `/v1beta`。Cloudflare 企业版线路可用 `https://cdkapi.com`。
+- **地址**：填 `https://www.cdkapi.com` 根地址，不加 `/v1` 或 `/v1beta`。Cloudflare 企业版线路可用 `https://www.cdkapi.com`。
 - **协议**：Gemini 原生格式使用 `genai`，`enabled` 保持 `true`。
 - **模型**：本例为 `gemini-4-carbon`；更换时同时调整 `defaultModelId` 和 `list` 中的 `modelId`，上下文与输出上限按模型信息填写。
 

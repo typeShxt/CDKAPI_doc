@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT Desktop Setup"
+seoTitle: "ChatGPT Desktop: Connect to ChatGPT API | CDKAPI"
 summary: "Configure CDKAPI Responses models for ChatGPT Desktop versions using Codex configuration, through CC Switch or config.toml."
 icon: brands/chatgpt-desktop.png
 sort: 2
@@ -19,7 +20,7 @@ Install or update [ChatGPT Desktop](https://chatgpt.com/download/) and prepare a
 
 | Setting | Example |
 | --- | --- |
-| API URL | `https://cdkapi.com/v1` |
+| API URL | `https://www.cdkapi.com/v1` |
 | Protocol | **Responses (native)** |
 | Model | `gpt-6.1-sol`, subject to group availability |
 | API key | Your own key; `sk-user-example` is a non-working placeholder |
@@ -69,7 +70,7 @@ model = "gpt-6.1-sol"
 
 [model_providers.cdkapi]
 name = "CDKAPI"
-base_url = "https://cdkapi.com/v1"
+base_url = "https://www.cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = false
 experimental_bearer_token = "sk-user-example"

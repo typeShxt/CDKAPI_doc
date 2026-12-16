@@ -1,5 +1,6 @@
 ---
 title: "Codex Setup"
+seoTitle: "Codex Setup: Connect Codex to GPT API | CDKAPI"
 summary: "Install Codex on Windows, macOS or Linux and point it at CDKAPI: import a profile with CC Switch or write the config by hand, then verify a first request."
 icon: brands/codex-color.svg
 sort: 2
@@ -111,7 +112,7 @@ cli_auth_credentials_store = "file"
 
 [model_providers.cdkapi]
 name = "cdkapi"
-base_url = "https://cdkapi.com/v1"
+base_url = "https://www.cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
@@ -158,7 +159,7 @@ cli_auth_credentials_store = "file"
 
 [model_providers.cdkapi]
 name = "cdkapi"
-base_url = "https://cdkapi.com/v1"
+base_url = "https://www.cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```

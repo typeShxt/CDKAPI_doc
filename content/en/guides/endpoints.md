@@ -1,88 +1,84 @@
 ---
-title: "Routes"
-summary: "Which Base URL each of the three CDKAPI protocols takes, where the address goes in your client, how to verify it, and how to diagnose an outdated endpoint."
+title: "Endpoints"
+seoTitle: "API Endpoints and Base URL Configuration | CDKAPI"
+summary: "CDKAPI API endpoint reference: which Base URL applies to each of the three protocols—Claude, OpenAI and Gemini—and how to troubleshoot when an old address stops working."
 icon: network
 sort: 6
 ---
 
 # Endpoints
 
-CDKAPI offers one API route. Configure your client's Base URL for its protocol.
+CDKAPI provides one API route. Configure the Base URL for the protocol your client uses.
 
 ---
 
-## API endpoint
+## API addresses
 
-**`https://cdkapi.com`**
+| Node | Address | Purpose |
+| --- | --- | --- |
+| **Recommended** | `https://www.cdkapi.com` | Globally available, Cloudflare route |
+| **CDN node** | `https://api.cdk.rest` | CDN-optimized accelerated route |
 
-Uses Cloudflare Enterprise for better global accessibility and stability.
+Both nodes share the same keys and groups; when switching, only the domain changes and path rules stay the same.
 
----
+## Base URL configuration
 
-![Live endpoint list showing the cdkapi.com API address](/img/guides/endpoints-cloudflare-load-balancing.png)
-
-*Copy the API address (BASE\_URL), then follow your client’s configuration guide.*
-
-## Base URL Configuration
-
-Different protocols use different paths, using `https://cdkapi.com` as an example:
+Different protocols use different paths, shown here with `https://www.cdkapi.com`:
 
 | Protocol | BASE\_URL | Clients |
 | --- | --- | --- |
-| Anthropic / Gemini | `https://cdkapi.com` | Claude Code, Gemini CLI |
-| OpenAI-compatible | `https://cdkapi.com/v1` | Codex, Grok Build |
+| Anthropic / Gemini | `https://www.cdkapi.com` | Claude Code, Gemini CLI |
+| OpenAI-compatible | `https://www.cdkapi.com/v1` | Codex, Grok Build |
 
 ::: info
-See the setup guide for your client for configuration examples. API request paths, such as `/v1/images/generations`, stay the same.
+See the matching setup guide for client configuration examples. API request paths, such as `/v1/images/generations`, stay the same.
 :::
 
 ---
 
-## Configuration Tips
+## Configuration tips
 
-1. **Update existing configurations**: Replace the old API host with your chosen endpoint from the table above, keeping any `/v1` suffix or request path required by your client.
-2. **Check the protocol**: Claude Code and Gemini CLI use the root URL. Codex requires `/v1` in its Base URL; follow the dedicated guide for clients that append paths automatically.
-3. **When using a proxy**: Add your chosen endpoint's hostname to your proxy whitelist, or disable the proxy for a direct connection.
+1. **Update old configurations**: replace the old API domain with the endpoint you choose from the table above, keeping the `/v1` or specific request path your client needs.
+2. **Check the protocol**: Claude Code and Gemini CLI use the root address; the Codex Base URL needs `/v1`; for clients that append paths automatically, follow their guide.
+3. **When using a proxy**: add the chosen endpoint's domain to your proxy allowlist, or disable the proxy for a direct connection.
 
-## Where to enter the URL
+## Entering and verifying the address
 
-Copy an API hostname from the dashboard [Overview page (API Info panel)](https://cdkapi.com/dashboard/overview) or the API endpoint above. `https://cdkapi.com/dashboard/overview` is the management website, not an API endpoint.
+Copy from **API info** on the console [Overview page](https://cdkapi.com/dashboard/overview) or from the API addresses above.
 
-Distinguish the API root, a client's Base URL and a complete request URL. Using the same hostname:
-
-| Purpose | Example |
+| Purpose | Example address |
 | --- | --- |
-| API root | `https://cdkapi.com` |
-| OpenAI SDK / Codex Base URL | `https://cdkapi.com/v1` |
-| Complete Chat Completions URL | `https://cdkapi.com/v1/chat/completions` |
-| Complete Responses URL | `https://cdkapi.com/v1/responses` |
-| Complete Anthropic Messages URL | `https://cdkapi.com/v1/messages` |
+| API root | `https://www.cdkapi.com` |
+| OpenAI SDK / Codex Base URL | `https://www.cdkapi.com/v1` |
+| Complete Chat Completions URL | `https://www.cdkapi.com/v1/chat/completions` |
+| Complete Responses URL | `https://www.cdkapi.com/v1/responses` |
+| Complete Anthropic Messages URL | `https://www.cdkapi.com/v1/messages` |
 
-curl needs the complete request URL. Clients follow their own field rules. Cherry Studio's current custom-provider form appends paths; enter the root and check its request preview. See [Cherry Studio](/en/tools/cherry-studio).
+With curl, enter the complete request URL; with a client, follow its field rules. Cherry Studio's current custom-provider form appends paths; enter the root address and check the request preview. See [Cherry Studio](/en/tools/cherry-studio).
 
-**Incorrect examples**: `/v1/v1/chat/completions` repeats the version prefix; `/v1/chat/completions/chat/completions` treats a complete path as a Base URL. Inspect the final request URL where the client exposes it.
+**Incorrect examples**: `/v1/v1/chat/completions` repeats the version prefix; `/v1/chat/completions/chat/completions` treats a complete path as a Base URL. Do not just check the input field; inspect the final request URL where the client exposes it.
 
-## Update an old endpoint
+## Updating an old address
 
-1. Record the current provider, protocol and URL so you can restore them.
-2. Replace the hostname in the same provider configuration, preserving the required `/v1` or other protocol path. Changing the hostname does not require a new key or model.
-3. Save and restart the CLI or open a new client session.
-4. Send a short request and verify it in [Usage logs](/en/guides/usage). This can incur a charge.
-5. If it fails, record the error and time rather than retrying continuously.
+1. Record the current provider, protocol and address so you can restore them.
+2. Replace the domain in the same provider configuration, preserving the correct `/v1` or other protocol path. Keys and models do not need to be recreated because the address changed.
+3. Save the configuration, restart the CLI or open a new client session.
+4. Send a short request and confirm success in [Usage logs](/en/guides/usage). That request may be billed.
+5. If it still fails, record the error and time and avoid continuous retries.
 
-Changing the hostname does not fix model permissions, balance or an invalid key. If using a proxy, inspect its rules for the hostname and use a working network path.
+Changing the address only changes the entry point; it does not fix model permissions, balance or an invalid key. If using a proxy, check the proxy rules for that domain and choose a path that actually connects.
 
-## Diagnose by error type
+## Troubleshoot by error type
 
 | Symptom | Check first |
 | --- | --- |
-| DNS, TLS or connection timeout | Hostname, network and proxy; keep certificate validation enabled |
-| 401 | Complete, enabled CDKAPI key; changing the hostname does not repair credentials |
-| 403 or unavailable model | Group, model ID, region or client restrictions; read the actual error |
-| 404 | Repeated paths, wrong protocol or model routing; do not assume a network failure |
-| 429 | Request rate or capacity; follow the response guidance and retry after a delay |
-| 5xx | Save time and request identifier, check service status and use bounded retries or a ticket |
+| DNS, TLS or connection timeout | Domain spelling, local network and proxy; do not disable certificate validation |
+| 401 | Whether the key is complete, enabled and a CDKAPI key; changing the address cannot fix a wrong key |
+| 403 or model unavailable | Group, model ID, region or client restrictions; read the actual error text |
+| 404 | Repeated paths, wrong protocol or model routing; do not treat it as a network issue |
+| 429 | Request rate or service capacity; follow the returned guidance and retry after a delay |
+| 5xx | Save the time and request identifier, check service status, retry a limited number of times later or contact support |
 
-Opening the API root in a browser is not a chat test. API requests usually need the correct method, authentication and body. A reachable root does not prove a model request works.
+Opening the API root in a browser returning no chat output is normal; API endpoints usually need the correct method, authentication and body. A reachable root does not prove model requests succeed.
 
-Full request examples per format: [OpenAI-compatible API](/en/ai-api/openai), [Claude API](/en/ai-api/claude), [Gemini API](/en/ai-api/gemini).
+Full request examples per protocol: [OpenAI-compatible API](/en/ai-api/openai), [Claude API](/en/ai-api/claude), [Gemini API](/en/ai-api/gemini).

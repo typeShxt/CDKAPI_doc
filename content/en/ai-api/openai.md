@@ -16,7 +16,7 @@ Just want Codex? See [Codex setup](/en/cli/codex) instead of writing requests by
 
 | Item | Value |
 | --- | --- |
-| Base URL | `https://cdkapi.com/v1` |
+| Base URL | `https://www.cdkapi.com/v1` |
 | Auth | `Authorization: Bearer sk-YOUR_KEY` |
 
 Use an API key created in the CDKAPI console, not an OpenAI key. See [API key management](/en/guides/api-keys).
@@ -46,7 +46,7 @@ File and fine-tuning routes are registered but return "not implemented". Whether
 Replace `MODEL_NAME` with a model available to your group:
 
 ```bash
-curl https://cdkapi.com/v1/chat/completions \
+curl https://www.cdkapi.com/v1/chat/completions \
   -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model": "MODEL_NAME", "messages": [{"role": "user", "content": "Hello"}]}'
@@ -68,7 +68,7 @@ The response is standard Chat Completions JSON:
 Prefer the Responses format for GPT models; Codex uses it too. The group page lists the formats each model supports, see [Models and groups](/en/guides/models).
 
 ```bash
-curl https://cdkapi.com/v1/responses \
+curl https://www.cdkapi.com/v1/responses \
   -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model": "MODEL_NAME", "input": "Hello"}'

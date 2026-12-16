@@ -28,7 +28,7 @@ You do not need to memorize these. Come back whenever a label is unfamiliar.
 | Account credits / balance | Your account's allowance for paying for requests. Check the checkout screen for the payment amount and credits you will receive. |
 | Key quota | The usage limit for one key. Increasing it does not add credits to your account. |
 | Token | A unit used to measure text processed by a model, not a fixed number of words. Both input and output can incur charges. |
-| Base URL / API endpoint | The service address a client sends requests to. This walkthrough uses `https://cdkapi.com` in Step 4; follow your tool's guide for other clients. |
+| Base URL / API endpoint | The service address a client sends requests to. This walkthrough uses `https://www.cdkapi.com` in Step 4; follow your tool's guide for other clients. |
 
 ::: info
 ### Understand the cost first {.ignore-header}
@@ -44,29 +44,29 @@ Model requests sent from a client also consume account credits. Creating an acco
 
 **You are ready when:** you can see the dashboard menu and open Wallet Management. If you still see a sign-in page, finish signing in before continuing.
 
-![Account registration page](/img/guides/account-register.jpg)
+![Account registration page](/img/guides/account-register.png)
 
 *Register using the form, or sign in with an existing account.*
 
 ## Step 2 check your credits
 
-Open [Wallet Management](https://cdkapi.com/wallet) and check your available account credits. If you need more, select **Recharge** on the wallet page. Review the payment amount, credits to be received and payment method before proceeding.
+Open [Wallet Management](https://cdkapi.com/wallet) and check your available account credits. If you need more, pick an amount preset under **Add funds**, check **Amount due** and the payment method, then click **Recharge now**.
 
 **You are ready when:** the wallet shows available credits. If a payment has not appeared yet, check the order status or contact support before making another payment.
 
 ![Wallet recharge page with amount options](/img/guides/wallet-recharge.png)
 
-*If needed, open Recharge and check the payment and credited amounts.*
+*Pick an amount preset and check the amount due and payment method.*
 
 ## Step 3 create a key and pick a model
 
-1. Open [Key Management](https://cdkapi.com/keys), create a key, enter a name and quota limit, and choose a group. The group decides which models the key can use and how requests are billed.
+1. Open [Key Management](https://cdkapi.com/keys), click **Create API Key**, choose the scope, enter a name and pick a group, then click **Create key**. The group decides which models the key can use and how requests are billed.
 2. Copy the key after creating it. Keep it only on your own device; never share it or leave it visible in screenshots.
 3. Check the text models and prices available to that group in [Model Plaza](https://cdkapi.com/pricing). For your first try, pick one text model; do not just copy someone else's model name.
 
 **You are ready when:** the new key appears in your key list and you have noted the model you want. If you see an insufficient-balance message, return to Step 2; raising a key's quota does not add credits to your account.
 
-![Creating an API key](/img/guides/create-api-key.jpg)
+![Creating an API key](/img/guides/create-api-key.png)
 
 *In Key Management, choose a name, quota and group.*
 
@@ -81,7 +81,7 @@ Use a separate key for each purpose so you can set limits and troubleshoot indep
 [Cherry Studio](https://www.cherryai.com/) is a graphical AI chat client. After installing it:
 
 1. Open **Settings → Model Services → Add provider**.
-2. Enter `CDKAPI` as the provider name and paste the key from the previous step. Expand **More settings**, enter `https://cdkapi.com` in **OpenAI Responses endpoint**, leave the other endpoints empty and select **Add**.
+2. Enter `CDKAPI` as the provider name and paste the key from the previous step. Expand **More settings**, enter `https://www.cdkapi.com` in **OpenAI Responses endpoint**, leave the other endpoints empty and select **Add**.
 3. Select **Sync models**, then search for and add the model you chose in Step 3.
 
 For every field, protocol choice and troubleshooting, see [Cherry Studio Chat Setup](/en/tools/cherry-studio).
@@ -100,8 +100,6 @@ Wait for the reply to finish rather than sending repeatedly. If an error appears
 
 **You are ready when:** you see a normal text reply. Then open the [usage log page](https://cdkapi.com/usage-logs/common) and check the model, time, usage and cost of that request. If the record has not appeared yet, refresh a little later.
 
-After this round, you have completed the full path: account → key → model → chat → cost record.
-
 ![Filters on the usage statistics page](/img/guides/usage-filters.jpg)
 
 *After chatting, filter usage records by model and time.*
@@ -117,7 +115,7 @@ After this round, you have completed the full path: account → key → model �
 | 429 or too many requests | Stop repeated retries and try again later. If it continues, record the time, model and group for support. |
 | Connection failure or no normal reply | Note the error, check your connection and service status. In an external client, also check the endpoint and protocol against its setup guide. |
 
-For help, open Support Tickets or visit the [FAQ and support channels](/en/faq/general). Include the step that failed, time, model, group and error message. Hide full API keys, passwords, verification codes and private conversation content in screenshots.
+For help, contact support or visit the [FAQ and support channels](/en/faq/general). Include the step that failed, time, model, group and error message. Hide full API keys, passwords, verification codes and private conversation content in screenshots.
 
 ## What to learn next
 

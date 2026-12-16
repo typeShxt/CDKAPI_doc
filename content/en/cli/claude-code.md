@@ -1,5 +1,6 @@
 ---
 title: "Claude Code Setup"
+seoTitle: "Claude Code Setup: Connect to the Claude API Gateway | CDKAPI"
 summary: "Install Claude Code on Windows, macOS or Linux and point it at CDKAPI: import a profile with CC Switch or configure by hand, set up VS Code and verify."
 icon: brands/claude-color.svg
 sort: 1
@@ -56,7 +57,7 @@ Install and open [CC Switch](/en/cli/cc-switch). On the CDKAPI [API Keys page](h
 
 ### 2. Switch to CDKAPI
 
-Select **Claude Code** in CC Switch. Edit the provider, set the request URL to `https://cdkapi.com`, check the key and model, and save. Then switch to the CDKAPI provider until it shows **In use**.
+Select **Claude Code** in CC Switch. Edit the provider, set the request URL to `https://www.cdkapi.com`, check the key and model, and save. Then switch to the CDKAPI provider until it shows **In use**.
 
 ![Claude endpoint field in CC Switch](/img/guides/cc-switch-claude-endpoint.jpg)
 
@@ -107,7 +108,7 @@ Create `settings.json` file:
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "your-api-key-here",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   }
 }
@@ -149,7 +150,7 @@ Create `settings.json` file:
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "your-api-key-here",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   }
 }
@@ -184,12 +185,12 @@ Only effective for the current terminal window, needs to be reconfigured after c
 :::
 
 ```powershell
-$env:ANTHROPIC_BASE_URL="https://cdkapi.com"
+$env:ANTHROPIC_BASE_URL="https://www.cdkapi.com"
 $env:ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
 
 ```bash
-set ANTHROPIC_BASE_URL=https://cdkapi.com
+set ANTHROPIC_BASE_URL=https://www.cdkapi.com
 set ANTHROPIC_AUTH_TOKEN=your-api-key-here
 ```
 ::::
@@ -200,7 +201,7 @@ set ANTHROPIC_AUTH_TOKEN=your-api-key-here
 :::
 
 ```bash
-export ANTHROPIC_BASE_URL="https://cdkapi.com"
+export ANTHROPIC_BASE_URL="https://www.cdkapi.com"
 export ANTHROPIC_AUTH_TOKEN="your-api-key-here"
 ```
 ::::

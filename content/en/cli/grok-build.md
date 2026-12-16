@@ -23,7 +23,7 @@ sort: 8
 ::: info
 ### Base URL and routes {.ignore-header}
 
-The examples use the API endpoint `https://cdkapi.com/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://www.cdkapi.com/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -78,7 +78,7 @@ grok --version
 
 Create a dedicated key on the [API Keys page](https://cdkapi.com/keys), choosing a group that supports your model.
 
-![CDKAPI key creation form](/img/guides/create-api-key.jpg)
+![CDKAPI key creation form](/img/guides/create-api-key.png)
 
 *Select a supported group, create the key and copy it.*
 
@@ -120,7 +120,7 @@ default = "grok-4.7"
 web_search = "grok-4.7"
 
 [endpoints]
-models_base_url = "https://cdkapi.com/v1"
+models_base_url = "https://www.cdkapi.com/v1"
 
 [model."grok-4.7"]
 model = "grok-4.7"
@@ -188,7 +188,7 @@ These controls require `supports_reasoning_effort = true` and a model that suppo
 ## Troubleshooting
 
 - **API Key is not detected:** Use `api_key = "Enter your key"` for an inline key and replace the placeholder with your CDKAPI API key, or set `env_key = "CDKAPI_API_KEY"` and set that variable's value to your key before launching Grok Build. Keep `CDKAPI_API_KEY` unchanged as the variable name.
-- **Model or permission error:** Confirm the CDKAPI key has access to the selected model, the endpoint uses your selected route with `/v1` (such as `https://cdkapi.com/v1` for Mainland China), the model name is correct, and the key has no missing characters or surrounding whitespace.
+- **Model or permission error:** Confirm the CDKAPI key has access to the selected model, the endpoint uses your selected route with `/v1` (such as `https://www.cdkapi.com/v1` for Mainland China), the model name is correct, and the key has no missing characters or surrounding whitespace.
 - **`/effort` is unavailable:** Confirm `supports_reasoning_effort = true`, verify that the model supports effort controls, save the file, and restart Grok Build.
 
 ---

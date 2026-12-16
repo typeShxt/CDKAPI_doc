@@ -16,7 +16,7 @@ CDKAPI 提供 Gemini 原生格式的接口，路径、请求体与 Google 官方
 
 | 项目 | 值 |
 | --- | --- |
-| API 根地址 | `https://cdkapi.com` |
+| API 根地址 | `https://www.cdkapi.com` |
 | 路由 | `POST /v1beta/models/{model}:{action}` |
 | 常用 action | `generateContent`（一次性返回）、`streamGenerateContent`（流式） |
 | 认证 | 请求头 `x-goog-api-key: sk-YOUR_KEY`，或查询参数 `?key=sk-YOUR_KEY` |
@@ -30,7 +30,7 @@ CDKAPI 提供 Gemini 原生格式的接口，路径、请求体与 Google 官方
 把 `MODEL_NAME` 换成你的分组下可用的 Gemini 模型名，`sk-YOUR_KEY` 换成自己的密钥：
 
 ```bash
-curl "https://cdkapi.com/v1beta/models/MODEL_NAME:generateContent" \
+curl "https://www.cdkapi.com/v1beta/models/MODEL_NAME:generateContent" \
   -H "x-goog-api-key: sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"contents": [{"parts": [{"text": "你好"}]}]}'
@@ -41,7 +41,7 @@ curl "https://cdkapi.com/v1beta/models/MODEL_NAME:generateContent" \
 ## 查询可用模型
 
 ```bash
-curl "https://cdkapi.com/v1beta/models" -H "x-goog-api-key: sk-YOUR_KEY"
+curl "https://www.cdkapi.com/v1beta/models" -H "x-goog-api-key: sk-YOUR_KEY"
 ```
 
 返回 Gemini 格式的模型列表。能调用哪些模型取决于密钥绑定的分组，详见[模型列表](/zh/ai-api/models)与[模型与分组](/zh/guides/models)。

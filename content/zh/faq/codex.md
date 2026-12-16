@@ -15,7 +15,7 @@ sort: 2
 ::: info
 ### Base URL 与线路 {.ignore-header}
 
-本文统一使用 API 地址 `https://cdkapi.com/v1`。切换线路时保留 `/v1` 和具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
+本文统一使用 API 地址 `https://www.cdkapi.com/v1`。切换线路时保留 `/v1` 和具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
 
 ---
@@ -82,7 +82,7 @@ model = "gpt-6.1-sol"
 
 ::: details 连接失败怎么办？
 1. 检查网络连接是否正常
-2. 确认 `base_url` 使用所选线路并带 `/v1`，例如大陆线路 `https://cdkapi.com/v1`
+2. 确认 `base_url` 使用所选线路并带 `/v1`，例如大陆线路 `https://www.cdkapi.com/v1`
 3. 如果使用代理，确保代理配置正确
 4. 尝试关闭 VPN 或代理后重试
 :::

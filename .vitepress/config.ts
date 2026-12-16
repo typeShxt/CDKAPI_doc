@@ -46,23 +46,21 @@ const hasBlog = (locale: string) => (blogLocales[locale]?.length ?? 0) > 0
 const homeLinks = readGenerated<Record<string, { link: string }[]>>('nav.json', {})
 const home = (locale: string) => homeLinks[locale]?.[0]?.link ?? `/${locale}/`
 
-// Top-right header links. Categories live in the sidebar, not the navbar.
+// Top header links. Categories live in the sidebar, not the navbar.
 const utilityNav: Record<string, NavItem[]> = {
   zh: [
-    { text: '社群', link: '#' },
     { text: '官网', link: 'https://cdkapi.com' },
+    { text: '服务监控', link: 'https://www.cdkapi.com/service-status' },
+    { text: '社群', link: '#' },
   ],
   en: [
-    { text: 'Community', link: '#' },
     { text: 'Website', link: 'https://cdkapi.com' },
+    { text: 'Service Status', link: 'https://www.cdkapi.com/service-status' },
+    { text: 'Community', link: '#' },
   ],
 }
 
-const blogNavText: Record<string, string> = { zh: '文章', en: 'Articles' }
-const navFor = (locale: string): NavItem[] => [
-  ...(hasBlog(locale) ? [{ text: blogNavText[locale], link: `/${locale}/blog/` }] : []),
-  ...utilityNav[locale],
-]
+const navFor = (locale: string): NavItem[] => [...utilityNav[locale]]
 // An empty sidebar for /<locale>/blog/ makes VitePress render the blog without the docs sidebar.
 const sidebarFor = (locale: string): DefaultTheme.Sidebar => ({
   ...(hasBlog(locale) ? { [`/${locale}/blog/`]: [] } : {}),

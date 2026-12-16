@@ -7,17 +7,17 @@ sort: 3
 
 # Terminal basics
 
-If a guide says “open a terminal and run this command” and you do not know where to start, this page is for you. You will check your location and create a practice folder. No software installation or API key is needed.
+If a guide says “open a terminal and run this command” but you do not know where to start, begin here. This page covers just three things: checking your location, creating a folder, and recognizing paths. No software installation or API key is needed.
 
 ::: tip
 ### Just want to chat with AI first? {.ignore-header}
 
-Follow the [beginner guide](/en/start/beginner) to have your first conversation in a browser. You only need this page when you are ready to use a command-line tool.
+Read the [beginner guide](/en/start/beginner) first — you can send your first message in the browser without touching the terminal.
 :::
 
 ## 1 Open the right window
 
-A **terminal** is a window where you type commands for your computer to run. A **browser** opens websites, and an **editor** changes files. Enter terminal commands in the terminal, not in a browser's address bar or a chat box. Some editors include a terminal panel, but we will use a separate system window for this exercise.
+A **terminal** is where you type commands. Enter tutorial commands in the terminal, not in a browser's address bar or a chat box. Editors also include a terminal panel, but this page uses the system window first.
 
 :::: tabs
 ::: tab macOS
@@ -65,7 +65,7 @@ In the same window, follow these three steps in order. Run just one command at a
 mkdir cdkapi-practice
 ```
 
-This creates a folder named `cdkapi-practice` in your current location. macOS usually prints nothing on success; PowerShell usually lists the new folder. If it says the folder already exists, you may have practiced before. Continue to the next step without deleting it.
+This creates a folder named `cdkapi-practice` in your current location. macOS usually prints nothing on success; PowerShell usually lists the new folder. If it says the folder already exists, just continue to the next step without deleting it.
 
 **Next, enter the folder.**
 
@@ -81,11 +81,11 @@ cd cdkapi-practice
 pwd
 ```
 
-The printed path should end in `cdkapi-practice`. You have completed the exercise! You can keep this empty folder. When a later tool guide asks you to enter a project folder, switch to your actual project instead.
+The printed path should end in `cdkapi-practice` — that is correct. You can keep this empty folder; when a later tool guide asks you to enter a project folder, switch to your actual project instead.
 
 If creating the folder reports “Access denied” or `Permission denied`, check the result of your first `pwd`. Run `cd ~` to switch to your own user folder, then retry the folder-creation step. This exercise does not need administrator privileges.
 
-## 4 Understand paths placeholders and environment variables
+## 4 Understand paths, placeholders and environment variables
 
 A **path** is the address of a file or folder. A relative path such as `cdkapi-practice` starts from your current location. An absolute path such as `/Users/YourName/...` or `C:\Users\YourName\...` gives the full location. `..` means the parent folder, and `~` means your user's home folder.
 
@@ -110,7 +110,7 @@ An API key can be used to make requests and spend credits. Keep real keys out of
 
 ## 5 Check what your chosen tool requires
 
-Open the guide for the tool you plan to use and check its prerequisites first. **Only if it requires Node.js or npm**, run the following commands separately to check whether they are installed. These commands do not install or update software.
+Open the guide for the tool you plan to use and check what software it requires. **Only if the guide explicitly requires Node.js or npm**, run the two commands below to check; they only read versions and do not install or update anything.
 
 First, check Node.js:
 
@@ -124,7 +124,7 @@ Then, check npm:
 npm --version
 ```
 
-A version number means the terminal can find that program. Compare it with the version required by your tool's guide. If the command cannot be found, follow that guide's installation instructions, then open a new terminal and check again. You do not need to install either program just for this practice exercise.
+A version number means the terminal can find that program; compare it with the version required by your tool's guide. If the command is not found, install it per that guide, reopen the terminal and check again.
 
 ![Node.js download page](/img/guides/node-download.jpg)
 
@@ -142,7 +142,7 @@ When asking for help, include your operating system, terminal name, the command,
 
 ## 7 Choose your next guide
 
-If you still need an account or your first conversation, return to the [beginner guide](/en/start/beginner). If you already know the process, use the [quick start](/en/start/quick-start). When you are ready for a command-line tool, choose one guide:
+If you have not registered or completed your first conversation yet, go back to the [beginner guide](/en/start/beginner); if the process is clear, use the [quick start](/en/start/quick-start). To use a command-line tool, pick one:
 
 - [Set up Claude Code](/en/cli/claude-code)
 - [Set up Codex](/en/cli/codex)

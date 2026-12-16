@@ -39,7 +39,7 @@ npm install -g @cdkapi/cubenceline
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
   },
   "statusLine": {
@@ -62,7 +62,7 @@ npm install -g @cdkapi/cubenceline
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
   },
   "statusLine": {

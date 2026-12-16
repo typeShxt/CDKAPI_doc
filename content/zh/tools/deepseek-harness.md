@@ -33,7 +33,7 @@ sort: 2
 | --- | --- |
 | Provider ID | `cdkapi-example`（使用未占用的小写标识） |
 | 显示名称 | `CDKAPI` |
-| API 地址 | `https://cdkapi.com/v1` |
+| API 地址 | `https://www.cdkapi.com/v1` |
 | API 协议 | **OpenAI Responses** |
 | API Key | 自己的 Key，例如 `sk-user-example`（示例不可用） |
 

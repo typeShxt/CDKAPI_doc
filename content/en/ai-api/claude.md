@@ -16,7 +16,7 @@ Just want Claude in your terminal? See [Claude Code setup](/en/cli/claude-code) 
 
 | Item | Value |
 | --- | --- |
-| API root | `https://cdkapi.com` |
+| API root | `https://www.cdkapi.com` |
 | Route | `POST /v1/messages` |
 | Auth | `x-api-key: sk-YOUR_KEY` plus `anthropic-version`, or `Authorization: Bearer sk-YOUR_KEY` |
 
@@ -27,7 +27,7 @@ Use an API key created in the CDKAPI console, not an Anthropic key. See [API key
 Replace `MODEL_NAME` with a model available to your group, and `sk-YOUR_KEY` with your key:
 
 ```bash
-curl https://cdkapi.com/v1/messages \
+curl https://www.cdkapi.com/v1/messages \
   -H "x-api-key: sk-YOUR_KEY" \
   -H "anthropic-version: 2023-06-01" \
   -H "Content-Type: application/json" \
@@ -45,7 +45,7 @@ Messages requires `max_tokens`, unlike OpenAI's Chat Completions.
 With both `x-api-key` and `anthropic-version`, `GET /v1/models` returns the Claude-format list:
 
 ```bash
-curl https://cdkapi.com/v1/models \
+curl https://www.cdkapi.com/v1/models \
   -H "x-api-key: sk-YOUR_KEY" \
   -H "anthropic-version: 2023-06-01"
 ```
@@ -62,7 +62,7 @@ Which models you can call depends on the key's group; see [Models](/en/ai-api/mo
 | Symptom | Check first |
 | --- | --- |
 | 401 / auth failure | Key copied in full and still enabled; header is `x-api-key` or `Authorization: Bearer` |
-| 404 / duplicated path | Full URL is `https://cdkapi.com/v1/messages`. When a client asks for the root, do not append `/v1` yourself |
+| 404 / duplicated path | Full URL is `https://www.cdkapi.com/v1/messages`. When a client asks for the root, do not append `/v1` yourself |
 | Model unavailable | Model name matches the model list; model inside the key's group |
 | Connection timeout | Network and proxy rules, see [Endpoints](/en/guides/endpoints) |
 

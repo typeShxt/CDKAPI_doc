@@ -17,11 +17,7 @@ sort: 4
 
 ## 1. Select a Messages group
 
-Prepare a [CDKAPI API key](/en/guides/api-keys) and search for `glm-5.3` in the Model Plaza. Choose a group supporting **Messages**. Currently `glm-off(base0.5x)` supports it; the separate group containing `response` cannot be used directly with this setup.
-
-![GLM groups with separate Messages and Responses capabilities](/img/guides/glm-messages-groups.png)
-
-*Claude Code requires Messages. Check the selected group's current protocol support.*
+Prepare a [CDKAPI API key](/en/guides/api-keys) and search for `glm-5.3` in the Model Plaza. Choose a group supporting **Messages**. Currently `glm-off(base0.5x)` supports it; the separate group containing `response` cannot be used directly with this setup. Claude Code requires Messages, so the model name alone is not enough.
 
 ## 2. Configure the model
 
@@ -31,7 +27,7 @@ Open **CC Switch → Claude Code → Add provider → Custom**. Name it `CDKAPI 
 
 ![Adding CDKAPI GLM with a key and endpoint in CC Switch](/img/guides/glm-ccs-endpoint.jpg)
 
-*Use https://cdkapi.com without /v1.*
+*Use https://www.cdkapi.com without /v1.*
 
 Expand advanced settings and check the following. Click **Fetch model list** to select `glm-5.3`; when adding it manually, copy the full ID from the Model Plaza.
 
@@ -56,7 +52,7 @@ Create or open `~/.claude/settings.json` (`%USERPROFILE%\.claude\settings.json` 
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
     "ANTHROPIC_MODEL": "glm-5.3",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-5.3",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-5.3",

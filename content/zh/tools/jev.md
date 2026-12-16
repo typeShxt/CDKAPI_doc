@@ -49,7 +49,7 @@ Jev 使用 **System One** 接口：`POST /v1/systemone`。请求包含 `state` �
 把 `sk-user-example` 换成自己的 CDKAPI Key，在该文件所在目录执行。Windows PowerShell 使用 `curl.exe` 替代 `curl`。
 
 ```bash
-curl https://cdkapi.com/v1/systemone -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @jev-request.json
+curl https://www.cdkapi.com/v1/systemone -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @jev-request.json
 ```
 
 读取 `answers.team.choice` 获取所选团队，`answers.team.probabilities` 查看各项概率，`usage` 查看 Tokens。`team` 是自定义问题名称，响应中的名称与请求对应。`jev-latest` 返回的 `model` 可能是实际版本号。

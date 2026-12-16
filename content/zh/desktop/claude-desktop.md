@@ -33,7 +33,7 @@ CC Switch 中 **Claude Desktop** 与 **Claude Code** 是两个独立入口，需
 
 *确认顶部是 Claude Desktop，再选择 CDKAPI。*
 
-填写自己的 **API Key**（如 `sk-user-example`，示例不可用），请求地址使用 `https://cdkapi.com`，**接入方式**选择 **直连**。
+填写自己的 **API Key**（如 `sk-user-example`，示例不可用），请求地址使用 `https://www.cdkapi.com`，**接入方式**选择 **直连**。
 
 ## 3. 获取模型并保存
 
@@ -67,7 +67,7 @@ CC Switch 中 **Claude Desktop** 与 **Claude Code** 是两个独立入口，需
 
 ![Claude Desktop 使用 Fable 5 回复 hi](/img/guides/desktop-success.jpg)
 
-*收到完整回复，说明实际模型对话已打通。模型以当前分组可用列表为准。*
+*收到完整回复，说明实际模型对话已打通。*
 
 ## 6. 核对用量
 

@@ -7,7 +7,7 @@ sort: 4
 
 # Prepare your environment
 
-Install only the dependencies your chosen tool needs. Desktop clients such as Cherry Studio and CC Switch do not require Node just to chat. Claude Code and Codex offer native installations; their npm methods need Node and npm. Gemini CLI's npm method requires Node.js 20 or later, and the current Claude Code npm package requires Node.js 22 or later.
+Install only the dependencies your chosen tool needs. Desktop clients such as Cherry Studio and CC Switch do not need Node installed. Claude Code and Codex installed natively do not need Node either; only the npm route needs Node and npm. Gemini CLI's npm method requires Node.js 20 or later, and the current Claude Code npm package requires Node.js 22 or later.
 
 ## Install Node.js and npm
 
@@ -75,7 +75,7 @@ Replace `codex` with your tool. Reopen the terminal first, then check whether it
 | PowerShell blocks npm.ps1 | Try `npm.cmd --version`, then `npm.cmd install ...` for the relevant package; follow administrator policy on managed devices |
 | Version remains old | Locate the selected executable using the commands above and resolve conflicting installation methods |
 
-Installation, authentication and generation errors are different stages. For support, provide OS, terminal, versions, command and error text with secrets removed.
+For support, provide OS, terminal, versions, the command and error text with secrets removed.
 
 ## Next steps
 

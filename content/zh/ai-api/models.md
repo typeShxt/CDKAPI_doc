@@ -15,13 +15,13 @@ sort: 3
 **OpenAI 格式**：
 
 ```bash
-curl https://cdkapi.com/v1/models -H "Authorization: Bearer sk-YOUR_KEY"
+curl https://www.cdkapi.com/v1/models -H "Authorization: Bearer sk-YOUR_KEY"
 ```
 
 **Claude 格式**：同时带上 `x-api-key` 和 `anthropic-version` 时返回 Claude 格式的列表。
 
 ```bash
-curl https://cdkapi.com/v1/models \
+curl https://www.cdkapi.com/v1/models \
   -H "x-api-key: sk-YOUR_KEY" \
   -H "anthropic-version: 2023-06-01"
 ```
@@ -29,7 +29,7 @@ curl https://cdkapi.com/v1/models \
 **Gemini 格式**：
 
 ```bash
-curl "https://cdkapi.com/v1beta/models" -H "x-goog-api-key: sk-YOUR_KEY"
+curl "https://www.cdkapi.com/v1beta/models" -H "x-goog-api-key: sk-YOUR_KEY"
 ```
 
 ## 模型名填在哪里

@@ -55,7 +55,7 @@ Select **Antigravity** in the sidebar, choose **Direct** mode and click **Add pr
 | Field | Value |
 | --- | --- |
 | Name | `CDKAPI` |
-| API URL | `https://cdkapi.com` |
+| API URL | `https://www.cdkapi.com` |
 | API key | Your CDKAPI key, such as `sk-user-replace-with-your-key` |
 | Protocol | **Gemini native (genai)** |
 
@@ -107,7 +107,7 @@ Replace both `sk-user-replace-with-your-key` values with **the same CDKAPI API k
 {
   "gateway": {
     "enabled": true,
-    "url": "https://cdkapi.com",
+    "url": "https://www.cdkapi.com",
     "wireProtocol": "genai",
     "apiKey": "sk-user-replace-with-your-key",
     "customHeaders": {
@@ -128,7 +128,7 @@ Replace both `sk-user-replace-with-your-key` values with **the same CDKAPI API k
 }
 ```
 
-- **Endpoint**: use the root `https://cdkapi.com`, without `/v1` or `/v1beta`. The Cloudflare Enterprise route is `https://cdkapi.com`.
+- **Endpoint**: use the root `https://www.cdkapi.com`, without `/v1` or `/v1beta`. The Cloudflare Enterprise route is `https://www.cdkapi.com`.
 - **Protocol**: use Gemini native `genai` and keep `enabled` set to `true`.
 - **Model**: this example uses `gemini-4-carbon`. When changing models, update both `defaultModelId` and the `modelId` in `list`, along with the documented context and output limits.
 

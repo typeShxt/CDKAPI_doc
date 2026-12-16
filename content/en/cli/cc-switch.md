@@ -70,13 +70,13 @@ Select **Codex** in the CC Switch sidebar, find **CDKAPI Codex**, and click the 
 
 ## 3. Set the default model
 
-Check the request URL is `https://cdkapi.com/v1`. Set **Default model** to a full model ID supported by your key group; see the [model plaza](https://cdkapi.com/pricing).
+Check the request URL is `https://www.cdkapi.com/v1`. Set **Default model** to a full model ID supported by your key group; see the [model plaza](https://cdkapi.com/pricing).
 
 ![Default model field in the CC Switch editor](/img/guides/cc-switch-model.jpg)
 
 *Choose a model available to your group; the screenshot is an example.*
 
-Claude Code and Gemini imports use `https://cdkapi.com` without `/v1`. For another route, see [endpoints](/en/guides/endpoints).
+Claude Code and Gemini imports use `https://www.cdkapi.com` without `/v1`. For another route, see [endpoints](/en/guides/endpoints).
 
 ## 4. Check the protocol and save
 

@@ -1,5 +1,6 @@
 ---
 title: "DeepSeek · Claude Code Setup"
+seoTitle: "DeepSeek with Claude Code | CDKAPI"
 summary: "Use CDKAPI DeepSeek models in Claude Code with CC Switch or settings.json, Messages protocol and model-role mappings."
 icon: brands/deepseek-color.svg
 sort: 3
@@ -17,11 +18,11 @@ sort: 3
 
 ## 1. Select a Messages group
 
-Prepare a [CDKAPI API key](/en/guides/api-keys) and search for `deepseek-flash` in the Model Plaza. Choose a group supporting **Messages**. CDKAPI supports DeepSeek through **Messages, Chat Completions and Responses**. This guide demonstrates **Messages** for Claude Code; check the selected group for its supported formats.
+Prepare a [CDKAPI API key](/en/guides/api-keys) and search for `deepseek-v4-flash` in the Model Plaza. Choose a group supporting **Messages**. CDKAPI supports DeepSeek through **Messages, Chat Completions and Responses**. This guide demonstrates **Messages** for Claude Code; check the selected group for its supported formats.
 
-![DeepSeek groups supporting Messages, Chat Completions and Responses](/img/guides/deepseek-model-detail.png)
+![DeepSeek models in the Model Plaza with group, multiplier and token prices](/img/guides/deepseek-model-cards.png)
 
-*DeepSeek supports multiple formats. Select a Messages-compatible group for Claude Code.*
+*The series has several versions; pick by model ID and group on the card.*
 
 ## 2. Configure the model
 
@@ -31,18 +32,18 @@ Open **CC Switch → Claude Code → Add provider → Custom**. Name it `CDKAPI 
 
 ![Claude Code provider API URL field in CC Switch](/img/guides/cc-switch-claude-endpoint.jpg)
 
-*Use https://cdkapi.com without /v1.*
+*Use https://www.cdkapi.com without /v1.*
 
-Expand advanced settings and check the following. Click **Fetch model list** to select `deepseek-flash`; when adding it manually, copy the full ID from the Model Plaza.
+Expand advanced settings and check the following. Click **Fetch model list** to select `deepseek-v4-flash`; when adding it manually, copy the full ID from the Model Plaza.
 
 | Setting | Value |
 | --- | --- |
 | API format | **Anthropic Messages (native)** |
 | Full URL mode | Off |
 | Authentication field | `ANTHROPIC_AUTH_TOKEN` |
-| Default and role model IDs | `deepseek-flash` |
+| Default and role model IDs | `deepseek-v4-flash` |
 
-Use `DeepSeek Flash` as the display name and `deepseek-flash` as the **actual model ID** for each role, so subtasks also use DeepSeek.
+Use `DeepSeek Flash` as the display name and `deepseek-v4-flash` as the **actual model ID** for each role, so subtasks also use DeepSeek.
 
 Save and activate **CDKAPI DeepSeek**, then restart Claude Code. Switch providers in CC Switch when you want to return to Claude models.
 
@@ -54,12 +55,12 @@ Create or open `~/.claude/settings.json` (`%USERPROFILE%\.claude\settings.json` 
 {
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "sk-user-example",
-    "ANTHROPIC_BASE_URL": "https://cdkapi.com",
-    "ANTHROPIC_MODEL": "deepseek-flash",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-flash",
-    "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek-flash",
-    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek-flash",
-    "CLAUDE_CODE_SUBAGENT_MODEL": "deepseek-flash"
+    "ANTHROPIC_BASE_URL": "https://www.cdkapi.com",
+    "ANTHROPIC_MODEL": "deepseek-v4-flash",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-v4-flash",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek-v4-flash",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek-v4-flash",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "deepseek-v4-flash"
   }
 }
 ```
@@ -72,11 +73,7 @@ Open a terminal in your project and run:
 claude
 ```
 
-Select the model with `/model deepseek-flash`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://cdkapi.com/usage-logs/common).
-
-![Claude Code successfully replies to hi after switching to deepseek-flash](/img/guides/deepseek-claude-code-chat.png)
-
-*Switch with /model deepseek-flash, send hi, and confirm that the model replies.*
+Select the model with `/model deepseek-v4-flash`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://cdkapi.com/usage-logs/common).
 
 ## Troubleshooting
 

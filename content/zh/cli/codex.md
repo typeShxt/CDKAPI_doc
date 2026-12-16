@@ -112,7 +112,7 @@ cli_auth_credentials_store = "file"
 
 [model_providers.cdkapi]
 name = "cdkapi"
-base_url = "https://cdkapi.com/v1"
+base_url = "https://www.cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```
@@ -159,7 +159,7 @@ cli_auth_credentials_store = "file"
 
 [model_providers.cdkapi]
 name = "cdkapi"
-base_url = "https://cdkapi.com/v1"
+base_url = "https://www.cdkapi.com/v1"
 wire_api = "responses"
 requires_openai_auth = true
 ```

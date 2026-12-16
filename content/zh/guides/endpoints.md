@@ -14,24 +14,21 @@ CDKAPI 提供一条 API 线路，按客户端使用的协议配置 Base URL。
 
 ## API 地址
 
-**`https://cdkapi.com`**
+| 节点 | 地址 | 用途 |
+| --- | --- | --- |
+| **推荐节点** | `https://www.cdkapi.com` | 全球可用，Cloudflare 线路 |
+| **CDN 节点** | `https://api.cdk.rest` | CDN 优化线路、加速节点 |
 
-采用 Cloudflare 企业版，全球可访问性与稳定性更佳。
-
----
-
-![官网端点列表中的 API 地址](/img/guides/endpoints-cloudflare-load-balancing.png)
-
-*在官网复制 API 地址（BASE\_URL），再按客户端要求配置。*
+两个节点共用同一套密钥和分组，切换时只换域名，路径规则不变。
 
 ## Base URL 配置
 
-不同协议使用不同路径，以 `https://cdkapi.com` 为例：
+不同协议使用不同路径，以 `https://www.cdkapi.com` 为例：
 
 | 协议 | BASE\_URL | 适用客户端 |
 | --- | --- | --- |
-| Anthropic / Gemini | `https://cdkapi.com` | Claude Code、Gemini CLI |
-| OpenAI 兼容 | `https://cdkapi.com/v1` | Codex、Grok Build |
+| Anthropic / Gemini | `https://www.cdkapi.com` | Claude Code、Gemini CLI |
+| OpenAI 兼容 | `https://www.cdkapi.com/v1` | Codex、Grok Build |
 
 ::: info
 客户端的配置示例请参阅对应的安装教程；API 请求路径（如 `/v1/images/generations`）保持不变。
@@ -45,19 +42,17 @@ CDKAPI 提供一条 API 线路，按客户端使用的协议配置 Base URL。
 2. **检查协议**：Claude Code、Gemini CLI 使用根地址；Codex 的 Base URL 需要带 `/v1`；会自动补路径的客户端按其教程填写。
 3. **使用代理时**：建议将所选端点的域名加入代理白名单，或关闭代理直连。
 
-## 地址填在哪里，如何核对
+## 地址填写和核对
 
-从控制台[总览页的「API 信息」](https://cdkapi.com/dashboard/overview)或本文上方的 API 地址复制。`https://cdkapi.com/dashboard/overview` 是管理页面，不是 API 地址。
-
-“根地址”“Base URL”和“完整请求地址”是不同层级。以同一域名为例：
+从控制台[总览页的「API 信息」](https://cdkapi.com/dashboard/overview)或本文上方的 API 地址复制。
 
 | 用途 | 地址示例 |
 | --- | --- |
-| API 根地址 | `https://cdkapi.com` |
-| OpenAI SDK / Codex 的 Base URL | `https://cdkapi.com/v1` |
-| Chat Completions 完整请求 | `https://cdkapi.com/v1/chat/completions` |
-| Responses 完整请求 | `https://cdkapi.com/v1/responses` |
-| Anthropic Messages 完整请求 | `https://cdkapi.com/v1/messages` |
+| API 根地址 | `https://www.cdkapi.com` |
+| OpenAI SDK / Codex 的 Base URL | `https://www.cdkapi.com/v1` |
+| Chat Completions 完整请求 | `https://www.cdkapi.com/v1/chat/completions` |
+| Responses 完整请求 | `https://www.cdkapi.com/v1/responses` |
+| Anthropic Messages 完整请求 | `https://www.cdkapi.com/v1/messages` |
 
 使用 curl 时填写完整请求地址；使用客户端时按它的字段规则填写。Cherry Studio 当前自定义服务商界面会补全路径，填写根地址后检查请求预览，详见[Cherry Studio 教程](/zh/tools/cherry-studio)。
 
@@ -82,7 +77,7 @@ CDKAPI 提供一条 API 线路，按客户端使用的协议配置 Base URL。
 | 403 或模型不可用 | 分组、模型 ID、地区或客户端限制，结合具体错误文字判断 |
 | 404 | 路径重复、协议选择、模型路由；不要一律当作网络问题 |
 | 429 | 请求频率或服务容量，遵循返回提示并延迟重试 |
-| 5xx | 保存时间和请求标识，查看服务状态，稍后有限重试或提交工单 |
+| 5xx | 保存时间和请求标识，查看服务状态，稍后有限重试或联系客服 |
 
 浏览器直接打开 API 根地址没有聊天结果是正常的；接口通常需要正确方法、鉴权与请求体。根地址能打开也不能证明模型调用成功。
 

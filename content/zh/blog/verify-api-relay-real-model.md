@@ -96,7 +96,7 @@ CDKAPI 的接口与官方格式一致，你可以直接用同一套测试代码�
 两点需要提前知道：
 
 - Claude 接口的 `/v1/messages/count_tokens` 当前未开放，需要核对用量时，以[用量日志](/zh/guides/usage)中的记录为准。
-- 能调用哪些模型取决于密钥绑定的分组，以控制台模型广场里显示的为准，见[模型与分组](/zh/guides/models)。
+- 能调用哪些模型取决于密钥绑定的分组，见[模型与分组](/zh/guides/models)。
 
 想先试一下，可以[注册账号](https://cdkapi.com/sign-up?utm_source=docs&utm_medium=blog&utm_campaign=verify-api-relay-real-model)，创建一个设置了额度上限的密钥，按上面的流程自己验证。
 

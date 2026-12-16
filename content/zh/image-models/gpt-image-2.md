@@ -18,7 +18,7 @@ sort: 0
 
 准备一个支持目标图片模型的 [CDKAPI API Key](/zh/guides/api-keys)，并确认余额和密钥额度足够。在[模型广场](https://cdkapi.com/pricing)核对可用模型及分组；具体名称和价格以当前页面为准。
 
-**API 根地址**：`https://cdkapi.com`。密钥示例 `sk-user-example` 不可直接使用，请换成自己的 Key。
+**API 根地址**：`https://www.cdkapi.com`。密钥示例 `sk-user-example` 不可直接使用，请换成自己的 Key。
 
 ## 方式一：在 Cherry Studio 中使用
 
@@ -28,7 +28,7 @@ sort: 0
 
 | 字段 | 填写内容 |
 | --- | --- |
-| API 地址 | `https://cdkapi.com/v1` |
+| API 地址 | `https://www.cdkapi.com/v1` |
 | API Key | 自己的图片分组 Key，例如 `sk-user-example` |
 
 ![Cherry Studio New API 服务商的 API 地址、密钥和同步模型按钮](/img/gpt-image-2/cherry-provider.jpg)
@@ -65,8 +65,8 @@ sort: 0
 
 | 功能 | 请求地址 | 请求格式 |
 | --- | --- | --- |
-| 文生图 | `https://cdkapi.com/v1/images/generations` | JSON |
-| 图片编辑 | `https://cdkapi.com/v1/images/edits` | multipart/form-data |
+| 文生图 | `https://www.cdkapi.com/v1/images/generations` | JSON |
+| 图片编辑 | `https://www.cdkapi.com/v1/images/edits` | multipart/form-data |
 
 ### 1. 生成图片
 
@@ -84,7 +84,7 @@ sort: 0
 在文件所在目录执行，把示例 Key 换成自己的密钥。Windows PowerShell 中将 `curl` 改成 `curl.exe`。
 
 ```bash
-curl --fail-with-body https://cdkapi.com/v1/images/generations -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @image-request.json -o image-response.json
+curl --fail-with-body https://www.cdkapi.com/v1/images/generations -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @image-request.json -o image-response.json
 ```
 
 ### 2. 将返回数据保存成图片
@@ -110,7 +110,7 @@ print("图片已保存为 result.png")
 将原图命名为 `cat.png` 放在当前目录，执行：
 
 ```bash
-curl --fail-with-body https://cdkapi.com/v1/images/edits -H "Authorization: Bearer sk-user-example" -F "model=gpt-image-2" -F "[email protected]" -F "prompt=把窗外改成下雪的冬日，保留橙色小猫和水彩风格" -F "n=1" -F "size=1024x1024" -o image-response.json
+curl --fail-with-body https://www.cdkapi.com/v1/images/edits -H "Authorization: Bearer sk-user-example" -F "model=gpt-image-2" -F "[email protected]" -F "prompt=把窗外改成下雪的冬日，保留橙色小猫和水彩风格" -F "n=1" -F "size=1024x1024" -o image-response.json
 ```
 
 不要手动设置 multipart 的 `Content-Type`，由 curl 自动生成。请求成功后再次运行 `save-image.py`，新图片会覆盖 `result.png`；需要保留原结果时先改名。

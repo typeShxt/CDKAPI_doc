@@ -32,13 +32,13 @@ sort: 3
 | --- | --- |
 | 提供商名称 | `CDKAPI` |
 | API Key | 自己的 CDKAPI Key，例如 `sk-user-example`（示例不可用） |
-| OpenAI Responses 端点 | `https://cdkapi.com` |
+| OpenAI Responses 端点 | `https://www.cdkapi.com` |
 
 ![Cherry Studio 中添加 OpenAI Responses 端点](/img/guides/cherry-responses.jpg)
 
 *展开“更多设置”，填写 OpenAI Responses，核对 /v1/responses 后点击“添加”。*
 
-GPT 模型选择 **Responses**。本例只填写 **OpenAI Responses**，上方的 OpenAI、Anthropic 留空；请求预览应为 `https://cdkapi.com/v1/responses`。保存后启用该服务商。
+GPT 模型选择 **Responses**。本例只填写 **OpenAI Responses**，上方的 OpenAI、Anthropic 留空；请求预览应为 `https://www.cdkapi.com/v1/responses`。保存后启用该服务商。
 
 其他模型按其协议配置：Claude 使用 Anthropic Messages；需要 Chat Completions 的模型才填写普通 OpenAI 端点。
 

@@ -51,11 +51,7 @@ kimi --version
 
 ## 2. 准备模型与密钥
 
-创建 [CDKAPI API Key](/zh/guides/api-keys)，在[模型广场](https://cdkapi.com/pricing)搜索 `kimi-k3.1-pro`。当前示例分组支持 **Messages**，因此下面使用 **Anthropic Messages** 接口。
-
-![Kimi 模型的分组与 Messages 接口标识](/img/guides/kimi-model-detail.png)
-
-*先看分组支持的接口，再选客户端协议；价格和权限以当前页面为准。*
+创建 [CDKAPI API Key](/zh/guides/api-keys)，在[模型广场](https://cdkapi.com/pricing)搜索 `kimi-k3.1-pro`。当前示例分组支持 **Messages**，因此下面使用 **Anthropic Messages** 接口。分组支持的接口以卡片上的分组信息为准。
 
 ## 3. 配置模型（二选一）
 
@@ -65,7 +61,7 @@ kimi --version
 
 | 设置 | 填写内容 |
 | --- | --- |
-| API 地址 | `https://cdkapi.com` |
+| API 地址 | `https://www.cdkapi.com` |
 | 接口格式 | **Anthropic Messages** |
 | 模型 ID | `kimi-k3.1-pro` |
 
@@ -88,7 +84,7 @@ default_model = "cdkapi/kimi-k3.1-pro"
 
 [providers.cdkapi]
 type = "anthropic"
-base_url = "https://cdkapi.com"
+base_url = "https://www.cdkapi.com"
 api_key = "sk-user-example"
 
 [models."cdkapi/kimi-k3.1-pro"]

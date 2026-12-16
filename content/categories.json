@@ -88,14 +88,14 @@
   "slug": "guides",
   "name": "网站使用说明",
   "icon": "book-open",
-  "sort": 7
+  "sort": 0.5
  },
  {
   "locale": "en",
   "slug": "guides",
   "name": "Website Guide",
   "icon": "book-open",
-  "sort": 7
+  "sort": 0.5
  },
  {
   "locale": "zh",

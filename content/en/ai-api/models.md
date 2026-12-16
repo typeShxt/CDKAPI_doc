@@ -15,13 +15,13 @@ The models you can call depend on the group bound to your key. Query the list be
 **OpenAI format**:
 
 ```bash
-curl https://cdkapi.com/v1/models -H "Authorization: Bearer sk-YOUR_KEY"
+curl https://www.cdkapi.com/v1/models -H "Authorization: Bearer sk-YOUR_KEY"
 ```
 
 **Claude format**: with both `x-api-key` and `anthropic-version`, the list comes back in Claude format.
 
 ```bash
-curl https://cdkapi.com/v1/models \
+curl https://www.cdkapi.com/v1/models \
   -H "x-api-key: sk-YOUR_KEY" \
   -H "anthropic-version: 2023-06-01"
 ```
@@ -29,7 +29,7 @@ curl https://cdkapi.com/v1/models \
 **Gemini format**:
 
 ```bash
-curl "https://cdkapi.com/v1beta/models" -H "x-goog-api-key: sk-YOUR_KEY"
+curl "https://www.cdkapi.com/v1beta/models" -H "x-goog-api-key: sk-YOUR_KEY"
 ```
 
 ## Where the model name goes

@@ -10,7 +10,7 @@ sort: 0
 ::: info
 ### 官方当前状态 {.ignore-header}
 
-2026-11-10 复核：OpenAI 的[配置参考](https://learn.chatgpt.com/docs/config-file/config-reference)仍然列出 `features.context_management.experimental_mode`，但描述已改为「实验性上下文管理设置，该功能目前不可用」，原先介绍这项实验的模型指南章节也已下线。下面的写法仍然有效，但写上之后大概率不会生效。这是 OpenAI 侧的实验开关，与 CDKAPI 的线路和分组无关。
+2026-11-10 复核：OpenAI 的[配置参考](https://learn.chatgpt.com/docs/config-file/config-reference)仍然列出 `features.context_management.experimental_mode`，但描述已改为「实验性上下文管理设置，该功能目前不可用」，原先介绍这项实验的模型指南章节也已下线。下面的写法仍然有效，但写上之后大概率不会生效。
 :::
 
 打开 Codex 的 `config.toml`，在文件顶部、所有 `[配置段]` 之前加上这一行：

@@ -53,7 +53,7 @@ npm install -g @google/gemini-cli
 
 在 CC Switch 左侧选择 **Gemini CLI**，核对导入的地址、密钥与模型，点击 CDKAPI 卡片的 **切换**，直到显示 **使用中**。
 
-地址使用 `https://cdkapi.com`，不带 `/v1`；模型填写密钥分组支持的 Gemini 模型 ID。
+地址使用 `https://www.cdkapi.com`，不带 `/v1`；模型填写密钥分组支持的 Gemini 模型 ID。
 
 ### 3. 启动客户端
 
@@ -85,7 +85,7 @@ mkdir -p ~/.gemini
 **.env**
 
 ```ini
-GOOGLE_GEMINI_BASE_URL=https://cdkapi.com
+GOOGLE_GEMINI_BASE_URL=https://www.cdkapi.com
 GEMINI_API_KEY=your-api-key-here
 GEMINI_MODEL=gemini-4-argon
 ```
@@ -136,7 +136,7 @@ mkdir $env:USERPROFILE\.gemini
 **.env**
 
 ```ini
-GOOGLE_GEMINI_BASE_URL=https://cdkapi.com
+GOOGLE_GEMINI_BASE_URL=https://www.cdkapi.com
 GEMINI_API_KEY=your-api-key-here
 GEMINI_MODEL=gemini-4-argon
 ```

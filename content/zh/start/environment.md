@@ -7,7 +7,7 @@ sort: 4
 
 # 安装前的环境准备
 
-只安装你准备使用的工具需要的依赖。Cherry Studio、CC Switch 等桌面客户端不需要为了聊天额外安装 Node；Claude Code、Codex 可选择官方原生安装，使用 npm 安装时才需要 Node 和 npm。Gemini CLI 的 npm 方式需要 Node.js 20 以上，Claude Code 当前 npm 包需要 Node.js 22 以上。
+只安装你准备使用的工具需要的依赖。Cherry Studio、CC Switch 这类桌面客户端不用装 Node；Claude Code、Codex 用官方原生安装也不用，只有走 npm 才需要 Node 和 npm。Gemini CLI 的 npm 方式要求 Node.js 20 以上，Claude Code 当前 npm 包要求 22 以上。
 
 ## 安装 Node.js 与 npm
 
@@ -75,7 +75,7 @@ Get-Command codex
 | PowerShell 禁止运行 npm.ps1 | 可用 `npm.cmd --version` 确认 npm 本体，再用 `npm.cmd install ...` 执行对应安装命令；组织设备遵循管理员要求 |
 | 安装后仍是旧版本 | 用上面的路径检查定位正在执行的程序，避免同时保留多个相互冲突的安装入口 |
 
-安装、认证和调用错误是三个阶段。求助时提供操作系统、终端、版本、执行命令和错误文字，先移除其中的密钥。
+求助时提供操作系统、终端、版本、执行命令和错误文字，先移除其中的密钥。
 
 ## 下一步
 

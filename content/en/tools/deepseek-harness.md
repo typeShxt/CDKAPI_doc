@@ -33,7 +33,7 @@ Open **Account menu → Settings → Models → Add model provider → Custom mo
 | --- | --- |
 | Provider ID | `cdkapi-example`, or another unused lowercase identifier |
 | Display name | `CDKAPI` |
-| API URL | `https://cdkapi.com/v1` |
+| API URL | `https://www.cdkapi.com/v1` |
 | API protocol | **OpenAI Responses** |
 | API key | Your key; `sk-user-example` is a non-working placeholder |
 

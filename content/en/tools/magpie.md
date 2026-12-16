@@ -69,7 +69,7 @@ For **Codex + GPT Responses**, enter:
 | --- | --- |
 | Name | `CDKAPI` |
 | Protocol | **OpenAI Responses** |
-| Base URL | `https://cdkapi.com/v1` |
+| Base URL | `https://www.cdkapi.com/v1` |
 | API key | Your CDKAPI key, for example `sk-user-replace-with-your-key` |
 
 Use a Responses base ending in `/v1`. For the Cloudflare Enterprise route, replace the hostname with `cdkapi.com`. See [Endpoints](/en/guides/endpoints).
@@ -120,7 +120,7 @@ Open **Providers → Add provider → Custom provider**. Fill in the fields, cli
 | --- | --- |
 | Name | `CDKAPI-Claude` |
 | Protocol | **Anthropic compatible (Messages)** |
-| Base URL | `https://cdkapi.com` |
+| Base URL | `https://www.cdkapi.com` |
 | API key | A key for your Claude group, such as `sk-user-replace-with-your-key` |
 
 Under **Agents → Claude Code**, select a CDKAPI-Claude model. Once connected, open a fresh terminal, run `claude` and send `hi`.

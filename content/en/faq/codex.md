@@ -15,7 +15,7 @@ For help, choose a channel under [pre-sales and after-sales support](/en/faq/gen
 ::: info
 ### Base URL and routes {.ignore-header}
 
-The examples use the API endpoint `https://cdkapi.com/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
+The examples use the API endpoint `https://www.cdkapi.com/v1`. Keep `/v1` and any request path when switching routes. See [API endpoints and Base URL configuration](/en/guides/endpoints).
 :::
 
 ---
@@ -82,7 +82,7 @@ This matches the [Codex setup guide](/en/cli/codex). Choose a model supported by
 
 ::: details What to do about connection failure?
 1. Check if network connection is normal
-2. Confirm `base_url` uses your selected route with `/v1`, such as `https://cdkapi.com/v1` for Mainland China
+2. Confirm `base_url` uses your selected route with `/v1`, such as `https://www.cdkapi.com/v1` for Mainland China
 3. If using a proxy, ensure proxy configuration is correct
 4. Try turning off VPN or proxy and retry
 :::

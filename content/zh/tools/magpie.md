@@ -69,7 +69,7 @@ curl -fsSL https://usemagpie.ai/install.sh | sh
 | --- | --- |
 | 名称 | `CDKAPI` |
 | 协议 | **OpenAI Responses** |
-| Base URL | `https://cdkapi.com/v1` |
+| Base URL | `https://www.cdkapi.com/v1` |
 | API Key | 自己的 CDKAPI 密钥，例如 `sk-user-替换为你的密钥` |
 
 Responses 地址填写到 `/v1`。需要 Cloudflare 企业版线路时，将域名换成 `cdkapi.com`。详见[线路说明](/zh/guides/endpoints)。
@@ -120,7 +120,7 @@ codex
 | --- | --- |
 | 名称 | `CDKAPI-Claude` |
 | 协议 | **Anthropic 兼容（Messages）** |
-| Base URL | `https://cdkapi.com` |
+| Base URL | `https://www.cdkapi.com` |
 | API Key | 对应 Claude 分组的密钥，例如 `sk-user-替换为你的密钥` |
 
 进入 **Agent → Claude Code**，选择 CDKAPI-Claude 下的模型。显示“已接入”后，新开终端运行 `claude`，输入 `hi`。

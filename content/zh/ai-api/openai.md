@@ -16,7 +16,7 @@ CDKAPI 提供 OpenAI 兼容格式的接口，路径和请求体与 OpenAI 官方
 
 | 项目 | 值 |
 | --- | --- |
-| Base URL | `https://cdkapi.com/v1` |
+| Base URL | `https://www.cdkapi.com/v1` |
 | 认证 | 请求头 `Authorization: Bearer sk-YOUR_KEY` |
 
 密钥使用你在 CDKAPI 控制台创建的 API Key，不是 OpenAI 官方的密钥。创建方法见 [API Key 管理](/zh/guides/api-keys)。
@@ -46,7 +46,7 @@ OpenAI 格式的 Base URL **需要带 `/v1`**，这一点和 Claude、Gemini 格
 把 `MODEL_NAME` 换成你的分组下可用的模型名：
 
 ```bash
-curl https://cdkapi.com/v1/chat/completions \
+curl https://www.cdkapi.com/v1/chat/completions \
   -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model": "MODEL_NAME", "messages": [{"role": "user", "content": "你好"}]}'
@@ -68,7 +68,7 @@ curl https://cdkapi.com/v1/chat/completions \
 GPT 模型优先使用 Responses 格式，Codex 也走这个接口。分组页会标注模型支持的接口格式，详见[模型与分组](/zh/guides/models)。
 
 ```bash
-curl https://cdkapi.com/v1/responses \
+curl https://www.cdkapi.com/v1/responses \
   -H "Authorization: Bearer sk-YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model": "MODEL_NAME", "input": "你好"}'

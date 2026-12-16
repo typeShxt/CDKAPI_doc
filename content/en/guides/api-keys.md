@@ -11,25 +11,29 @@ Prepare your [account credit](/en/guides/wallet) and choose a [model and group](
 
 ## Create a key
 
-1. Open [API Keys](https://cdkapi.com/keys) and click Create Key.
-2. Give it a recognizable name such as `my-editor`. Separate clients can use separate keys.
-3. Check the quota setting. The current form defaults to Unlimited; uncheck it and enter a ceiling if you want a key spending limit.
-4. Search for a model or group, read its protocol, client restrictions, usage conditions and cost, then select one group.
-5. Review the selection and create the key. Use Copy in the success dialog or key list to obtain it.
+1. Open [API Keys](https://cdkapi.com/keys) and click Create API Key.
+2. Pick a scope: Model only for model calls, Data query only for data endpoints.
+3. Give it a name such as `my-editor`. Separate clients can use separate keys, which makes failures easier to trace.
+4. Choose a group. Each option shows its multiplier and what it is for; leave the default if unsure.
+5. Set an expiry if you need one. Unlimited quota is on by default; turn it off to enter a ceiling.
+6. Expand Advanced settings to restrict models, allowlist IPs, or create several keys at once.
+7. Click Create Key, then copy it from the dialog or the list.
 
-**Success check:** the key appears in the list with the intended group and is enabled. You must select a group before creating it.
+**Success check:** the key appears in the list with the right scope, group and status. The name is the only required field.
 
-![CDKAPI key creation form with name, quota and group selection](/img/guides/create-api-key.jpg)
+The list shows name, key, status, quota (USD), group, IP restrictions, created time and expiry. The quota is a separate USD ceiling from your account balance. Empty IP restrictions or expiry means no limit.
 
-*Figure 1: Name the key, check its quota and choose a group before creating it.*
+![CDKAPI key creation dialog with scope, name, group, expiry and quota](/img/guides/create-api-key.png)
 
-### Review the selected group
+*Figure 1: Scope, name, group, expiry and unlimited quota all live in one dialog.*
 
-Selecting a group reveals its protocol, usage conditions and multiplier on the right, with the current selection at the bottom. Confirm client compatibility and usage restrictions before creating the key. The screenshot illustrates selection, not a group recommendation.
+### Choosing a group
 
-![Selected group with protocol, usage restrictions and multiplier](/img/guides/key-group.jpg)
+Each option in the dropdown shows its multiplier and a short description, such as "CCMAX 1.75x, recommended for Claude Code". The group decides which models the key can reach; the multiplier decides the price. Leave the default if unsure — you can change it later.
 
-*Figure 2: The highlighted row, detail panel and bottom selection should agree.*
+![Key group dropdown with multiplier and purpose for each group](/img/guides/key-group.png)
+
+*Figure 2: The dropdown lists the multiplier and purpose of each group.*
 
 ## Copy into a client
 
@@ -41,13 +45,9 @@ Send a short test message and check [usage logs](/en/guides/usage) after a norma
 
 Use Edit on the key card to change its name, quota or group. Each key binds to one group. After a switch, new requests use the new group's model range and pricing; the client's previous model or protocol may no longer match.
 
-The quota is a cumulative spending ceiling, not a per-request budget or a recharge action. Review used credit before setting a limit. Unlimited keys still depend on account balance.
+The quota is a cumulative spending ceiling, not a per-request budget or a recharge action. Review used credit before setting a limit. Keys still depend on account balance even with a ceiling set.
 
 **Success check:** the card shows the saved settings. After a group switch, check the client's model and protocol again.
-
-![Quota input enabled after unchecking Unlimited](/img/guides/key-quota.jpg)
-
-*Figure 3: Uncheck Unlimited to edit the ceiling. The displayed 10 is a form example, not free credit.*
 
 ## Disable, restore or replace a key
 
@@ -55,7 +55,7 @@ The quota is a cumulative spending ceiling, not a per-request budget or a rechar
 - To retire a key, migrate every client before deleting it. Deletion is not a pause control.
 - If a key may be exposed, disable it immediately, create a replacement, update all clients, and review unexpected usage. Delete the old key after migration.
 
-Never include full keys in screenshots, tickets, chats or public code. Avoid surrounding spaces when pasting; share only redacted identifiers when reporting errors.
+Never include full keys in screenshots, support chats, group chats or public code. Avoid surrounding spaces when copying; share only redacted identifiers when reporting errors.
 
 ## Troubleshooting
 

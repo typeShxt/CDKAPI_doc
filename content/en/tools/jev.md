@@ -47,7 +47,7 @@ Save this as `jev-request.json`:
 Replace `sk-user-example` with your CDKAPI key and run in the file’s directory. In Windows PowerShell, use `curl.exe` instead of `curl`.
 
 ```bash
-curl https://cdkapi.com/v1/systemone -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @jev-request.json
+curl https://www.cdkapi.com/v1/systemone -H "Authorization: Bearer sk-user-example" -H "Content-Type: application/json" --data-binary @jev-request.json
 ```
 
 Read `answers.team.choice` for the selected team, `answers.team.probabilities` for probabilities and `usage` for tokens. Response keys match your question names. The returned `model` may resolve `jev-latest` to a concrete version.

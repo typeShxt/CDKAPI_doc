@@ -15,7 +15,7 @@ sort: 3
 ::: info
 ### Base URL 与线路 {.ignore-header}
 
-本文统一使用 API 地址 `https://cdkapi.com`。切换线路时保留具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
+本文统一使用 API 地址 `https://www.cdkapi.com`。切换线路时保留具体请求路径。详见[API 线路与 Base URL 配置](/zh/guides/endpoints)。
 :::
 
 ---
@@ -68,6 +68,6 @@ Gemini 模型通常没有内置联网能力。如需联网功能，可以：
 
 ::: details 连接超时怎么办？
 1. 检查网络连接是否正常
-2. 确认 `GOOGLE_GEMINI_BASE_URL` 与所选线路的根地址一致，例如大陆线路 `https://cdkapi.com`
+2. 确认 `GOOGLE_GEMINI_BASE_URL` 与所选线路的根地址一致，例如大陆线路 `https://www.cdkapi.com`
 3. 如果使用代理，确保代理配置正确
 :::
