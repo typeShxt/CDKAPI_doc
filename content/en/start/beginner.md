@@ -1,6 +1,8 @@
 ---
 title: "Beginner: Your First AI Chat"
+seoTitle: "Beginner Guide: Your First AI Chat Step by Step | CDKAPI"
 summary: "No API or command-line experience needed: learn about keys, models, groups and credits, send your first chat in Cherry Studio and check its cost."
+keywords: "ai api beginner, claude code sign up, first ai chat, api tutorial"
 icon: message-circle
 sort: 1
 ---

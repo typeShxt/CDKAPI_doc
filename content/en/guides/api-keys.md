@@ -1,6 +1,8 @@
 ---
 title: "API Key Management"
+seoTitle: "API Key Management: Create, Group and Quota Settings | CDKAPI"
 summary: "Create and copy a CDKAPI API key, pick a group and quota ceiling for Claude Code, Codex and Gemini, and disable, restore or replace an exposed credential."
+keywords: "api key, cdkapi api key, claude code api key, api key management"
 icon: key-round
 sort: 4
 ---

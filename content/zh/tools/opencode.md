@@ -1,6 +1,8 @@
 ---
 title: "OpenCode CLI 安装配置"
+seoTitle: "OpenCode CLI 安装配置 | CDKAPI"
 summary: "安装 OpenCode V2 并接入 CDKAPI：配置服务商、API Key 与模型名两种方式任选其一，启动后发送第一条消息验证，并排查常见报错。"
+keywords: "opencode，opencode cli，opencode 安装，opencode api，opencode 配置"
 icon: brands/opencode-app.png
 sort: 1
 ---

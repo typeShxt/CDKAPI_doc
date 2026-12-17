@@ -1,6 +1,8 @@
 ---
 title: "gpt-image-2（OpenAI）"
+seoTitle: "gpt-image-2 使用教程 | CDKAPI"
 summary: "通过 Cherry Studio 或直接调用 API 两种方式使用 gpt-image-2 生成与编辑图片，附实际操作截图、参数说明与计费方式。"
+keywords: "gpt-image-2，gpt image 2 api，openai 生图，gpt-image-2 教程"
 icon: brands/openai.svg
 sort: 0
 ---

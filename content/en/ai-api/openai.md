@@ -2,6 +2,7 @@
 title: "OpenAI-compatible API"
 seoTitle: "OpenAI-compatible API via CDKAPI: GPT Setup Guide"
 summary: "Call GPT and other models through CDKAPI's OpenAI-compatible API: base URL, auth, Chat Completions and Responses examples, streaming and error fixes."
+keywords: "gpt api proxy, openai compatible api, chat completions, responses api"
 icon: braces
 sort: 0
 ---

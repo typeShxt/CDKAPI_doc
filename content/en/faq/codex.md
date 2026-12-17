@@ -2,6 +2,7 @@
 title: "Codex"
 seoTitle: "Codex FAQ: 401 Errors and Config Issues"
 summary: "Diagnose Codex connection timeouts, 401 authentication failures, unavailable models and config files that never take effect, plus tips and billing questions."
+keywords: "codex errors, codex 401, codex faq"
 icon: brands/codex-color.svg
 sort: 2
 ---

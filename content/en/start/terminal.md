@@ -1,6 +1,8 @@
 ---
 title: "Terminal Basics: Your First Command Line"
+seoTitle: "Terminal Basics: First Command Line on macOS and Windows | CDKAPI"
 summary: "A first-time guide to macOS Terminal and Windows PowerShell, with a safe practice exercise before configuring an AI tool."
+keywords: "terminal basics, command line, macos terminal, powershell"
 icon: square-terminal
 sort: 3
 ---

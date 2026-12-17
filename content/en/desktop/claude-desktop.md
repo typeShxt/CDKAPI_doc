@@ -1,6 +1,8 @@
 ---
 title: "Claude Desktop Setup"
+seoTitle: "Claude Desktop Setup: Connect Claude Desktop to CDKAPI"
 summary: "Add CDKAPI to Claude Desktop with CC Switch: prepare an API key, fetch the available Claude models, switch profiles and restart, then check your usage."
+keywords: "claude desktop, claude desktop setup, claude desktop config"
 icon: brands/claude-color.svg
 sort: 0
 ---

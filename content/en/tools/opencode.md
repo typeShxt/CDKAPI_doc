@@ -1,6 +1,8 @@
 ---
 title: "OpenCode CLI Setup"
+seoTitle: "OpenCode CLI Setup: Connect to CDKAPI and Models | CDKAPI"
 summary: "Install OpenCode V2 and point it at CDKAPI: configure the provider, API key and model name either way, send a first message to verify, and fix common errors."
+keywords: "opencode, opencode cli, opencode install, opencode api, opencode setup"
 icon: brands/opencode-app.png
 sort: 1
 ---

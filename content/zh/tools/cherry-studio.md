@@ -1,6 +1,8 @@
 ---
 title: "Cherry Studio 对话配置"
+seoTitle: "Cherry Studio 配置：接入中转站 | CDKAPI"
 summary: "在 Cherry Studio 里添加 CDKAPI 服务商：填写 API 地址与密钥、拉取模型列表、完成首次文本对话，并排查模型不显示或鉴权失败等报错。"
+keywords: "cherry studio，cherry studio 配置，cherry studio api，cherry studio 教程"
 icon: brands/cherrystudio-color.svg
 sort: 3
 ---

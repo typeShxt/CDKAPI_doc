@@ -1,6 +1,8 @@
 ---
 title: "Cherry Studio Chat Setup"
+seoTitle: "Cherry Studio Setup: Connect to CDKAPI and Chat | CDKAPI"
 summary: "Add a CDKAPI provider in Cherry Studio: enter the endpoint and API key, fetch the model list, hold a first conversation, and fix missing models or auth."
+keywords: "cherry studio, cherry studio setup, cherry studio api, cherry studio tutorial"
 icon: brands/cherrystudio-color.svg
 sort: 3
 ---

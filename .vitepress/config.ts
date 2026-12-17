@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig, type DefaultTheme, type HeadConfig } from 'vitepress'
-import { cardsPlugin, stepsAndTabsPlugin } from './cards'
+import { cardsPlugin, groupPlugin, stepsAndTabsPlugin } from './cards'
 
 const SITE_URL = 'https://doc.cdkapi.com'
 const LOCALE_LANG: Record<string, string> = { zh: 'zh-CN', en: 'en-US' }
@@ -162,6 +162,9 @@ export default defineConfig({
       if (dflt) head.push(['link', { rel: 'alternate', hreflang: 'x-default', href: dflt.href }])
     }
     const lang = pageData.relativePath.startsWith('en/') ? 'en_US' : 'zh_CN'
+    const fm = pageData.frontmatter
+    const keywords = typeof fm.keywords === 'string' ? fm.keywords.trim() : ''
+    const ogImage = `${SITE_URL}/img/og-docs.png`
     head.push(
       ['meta', { property: 'og:type', content: 'article' }],
       ['meta', { property: 'og:site_name', content: 'CDKAPI' }],
@@ -169,10 +172,52 @@ export default defineConfig({
       ['meta', { property: 'og:title', content: title }],
       ['meta', { property: 'og:description', content: description }],
       ['meta', { property: 'og:url', content: `${SITE_URL}${canonicalPath(rel)}` }],
-      ['meta', { name: 'twitter:card', content: 'summary' }],
+      ['meta', { property: 'og:image', content: ogImage }],
+      ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+      ['meta', { name: 'twitter:image', content: ogImage }],
     )
+    if (keywords) head.push(['meta', { name: 'keywords', content: keywords }])
+    if (rel === 'zh/start/introduction.md' || rel === 'en/start/introduction.md') {
+      const homeUrl = `${SITE_URL}${canonicalPath(rel)}`
+      head.push([
+        'script',
+        { type: 'application/ld+json' },
+        JSON.stringify({
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'Organization',
+              '@id': 'https://cdkapi.com/#organization',
+              name: 'CDKAPI',
+              url: 'https://cdkapi.com',
+              logo: `${SITE_URL}/logo.png`,
+            },
+            {
+              '@type': 'WebSite',
+              name: 'CDKAPI 开发者文档',
+              url: homeUrl,
+              inLanguage: LOCALE_LANG[rel.slice(0, 2)],
+              publisher: { '@id': 'https://cdkapi.com/#organization' },
+            },
+          ],
+        }),
+      ])
+    } else if (!isBlogPost(rel)) {
+      head.push([
+        'script',
+        { type: 'application/ld+json' },
+        JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'TechArticle',
+          headline: title,
+          description,
+          inLanguage: LOCALE_LANG[rel.slice(0, 2)],
+          mainEntityOfPage: `${SITE_URL}${canonicalPath(rel)}`,
+          author: { '@type': 'Organization', name: 'CDKAPI', url: 'https://cdkapi.com' },
+        }),
+      ])
+    }
     if (isBlogPost(rel)) {
-      const fm = pageData.frontmatter
       const url = `${SITE_URL}${canonicalPath(rel)}`
       head.push(
         ['meta', { property: 'article:published_time', content: String(fm.date) }],
@@ -232,6 +277,7 @@ export default defineConfig({
       md.set({ html: false })
       md.use(cardsPlugin, cardIcons)
       md.use(stepsAndTabsPlugin)
+      md.use(groupPlugin)
     },
   },
   // Dev server port. Override with `PORT=xxxx bun run dev`. Default avoids Vite's 5173.

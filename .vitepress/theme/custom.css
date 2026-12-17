@@ -598,6 +598,95 @@ html {
 }
 .vp-doc .cdk-cards-list > a.cdk-card + a.cdk-card { margin-top: 0; }
 
+/* ---------- ::: group (model group cards) ---------- */
+.vp-doc .cdk-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 16px 0;
+}
+.vp-doc .cdk-group {
+  padding: 18px 20px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 12px;
+  background-color: var(--vp-c-bg-elv);
+}
+.cdk-group-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.cdk-group-name {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 12px;
+  border-radius: 999px;
+  background-color: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+.cdk-group-ratio {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background-color: var(--vp-c-default-soft);
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+.vp-doc .cdk-group-body > p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--vp-c-text-2);
+}
+.vp-doc .cdk-group-body > p:first-child {
+  margin-top: 0;
+}
+.vp-doc .cdk-group-body > p.cdk-group-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--vp-c-divider);
+}
+.vp-doc .cdk-group-body strong {
+  flex: 0 0 100%;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--vp-c-text-3);
+}
+.vp-doc .cdk-group-body code {
+  display: inline-block;
+  margin: 0;
+  padding: 2px 9px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 6px;
+  background-color: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+.vp-doc .cdk-group-body > p.cdk-group-models {
+  gap: 6px;
+}
+.vp-doc .cdk-group-models strong {
+  grid-column: auto;
+}
+.vp-doc .cdk-group-models code {
+  min-width: 0;
+}
+@media (max-width: 640px) {
+  .vp-doc .cdk-group { padding: 16px; }
+}
+
 /* The reference site shows no "#" permalink next to headings. */
 .vp-doc .header-anchor {
   display: none;

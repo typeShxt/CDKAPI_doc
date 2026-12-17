@@ -2,6 +2,7 @@
 title: "Codex Setup"
 seoTitle: "Codex Setup: Connect Codex to GPT API | CDKAPI"
 summary: "Install Codex on Windows, macOS or Linux and point it at CDKAPI: import a profile with CC Switch or write the config by hand, then verify a first request."
+keywords: "codex setup, codex install, codex cli, codex api, codex gateway"
 icon: brands/codex-color.svg
 sort: 2
 ---

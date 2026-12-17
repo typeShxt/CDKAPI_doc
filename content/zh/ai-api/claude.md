@@ -2,6 +2,7 @@
 title: "Claude 接口"
 seoTitle: "Claude API 中转接入教程 | CDKAPI"
 summary: "通过 CDKAPI 的 Claude API 中转调用 Claude 模型：Messages 接口地址、认证请求头、cURL 示例、模型列表查询与常见报错排查。"
+keywords: "claude api 中转，claude api，claude 接口，claude api 教程"
 icon: braces
 sort: 1
 ---

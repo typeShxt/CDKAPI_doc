@@ -1,6 +1,8 @@
 ---
 title: "Refunds"
+seoTitle: "Refunds: Order Check and Refund Requests | CDKAPI"
 summary: "Check a recharge order and find out why credit has not arrived, contact support about a refund within the applicable scope, and follow review and arrival."
+keywords: "cdkapi refund, missing credit, order history, refund request"
 icon: file-text
 sort: 11
 ---

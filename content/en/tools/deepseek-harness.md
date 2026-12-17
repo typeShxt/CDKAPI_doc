@@ -1,6 +1,8 @@
 ---
 title: "DeepSeek Harness · Codex Setup"
+seoTitle: "DeepSeek Harness · Codex Setup: Connect Codex Models | CDKAPI"
 summary: "Use CDKAPI Codex models in DSH through a custom model API or CC Switch, with OpenAI Responses and model-list fetching."
+keywords: "deepseek harness, codex setup, deepseek claude code"
 icon: brands/deepseek-color.svg
 sort: 2
 ---

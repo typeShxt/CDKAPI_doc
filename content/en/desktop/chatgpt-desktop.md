@@ -2,6 +2,7 @@
 title: "ChatGPT Desktop Setup"
 seoTitle: "ChatGPT Desktop: Connect to ChatGPT API | CDKAPI"
 summary: "Configure CDKAPI Responses models for ChatGPT Desktop versions using Codex configuration, through CC Switch or config.toml."
+keywords: "chatgpt desktop, chatgpt desktop setup, chatgpt api, chatgpt desktop config"
 icon: brands/chatgpt-desktop.png
 sort: 2
 ---

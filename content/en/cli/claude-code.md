@@ -2,6 +2,7 @@
 title: "Claude Code Setup"
 seoTitle: "Claude Code Setup: Connect to the Claude API Gateway | CDKAPI"
 summary: "Install Claude Code on Windows, macOS or Linux and point it at CDKAPI: import a profile with CC Switch or configure by hand, set up VS Code and verify."
+keywords: "claude code setup, claude code install, claude code api, claude code proxy, claude code gateway"
 icon: brands/claude-color.svg
 sort: 1
 ---

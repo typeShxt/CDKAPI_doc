@@ -1,6 +1,8 @@
 ---
 title: "Codex Context Management"
+seoTitle: "Codex Context Management: Setup and Status | CDKAPI"
 summary: "How to enable experimental Codex context management: the exact setting, where the config file lives, and what OpenAI marking it unavailable means for you."
+keywords: "codex context management, codex config, codex setup"
 icon: brands/codex-color.svg
 sort: 0
 ---

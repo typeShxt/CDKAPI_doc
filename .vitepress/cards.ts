@@ -1,5 +1,116 @@
 import type MarkdownIt from 'markdown-it'
 
+// `::: group CCMAX ×1.75` renders a bordered group card. The first paragraph is
+// the group description; the rest is normal markdown (protocol and model chips).
+export function groupPlugin(md: MarkdownIt) {
+  md.block.ruler.before(
+    'fence',
+    'cdk_group',
+    (state, startLine, endLine, silent) => {
+      if (state.sCount[startLine] - state.blkIndent >= 4) return false
+      const lineAt = (n: number) => state.src.slice(state.bMarks[n] + state.tShift[n], state.eMarks[n]).trim()
+      const m = /^:::\s*group\s+(.+)$/.exec(lineAt(startLine))
+      if (!m) return false
+      if (silent) return true
+      let next = startLine + 1
+      while (next < endLine && lineAt(next) !== ':::') next++
+      if (next >= endLine) return false
+
+      const raw = m[1].trim()
+      const rm = /^(.*?)\s+([×x*][\d.]+)$/.exec(raw)
+      const name = rm ? rm[1] : raw
+      const ratio = rm ? rm[2].replace(/^[x*]/, '×') : ''
+
+      const open = state.push('cdk_group_open', 'div', 1)
+      open.block = true
+      open.map = [startLine, next]
+      open.meta = { name, ratio }
+      const oldParent = state.parentType
+      const oldMax = state.lineMax
+      state.parentType = 'cdk_group' as typeof state.parentType
+      state.lineMax = next
+      state.md.block.tokenize(state, startLine + 1, next)
+      state.parentType = oldParent
+      state.lineMax = oldMax
+      const close = state.push('cdk_group_close', 'div', -1)
+      close.block = true
+      state.line = next + 1
+      return true
+    },
+    { alt: ['paragraph', 'reference', 'blockquote', 'list'] },
+  )
+
+  // `::: groups` lays the group cards out in a responsive grid.
+  md.block.ruler.before(
+    'fence',
+    'cdk_groups',
+    (state, startLine, endLine, silent) => {
+      if (state.sCount[startLine] - state.blkIndent >= 4) return false
+      const lineAt = (n: number) => state.src.slice(state.bMarks[n] + state.tShift[n], state.eMarks[n])
+      if (!/^:::\s*groups\s*$/.test(lineAt(startLine))) return false
+      if (silent) return true
+      let next = startLine + 1
+      let depth = 0
+      for (; next < endLine; next++) {
+        const c = /^(:{3,})\s*(.*?)\s*$/.exec(lineAt(next))
+        if (!c) continue
+        if (c[2] && c[1].length === 3) depth++
+        else if (!c[2] && c[1].length === 3) {
+          if (depth === 0) break
+          depth--
+        }
+      }
+      if (next >= endLine) return false
+      const open = state.push('cdk_groups_open', 'div', 1)
+      open.block = true
+      open.map = [startLine, next]
+      const oldParent = state.parentType
+      const oldMax = state.lineMax
+      state.parentType = 'cdk_groups' as typeof state.parentType
+      state.lineMax = next
+      state.md.block.tokenize(state, startLine + 1, next)
+      state.parentType = oldParent
+      state.lineMax = oldMax
+      const close = state.push('cdk_groups_close', 'div', -1)
+      close.block = true
+      state.line = next + 1
+      return true
+    },
+    { alt: ['paragraph', 'reference', 'blockquote', 'list'] },
+  )
+  md.renderer.rules.cdk_groups_open = () => '<div class="cdk-groups">\n'
+  md.renderer.rules.cdk_groups_close = () => '</div>\n'
+
+  // Inline children are built in the core pass, so classify the labelled rows here.
+  md.core.ruler.push('cdk_group_rows', (state) => {
+    const tokens = state.tokens
+    let inside = 0
+    for (let i = 0; i < tokens.length; i++) {
+      const t = tokens[i]
+      if (t.type === 'cdk_group_open') { inside++; continue }
+      if (t.type === 'cdk_group_close') { inside--; continue }
+      if (!inside || t.type !== 'paragraph_open') continue
+      const children = tokens[i + 1]?.children ?? []
+      let label = ''
+      let inStrong = false
+      for (const c of children) {
+        if (c.type === 'strong_open') inStrong = true
+        else if (c.type === 'strong_close') inStrong = false
+        else if (inStrong) label += c.content
+      }
+      if (!label.trim()) continue
+      t.attrSet('class', /^(模型|Models)/i.test(label.trim()) ? 'cdk-group-row cdk-group-models' : 'cdk-group-row')
+    }
+  })
+
+  md.renderer.rules.cdk_group_open = (tokens, i) => {
+    const { name, ratio } = tokens[i].meta as { name: string; ratio: string }
+    const badge = ratio ? `<span class="cdk-group-ratio">${md.utils.escapeHtml(ratio)}</span>` : ''
+    return `<div class="cdk-group"><div class="cdk-group-head"><span class="cdk-group-name">${md.utils.escapeHtml(name)}</span>${badge}</div><div class="cdk-group-body">\n`
+  }
+  md.renderer.rules.cdk_group_close = () => '</div></div>\n'
+}
+
 // `::: cards` wraps a bullet list. Each item `- [Title](link)：description`
 // becomes a clickable card; the icon comes from the target page's `icon:`
 // frontmatter (generate.mjs writes the link -> icon HTML map to icons.json).

@@ -1,6 +1,8 @@
 ---
 title: "Cubenceline 安装配置"
+seoTitle: "Cubenceline 安装配置 | CDKAPI"
 summary: "安装 Cubenceline，在 Claude Code 状态栏显示余额与用量：写入状态栏配置、重启客户端生效，并排查不显示或数据不更新的常见原因。"
+keywords: "cubenceline，claude code 状态栏，claude code 用量"
 icon: square-terminal
 sort: 9
 ---

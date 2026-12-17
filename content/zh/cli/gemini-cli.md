@@ -1,7 +1,8 @@
 ---
 title: "Gemini CLI 安装配置"
-seoTitle: "Gemini CLI 安装配置：接入 Gemini 中转站 | CDKAPI"
+seoTitle: "Gemini CLI 安装配置：接入中转站 | CDKAPI"
 summary: "安装 Gemini CLI 并接入 CDKAPI 的 Gemini 中转站：CC Switch 一键导入或手动写配置，填好 Base URL 与 API Key。"
+keywords: "gemini 中转站，gemini 中转，gemini cli 安装，gemini cli 配置"
 icon: brands/gemini-color.svg
 sort: 7
 ---

@@ -1,6 +1,8 @@
 ---
 title: "Jev guide"
+seoTitle: "Jev Guide: Call Structured Decision Models via API | CDKAPI"
 summary: "Call Jev structured decisions through the System One API — choices, yes/no judgments and scores — and read probabilities, usage and cost in your own app."
+keywords: "jev, typesafe jev, structured decisions, system one api"
 icon: brands/jev-typesafe.png
 sort: 5
 ---

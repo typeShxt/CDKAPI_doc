@@ -1,6 +1,8 @@
 ---
 title: "OpenClaw Setup"
+seoTitle: "OpenClaw Setup: Install and Connect to CDKAPI | CDKAPI"
 summary: "Install OpenClaw and point it at CDKAPI: create a Telegram bot, get an API key, write the model and Base URL config, then pair the bot and send a message."
+keywords: "openclaw, openclaw install, openclaw setup, openclaw gateway, openclaw ai"
 icon: brands/openclaw-color.svg
 sort: 4
 ---

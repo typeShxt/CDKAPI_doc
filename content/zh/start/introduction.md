@@ -1,7 +1,8 @@
 ---
 title: "平台介绍"
-seoTitle: "AI API 中转站：一个 Key 调用 Claude、GPT、Gemini | CDKAPI"
+seoTitle: "AI API 中转站：一个 Key 调用多模型 | CDKAPI"
 summary: "CDKAPI 是 AI API 中转站：一个 Key 调用 Claude、GPT、Gemini 等模型，统一管理密钥、额度与计费，从零基础教程开始接入。"
+keywords: "中转站，api中转站，ai中转站，中转站api，大模型中转站，ai api 中转站"
 icon: compass
 sort: 0
 ---

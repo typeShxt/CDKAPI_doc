@@ -1,6 +1,8 @@
 ---
 title: "Antigravity CLI Setup"
+seoTitle: "Antigravity CLI Setup: Connect to CDKAPI Gemini | CDKAPI"
 summary: "Install agy, configure the CDKAPI native Gemini gateway in config.json, check models and verify your first conversation."
+keywords: "antigravity cli, antigravity setup, antigravity cli install, antigravity config"
 icon: brands/antigravity.png
 sort: 5
 ---

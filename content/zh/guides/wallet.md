@@ -1,6 +1,8 @@
 ---
 title: "充值与额度"
+seoTitle: "充值与额度：余额、充值方式与兑换码 | CDKAPI"
 summary: "查看 CDKAPI 账户余额与交易记录，分清账户额度和密钥限额，完成充值、兑换码兑换并处理未到账。"
+keywords: "cdkapi 充值，余额，兑换码，充值未到账"
 icon: wallet
 sort: 3
 ---

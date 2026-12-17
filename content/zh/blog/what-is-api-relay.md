@@ -1,7 +1,8 @@
 ---
 title: "什么是 AI 中转站？"
-seoTitle: "什么是 AI 中转站？API 中转站的原理与选择要点 | CDKAPI"
+seoTitle: "什么是 AI 中转站？原理与选择要点 | CDKAPI"
 summary: "AI 中转站（API 中转站）是什么、怎么工作、适合谁，使用时有哪些风险，以及选择时该看哪些指标。"
+keywords: "ai中转站，中转站是什么，api中转站，什么是中转站"
 date: "2026-12-11"
 updated: "2026-12-11"
 author: "CDKAPI 团队"

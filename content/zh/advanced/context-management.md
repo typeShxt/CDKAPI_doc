@@ -1,6 +1,8 @@
 ---
 title: "Codex 上下文管理"
+seoTitle: "Codex 上下文管理：开启方法与配置说明 | CDKAPI"
 summary: "Codex 的实验性上下文管理怎么开：配置写在哪一行、文件放在什么位置、它想解决什么问题，以及官方把这个实验标记为暂不可用之后该怎么判断。"
+keywords: "codex 上下文管理，codex context management，codex 配置"
 icon: brands/codex-color.svg
 sort: 0
 ---

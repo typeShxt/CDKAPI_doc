@@ -1,6 +1,8 @@
 ---
 title: "总览"
+seoTitle: "CDKAPI 使用说明：控制台与使用流程 | CDKAPI"
 summary: "CDKAPI 控制台的完整使用说明：注册登录、充值与额度、API Key 与分组、模型与线路选择，以及用量查询、退款咨询与客服支持。"
+keywords: "cdkapi 使用说明，cdkapi 教程，控制台，网站使用说明"
 icon: book-open
 sort: 0
 ---

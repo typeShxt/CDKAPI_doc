@@ -2,6 +2,7 @@
 title: "线路说明"
 seoTitle: "API 中转地址与 Base URL 配置说明 | CDKAPI"
 summary: "CDKAPI 的 API 中转地址说明：Claude、OpenAI、Gemini 三种协议各自该填哪个 Base URL，以及旧地址失效后如何排查。"
+keywords: "api中转，中转api，api 中转站，base url，线路说明"
 icon: network
 sort: 6
 ---

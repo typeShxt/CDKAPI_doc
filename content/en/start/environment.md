@@ -1,6 +1,8 @@
 ---
 title: "Environment Setup & Troubleshooting"
+seoTitle: "Environment Setup: Node.js, npm and PATH Troubleshooting | CDKAPI"
 summary: "Install Node.js and npm, check that versions and PATH point at the right binary, learn where config files live and how they merge, and fix install errors."
+keywords: "node.js install, npm, path, install errors"
 icon: wrench
 sort: 4
 ---

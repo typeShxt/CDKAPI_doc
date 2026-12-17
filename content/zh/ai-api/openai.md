@@ -2,6 +2,7 @@
 title: "OpenAI 兼容接口"
 seoTitle: "GPT API 中转：OpenAI 兼容接口 | CDKAPI"
 summary: "通过 CDKAPI 的 GPT API 中转调用 OpenAI 兼容接口：Chat Completions 与 Responses 的地址、认证、cURL 示例、流式输出与常见报错。"
+keywords: "gpt api 中转，openai 兼容接口，chat completions，responses api"
 icon: braces
 sort: 0
 ---

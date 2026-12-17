@@ -1,6 +1,8 @@
 ---
 title: "Grok Build Setup"
+seoTitle: "Grok Build Setup: Connect to CDKAPI | CDKAPI"
 summary: "Install Grok Build and point it at CDKAPI: prepare an API key, set the Base URL and model name, verify a first request, then tune reasoning effort."
+keywords: "grok build, grok build setup, grok api, grok build install"
 icon: brands/grok.svg
 sort: 8
 ---

@@ -1,6 +1,8 @@
 ---
 title: "Antigravity Desktop 桌面配置"
+seoTitle: "Antigravity Desktop 配置 | CDKAPI"
 summary: "安装 Antigravity 桌面客户端，配置 CDKAPI Gemini 网关，选择模型并发送第一条消息，配有真实操作截图。"
+keywords: "antigravity desktop，antigravity 桌面版，antigravity 配置，antigravity 安装"
 icon: brands/antigravity.png
 sort: 1
 ---

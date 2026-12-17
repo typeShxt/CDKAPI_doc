@@ -1,6 +1,8 @@
 ---
 title: "Import & Switch with CC Switch"
+seoTitle: "CC Switch: Import Claude Code, Codex and Gemini Configs | CDKAPI"
 summary: "Import Claude Code, Codex and Gemini profiles from the CDKAPI dashboard with CC Switch: set a default model, confirm the protocol, then verify a request."
+keywords: "cc switch, cc switch install, cc switch setup, codex cc switch, claude code switch"
 icon: brands/cc-switch.png
 sort: 0
 ---

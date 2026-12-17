@@ -1,7 +1,8 @@
 ---
 title: "Python、Node.js 与 cURL"
-seoTitle: "Python、Node.js 调用 API 中转 | CDKAPI"
+seoTitle: "Python 与 Node.js 调用 API | CDKAPI"
 summary: "用 OpenAI 官方 Python、Node.js SDK 接入 CDKAPI：只改 Base URL 与密钥，附环境变量写法、流式输出示例与常见报错排查。"
+keywords: "openai sdk，python openai，nodejs openai，curl api"
 icon: package
 sort: 0
 ---

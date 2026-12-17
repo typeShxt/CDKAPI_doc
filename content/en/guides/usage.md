@@ -1,6 +1,8 @@
 ---
 title: "Usage & Troubleshooting"
-summary: "Find the tokens and real cost of a single request, query balance and key quota through the API, and troubleshoot failures by balance, key, group, protocol and service status."
+seoTitle: "Usage & Troubleshooting: Logs, Balance and Errors | CDKAPI"
+summary: "Find the tokens and real cost of a request, query balance and key quota via the API, and troubleshoot failures by balance, key, group and protocol."
+keywords: "usage logs, api errors, 402 error, 401 error, token usage"
 icon: chart-no-axes-combined
 sort: 8
 ---

@@ -1,6 +1,8 @@
 ---
 title: "GLM · Claude Code Setup"
+seoTitle: "GLM with Claude Code: Setup and Model Mapping | CDKAPI"
 summary: "Use CDKAPI GLM models in Claude Code with CC Switch or settings.json, Messages protocol and model-role mappings."
+keywords: "glm claude code, glm api, claude code glm"
 icon: brands/glm-color.svg
 sort: 4
 ---

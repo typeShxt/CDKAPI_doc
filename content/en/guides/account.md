@@ -1,6 +1,8 @@
 ---
 title: "Sign Up & Sign In"
+seoTitle: "Sign Up & Sign In: Account Registration and Reset | CDKAPI"
 summary: "Register with email or sign in with a GitHub or Google account, clear email verification, reset a password and fix failed authorization."
+keywords: "cdkapi sign up, cdkapi login, claude code sign up, password reset"
 icon: shield-check
 sort: 1
 ---

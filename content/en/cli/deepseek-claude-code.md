@@ -2,6 +2,7 @@
 title: "DeepSeek · Claude Code Setup"
 seoTitle: "DeepSeek with Claude Code | CDKAPI"
 summary: "Use CDKAPI DeepSeek models in Claude Code with CC Switch or settings.json, Messages protocol and model-role mappings."
+keywords: "deepseek claude code, deepseek api, claude code deepseek, deepseek proxy"
 icon: brands/deepseek-color.svg
 sort: 3
 ---

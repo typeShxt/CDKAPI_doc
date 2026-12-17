@@ -2,6 +2,7 @@
 title: "Models"
 seoTitle: "List Available Models in Three API Formats | CDKAPI"
 summary: "Query which models your CDKAPI key can call, in OpenAI, Claude and Gemini formats, and learn where the model name goes in each request."
+keywords: "model list, list models api, cdkapi models"
 icon: list
 sort: 3
 ---

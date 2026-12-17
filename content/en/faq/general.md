@@ -1,6 +1,8 @@
 ---
 title: "General"
+seoTitle: "CDKAPI FAQ: API Keys, Billing, Errors and Client Setup | CDKAPI"
 summary: "Common CDKAPI questions by topic: API keys and groups, recharging and pay-as-you-go billing, request errors, client setup for Claude Code and Codex."
+keywords: "cdkapi faq, api key, claude code errors, api errors"
 icon: circle-help
 sort: 0
 ---

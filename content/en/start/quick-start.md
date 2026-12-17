@@ -1,6 +1,8 @@
 ---
 title: "Quick Start"
+seoTitle: "Quick Start: Register, Create an API Key, Add a Client | CDKAPI"
 summary: "For readers who already know APIs: register, check your credits, create a key bound to a group, then point Claude Code, Codex or Gemini CLI at CDKAPI."
+keywords: "cdkapi quick start, api key, claude code setup, codex setup"
 icon: rocket
 sort: 2
 ---

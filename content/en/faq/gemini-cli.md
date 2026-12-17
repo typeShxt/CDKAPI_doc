@@ -2,6 +2,7 @@
 title: "Gemini CLI"
 seoTitle: "Gemini CLI FAQ: Connection and Auth Issues"
 summary: "Diagnose Gemini CLI connection failures, authentication errors, model names that do not match and settings that never take effect, plus billing notes."
+keywords: "gemini cli errors, gemini cli faq"
 icon: brands/gemini-color.svg
 sort: 3
 ---

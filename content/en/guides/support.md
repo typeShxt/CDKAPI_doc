@@ -1,6 +1,8 @@
 ---
 title: "Support & Service Status"
+seoTitle: "Support & Service Status: Check Status First | CDKAPI"
 summary: "Check the CDKAPI service status page to rule out a platform incident, and what error details, times and screenshots to prepare before contacting support."
+keywords: "cdkapi support, service status, service monitoring, error report"
 icon: life-buoy
 sort: 9
 ---

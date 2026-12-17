@@ -1,6 +1,8 @@
 ---
 title: "Using Magpie"
+seoTitle: "Magpie Guide: Model Switching and Usage Tracking | CDKAPI"
 summary: "Connect CDKAPI to Claude Code and Codex, then explore cross-client models, fallback routing, usage tracking and local masking."
+keywords: "magpie, magpie api, model switching, usage tracking"
 icon: brands/magpie.png
 sort: 0
 ---

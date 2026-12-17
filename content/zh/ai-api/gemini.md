@@ -2,6 +2,7 @@
 title: "Gemini 接口"
 seoTitle: "Gemini API 中转接入教程 | CDKAPI"
 summary: "通过 CDKAPI 的 Gemini API 中转调用 Gemini 模型：generateContent 与流式接口的地址、认证方式、cURL 示例与常见报错排查。"
+keywords: "gemini api 中转，gemini api，gemini 接口，gemini api 教程"
 icon: braces
 sort: 2
 ---

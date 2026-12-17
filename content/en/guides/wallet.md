@@ -1,6 +1,8 @@
 ---
 title: "Wallet & Balance"
+seoTitle: "Wallet & Balance: Recharge and Transactions | CDKAPI"
 summary: "Check your CDKAPI account balance and transactions, tell account credit from a key quota, recharge or redeem a code, and resolve missing credit."
+keywords: "cdkapi recharge, balance, redeem code, missing credit"
 icon: wallet
 sort: 3
 ---

@@ -1,6 +1,8 @@
 ---
 title: "OpenClaw 配置"
+seoTitle: "OpenClaw 配置：接入 CDKAPI | CDKAPI"
 summary: "安装 OpenClaw 并接入 CDKAPI：创建 Telegram Bot、获取 CDKAPI API Key、写入模型与 Base URL 配置，完成 Bot 配对并跑通第一条消息。"
+keywords: "openclaw，openclaw 安装，openclaw 配置，openclaw gateway，openclaw ai"
 icon: brands/openclaw-color.svg
 sort: 4
 ---

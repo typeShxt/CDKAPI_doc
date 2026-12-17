@@ -138,5 +138,19 @@
   "name": "SDKs",
   "icon": "package",
   "sort": 5.5
+ },
+ {
+  "locale": "zh",
+  "slug": "data-api",
+  "name": "数据 API",
+  "icon": "database",
+  "sort": 5.7
+ },
+ {
+  "locale": "en",
+  "slug": "data-api",
+  "name": "Data API",
+  "icon": "database",
+  "sort": 5.7
  }
 ]

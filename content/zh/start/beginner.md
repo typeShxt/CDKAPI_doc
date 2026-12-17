@@ -1,6 +1,8 @@
 ---
 title: "零基础入门：第一次 AI 对话"
+seoTitle: "零基础入门：第一次 AI 对话全流程 | CDKAPI"
 summary: "不懂 API、不会命令行也能开始：认识密钥、模型、分组和额度这几个词，注册后用 Cherry Studio 完成第一次对话，并学会检查这次调用花了多少钱。"
+keywords: "claude code 注册，ai api 入门，国内使用 claude code，api 入门教程"
 icon: message-circle
 sort: 1
 ---

@@ -1,6 +1,8 @@
 ---
 title: "Jev 使用指南"
+seoTitle: "Jev 使用指南：结构化决策 API | CDKAPI"
 summary: "通过 System One API 调用 Jev 结构化决策，完成选择、判断与评分任务，并读取概率、用量与费用，把决策能力接入自己的应用。"
+keywords: "jev，typesafe jev，结构化决策，system one api"
 icon: brands/jev-typesafe.png
 sort: 5
 ---

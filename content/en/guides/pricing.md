@@ -1,6 +1,8 @@
 ---
 title: "Pricing"
-summary: "How CDKAPI pay-as-you-go billing works: per-model input and output rates, token tiers, image and cache charges, group multipliers, deduction order and a worked example request."
+seoTitle: "Pricing: Pay-as-You-Go Rates, Multipliers and Examples | CDKAPI"
+summary: "How CDKAPI pay-as-you-go billing works: per-model rates, token tiers, image and cache charges, group multipliers and a worked example request."
+keywords: "claude api pricing, claude code api pricing, api pricing, pay as you go"
 icon: receipt
 sort: 2
 ---

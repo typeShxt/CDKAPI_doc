@@ -2,6 +2,7 @@
 title: "Claude API"
 seoTitle: "Claude API via CDKAPI: Messages Endpoint Guide"
 summary: "Call Claude models through CDKAPI's Anthropic Messages endpoint: base URL, auth headers, cURL example, model list and error fixes."
+keywords: "claude api proxy, claude api, claude messages api, claude api tutorial"
 icon: braces
 sort: 1
 ---

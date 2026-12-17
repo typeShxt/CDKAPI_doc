@@ -1,6 +1,8 @@
 ---
 title: "退款咨询"
+seoTitle: "退款咨询：充值订单查询与退款申请 | CDKAPI"
 summary: "查询充值订单状态与未到账原因，按受理范围联系客服申请退款，并跟进审核与到账进度。"
+keywords: "cdkapi 退款，充值未到账，订单查询，退款申请"
 icon: file-text
 sort: 11
 ---

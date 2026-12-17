@@ -1,6 +1,8 @@
 ---
 title: "Invitations & Referrals"
-summary: "Share a referral link to earn rewards, read the reward records, settlement ratio and frozen state, convert earnings to balance or withdraw, and why rewards do not stack with promo codes."
+seoTitle: "Invitations & Referrals: Links, Rewards, Withdrawals | CDKAPI"
+summary: "Share a referral link to earn rewards, read reward records and frozen state, convert earnings to balance or withdraw; rewards do not stack with promo codes."
+keywords: "invitations, referrals, referral rewards, cdkapi invite"
 icon: gift
 sort: 10
 ---

@@ -1,6 +1,8 @@
 ---
 title: "Overview"
+seoTitle: "CDKAPI Console Guide: Features and Workflow | CDKAPI"
 summary: "A complete tour of the CDKAPI console: registration, wallet and credit, API keys and groups, model and endpoint choice, usage lookups, refunds and support."
+keywords: "cdkapi guide, cdkapi console, website guide"
 icon: book-open
 sort: 0
 ---

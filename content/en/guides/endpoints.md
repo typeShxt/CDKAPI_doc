@@ -1,7 +1,8 @@
 ---
 title: "Endpoints"
 seoTitle: "API Endpoints and Base URL Configuration | CDKAPI"
-summary: "CDKAPI API endpoint reference: which Base URL applies to each of the three protocols—Claude, OpenAI and Gemini—and how to troubleshoot when an old address stops working."
+summary: "CDKAPI API endpoint reference: the Base URL for each protocol—Claude, OpenAI and Gemini—and how to troubleshoot an outdated address."
+keywords: "api endpoint, base url, api proxy, api gateway url"
 icon: network
 sort: 6
 ---

@@ -1,6 +1,8 @@
 ---
 title: "Grok Build 安装配置"
+seoTitle: "Grok Build 安装配置：接入中转站 | CDKAPI"
 summary: "安装 Grok Build 并接入 CDKAPI：准备 API Key、填写 Base URL 与模型名、启动后验证首次调用，并按需调整推理强度、排查常见报错。"
+keywords: "grok build，grok build 安装，grok 中转站，grok api"
 icon: brands/grok.svg
 sort: 8
 ---

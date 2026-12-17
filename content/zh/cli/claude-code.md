@@ -1,7 +1,8 @@
 ---
 title: "Claude Code 安装配置"
-seoTitle: "Claude Code 安装配置：接入 Claude 中转站 | CDKAPI"
+seoTitle: "Claude Code 安装配置：接入中转站 | CDKAPI"
 summary: "在 Windows、macOS 与 Linux 上安装 Claude Code，并通过 CDKAPI 的 Claude 中转站接入，含 CC Switch 导入与手动配置。"
+keywords: "claude code 安装，claude code 配置，claude code 国内，claude code 教程，claude 中转站，claude code 中转站"
 icon: brands/claude-color.svg
 sort: 1
 ---

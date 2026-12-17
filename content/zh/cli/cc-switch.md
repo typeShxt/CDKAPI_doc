@@ -1,6 +1,8 @@
 ---
 title: "CC Switch 导入与切换"
+seoTitle: "CC Switch 导入与切换配置 | CDKAPI"
 summary: "用 CC Switch 从 CDKAPI 控制台一键导入 Claude Code、Codex 与 Gemini 配置：设置默认模型、确认协议、切换配置并验证首次调用。"
+keywords: "cc switch，cc switch 安装，cc switch 下载，cc switch 怎么用，codex cc switch，claude code switch"
 icon: brands/cc-switch.png
 sort: 0
 ---

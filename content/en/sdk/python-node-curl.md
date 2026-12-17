@@ -2,6 +2,7 @@
 title: "Python, Node.js and cURL"
 seoTitle: "Python and Node.js SDK Examples for CDKAPI"
 summary: "Connect to CDKAPI with the official OpenAI Python and Node.js SDKs: change only the base URL and key, with environment variables, streaming and error fixes."
+keywords: "openai sdk, python openai, nodejs openai, curl api"
 icon: package
 sort: 0
 ---

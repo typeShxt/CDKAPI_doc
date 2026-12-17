@@ -1,6 +1,8 @@
 ---
 title: "终端基础：第一次用命令行"
+seoTitle: "终端基础：第一次用命令行 | CDKAPI"
 summary: "第一次用命令行就看这页：在 macOS Terminal 或 Windows PowerShell 里打开正确的窗口、输入安全的练习命令、看懂路径与环境变量，再去配置 AI 工具。"
+keywords: "终端基础，命令行入门，terminal，powershell"
 icon: square-terminal
 sort: 3
 ---

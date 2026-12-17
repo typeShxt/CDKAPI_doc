@@ -1,6 +1,8 @@
 ---
 title: "用量查询与排错"
+seoTitle: "用量查询与排错：调用日志、余额查询与错误排查 | CDKAPI"
 summary: "在用量记录里定位某一次调用的 token 与实际费用，用接口查询余额与密钥额度，按余额、密钥、分组、协议与服务状态的顺序排查失败请求。"
+keywords: "用量查询，使用日志，api 报错，402 错误，401 错误"
 icon: chart-no-axes-combined
 sort: 8
 ---

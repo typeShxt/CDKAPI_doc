@@ -1,6 +1,8 @@
 ---
 title: "Antigravity CLI 安装配置"
+seoTitle: "Antigravity CLI 安装配置 | CDKAPI"
 summary: "安装 agy，在 config.json 配置 CDKAPI Gemini 原生网关与模型，检查模型列表并完成首次对话。"
+keywords: "antigravity cli，antigravity 安装，antigravity cli install，antigravity 配置"
 icon: brands/antigravity.png
 sort: 5
 ---

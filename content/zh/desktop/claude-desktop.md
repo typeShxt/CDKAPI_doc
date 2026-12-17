@@ -1,6 +1,8 @@
 ---
 title: "Claude Desktop 桌面配置"
+seoTitle: "Claude Desktop 接入配置教程 | CDKAPI"
 summary: "用 CC Switch 把 CDKAPI 添加到 Claude Desktop：准备 API Key、拉取可用的 Claude 模型、切换配置并重启客户端，开始对话后核对实际用量。"
+keywords: "claude desktop，claude desktop 配置，claude code 桌面版，claude 桌面版"
 icon: brands/claude-color.svg
 sort: 0
 ---

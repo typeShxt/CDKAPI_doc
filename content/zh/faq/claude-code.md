@@ -2,6 +2,7 @@
 title: "Claude Code"
 seoTitle: "Claude Code 常见问题：报错排查与使用技巧"
 summary: "排查 Claude Code 接入 CDKAPI 时的连接超时、401 鉴权失败、模型不可用与环境变量不生效等常见报错，附带使用技巧与计费问题。"
+keywords: "claude code 报错，claude code 401，claude code 常见问题"
 icon: brands/claude-color.svg
 sort: 1
 ---

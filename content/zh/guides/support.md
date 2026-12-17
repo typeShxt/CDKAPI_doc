@@ -1,6 +1,8 @@
 ---
 title: "联系客服与服务状态"
+seoTitle: "联系客服与服务状态：故障查询与反馈准备 | CDKAPI"
 summary: "查询 CDKAPI 服务状态页判断是否为平台故障，以及联系客服时需要准备的报错信息、请求时间与截图。"
+keywords: "cdkapi 客服，服务状态，服务监控，报错反馈"
 icon: life-buoy
 sort: 9
 ---

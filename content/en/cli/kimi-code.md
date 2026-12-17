@@ -1,6 +1,8 @@
 ---
 title: "Kimi · Kimi Code Setup"
+seoTitle: "Kimi Code Setup: Use Kimi Models in Kimi Code | CDKAPI"
 summary: "Connect CDKAPI Kimi models to Kimi Code using CC Switch or a TOML configuration file with the Messages protocol."
+keywords: "kimi code, kimi code setup, kimi code install, kimi api"
 icon: brands/kimi-color.svg
 sort: 6
 ---

@@ -2,6 +2,7 @@
 title: "模型列表"
 seoTitle: "查询可用模型：三种格式的模型列表接口 | CDKAPI"
 summary: "用 CDKAPI 的模型列表接口查询密钥当前可调用的模型：OpenAI、Claude、Gemini 三种格式的请求方式，以及模型名该填在哪里。"
+keywords: "模型列表，模型列表接口，cdkapi 模型"
 icon: list
 sort: 3
 ---

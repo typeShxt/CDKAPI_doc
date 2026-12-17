@@ -1,6 +1,8 @@
 ---
 title: "GLM · Claude Code 配置"
+seoTitle: "GLM 接入 Claude Code 配置 | CDKAPI"
 summary: "通过 CDKAPI 中转 GLM 等国产模型：用 CC Switch 或 settings.json 将 GLM 接入 Claude Code，配置协议与模型映射。"
+keywords: "glm claude code，glm 中转，国模中转站，claude code 中转"
 icon: brands/glm-color.svg
 sort: 4
 ---

@@ -1,7 +1,8 @@
 ---
 title: "Codex 安装配置"
-seoTitle: "Codex 中转站配置：安装并接入 GPT API | CDKAPI"
+seoTitle: "Codex 中转站配置：接入 GPT API | CDKAPI"
 summary: "安装 Codex 并接入 CDKAPI 的 Codex 中转站：CC Switch 一键导入或手动写配置，填好 Base URL 与 API Key 并验证调用。"
+keywords: "codex 中转站，codex 中转，codex 安装，codex 配置，codex cli"
 icon: brands/codex-color.svg
 sort: 2
 ---

@@ -1,6 +1,8 @@
 ---
 title: "Antigravity Desktop Setup"
+seoTitle: "Antigravity Desktop Setup: Connect the Gemini Gateway | CDKAPI"
 summary: "Install Antigravity Desktop, configure the CDKAPI Gemini gateway, select a model and send your first message with real screenshots."
+keywords: "antigravity desktop, antigravity desktop setup, antigravity config"
 icon: brands/antigravity.png
 sort: 1
 ---

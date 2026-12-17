@@ -1,6 +1,8 @@
 ---
 title: "通用问题"
+seoTitle: "CDKAPI 常见问题：密钥、充值与报错 | CDKAPI"
 summary: "按主题查阅 CDKAPI 常见问题：API Key 与分组、充值与按量计费、API 调用报错、Claude Code 与 Codex 等客户端配置，以及技术支持入口。"
+keywords: "cdkapi 常见问题，api key，中转站 常见问题，claude code 报错"
 icon: circle-help
 sort: 0
 ---

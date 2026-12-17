@@ -1,58 +1,110 @@
 ---
 title: "Models & Groups"
+seoTitle: "Models & Groups: Model Plaza, Multipliers, Pricing | CDKAPI"
 summary: "Pick a model and group in Model Plaza, and check the protocol, client restrictions, input and output pricing units, group multiplier and live status."
+keywords: "model plaza, model groups, group multiplier, claude gpt gemini models"
 icon: boxes
 sort: 5
 ---
 
 # Models and groups
 
-[Sign in](/en/guides/account) and open [Model Plaza](https://cdkapi.com/pricing). A model determines capabilities; a group determines accessible models, protocols and billing configuration. The same model can have different pricing or availability across groups.
+[Sign in](/en/guides/account) and open [Model Plaza](https://cdkapi.com/pricing). A model determines capabilities; a group determines which models you can call, which protocol it uses and its billing multiplier. The same model can differ in protocol, price and availability across groups.
 
-## Start with your use case
+## Choosing a group
 
-| Use case | What to check |
+| Client or use case | Recommended group |
 | --- | --- |
-| Web text chat | Choose an available text model and test it in a client such as Cherry Studio. |
-| Coding client | Follow its guide for the protocol and check group-specific client restrictions. |
-| Image generation | Check image capability, request format and billing units; see the [image guide](/en/image-models/gpt-image-2). |
+| Claude Code | CCMAX (recommended), CC-均衡, CC-特惠 |
+| Codex | GPT-优质, GPT-特惠 |
+| Gemini CLI, Antigravity | Gemini |
+| Grok Build | Grok |
+| DeepSeek inside Claude Code | DeepSeek |
 
-## Check Model Plaza
+A lower multiplier means a lower price; a higher one usually means a better channel. Card prices already include the group multiplier, so do not apply it again. See [Pricing](/en/guides/pricing).
 
-1. Search for a model or browse providers and groups, then open its information.
-2. Confirm the exact model identifier to use in client configuration.
-3. Read the group's protocol, client restrictions and availability. Do not select only by price.
-4. Review units, input/output and cache pricing, and any applicable group multipliers or time rules.
-5. Note the model and group, then [create or edit a key](/en/guides/api-keys) for that group.
+## Claude
 
-![Model search, provider and group filters, and model cards](/img/guides/models-search.png)
+The three CC groups cover the same set of Claude models and differ in multiplier and channel.
 
-*Figure 1: Search first, then filter by provider or group.*
+::: groups
 
-**Success check:** the model is available in the chosen group, the client protocol matches, and your key belongs to that group.
+::: group CCMAX
+High-quality Claude channel; recommended for Claude Code.
+:::
 
-## Match the protocol and address
+::: group CC-均衡
+A relatively stable channel for third-party clients.
+:::
 
-**Choose Responses for GPT models** and check the client’s protocol setting.
+::: group CC-特惠
+Discounted Claude group.
+:::
 
-Similar model names do not imply identical protocols. Groups may list formats such as Messages, Responses or Chat Completions; follow the current group information and client guide. “OpenAI support” alone does not establish compatibility with every client.
+:::
 
-Check the API address in [API Info on the dashboard overview](https://cdkapi.com/dashboard/overview) or the [endpoint guide](/en/guides/endpoints), then follow the client guide for the required path. Website URLs, model identifiers and API addresses are separate settings.
+## GPT / Codex
 
-## Read pricing units
+::: groups
 
-Text is commonly billed by tokens, with separate input, output and cache rates. Image models may charge by image count or dimensions. Do not compare every model as if it used one unit. See [Pricing](/en/guides/pricing) for calculations.
+::: group GPT-优质
+High-quality GPT channel; recommended for Codex.
+:::
 
-Use Model Plaza to choose, then verify actual consumption in [usage logs](/en/guides/usage). Models, multipliers and status shown in screenshots are historical examples, not permanent pricing or availability commitments.
+::: group GPT-特惠
+Discounted GPT group.
+:::
+
+:::
+
+## Gemini
+
+::: groups
+
+::: group Gemini
+Discounted Gemini channel; use it with Gemini CLI, Antigravity and similar clients.
+:::
+
+:::
+
+## DeepSeek
+
+::: groups
+
+::: group DeepSeek
+Discounted DeepSeek channel.
+:::
+
+:::
+
+## Grok
+
+::: groups
+
+::: group Grok
+Discounted Grok channel.
+:::
+
+:::
+
+## Protocols and addresses
+
+A similar model name does not mean the same protocol. The request format listed above is what a group supports; pick the matching protocol in your client's setup guide.
+
+Take the API address from [API Info on the dashboard overview](https://cdkapi.com/dashboard/overview) or the [endpoint guide](/en/guides/endpoints). Website URLs, model identifiers and API addresses go in separate fields.
+
+## How pricing works
+
+Text is billed by tokens, with separate input, output and cache rates; image models bill by image count or dimensions. Model Plaza shows **CNY prices that already include the group multiplier**. Verify actual charges in [usage logs](/en/guides/usage).
 
 ## Troubleshooting
 
 | Situation | What to do |
 | --- | --- |
-| Cannot find a model | Check search terms and provider/group filters, plus current account and group availability. |
+| Cannot find a model | Check the search terms, provider and group filters, and current account and group availability. |
 | Visible model fails in a client | Check the key's group, exact model identifier, protocol and client restrictions. |
-| Group is degraded or under maintenance | Read Service Status; wait or select another compatible group as appropriate. |
-| Cost changes after switching groups | New requests use the new group's pricing. Review its rates and your logs. |
+| Group degraded or under maintenance | Check Service Status; wait or select another available group. |
+| Cost changes after switching groups | New requests use the new group's pricing; review its rates and your logs. |
 
 ## Next step
 

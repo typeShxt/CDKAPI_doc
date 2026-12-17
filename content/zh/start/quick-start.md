@@ -1,6 +1,8 @@
 ---
 title: "快速开始"
+seoTitle: "快速开始：注册、建 Key、配客户端 | CDKAPI"
 summary: "适合有接入经验的用户：完成 CDKAPI 注册与额度确认，创建绑定分组的 API Key，再把 Claude Code、Codex、Gemini CLI 指向 CDKAPI 并验证首次调用。"
+keywords: "cdkapi 快速开始，api key，claude code 配置，codex 配置"
 icon: rocket
 sort: 2
 ---

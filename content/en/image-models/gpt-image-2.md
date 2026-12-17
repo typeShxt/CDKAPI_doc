@@ -1,6 +1,8 @@
 ---
 title: "gpt-image-2 (OpenAI)"
+seoTitle: "gpt-image-2 Guide: API Calls and Cherry Studio Setup | CDKAPI"
 summary: "Two ways to generate and edit images with gpt-image-2 — Cherry Studio or the Images API — with screenshots, parameters and billing."
+keywords: "gpt-image-2, gpt image 2 api, openai image generation, gpt-image-2 tutorial"
 icon: brands/openai.svg
 sort: 0
 ---

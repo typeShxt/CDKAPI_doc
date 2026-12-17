@@ -1,6 +1,8 @@
 ---
 title: "DeepSeek Harness · Codex 配置"
+seoTitle: "DeepSeek Harness 接入配置 | CDKAPI"
 summary: "通过自定义模型 API 或 CC Switch，在 DSH 中接入 CDKAPI 的 Codex 模型，使用 OpenAI Responses 协议并获取模型列表。"
+keywords: "deepseek harness，deepseek claude code，codex 配置"
 icon: brands/deepseek-color.svg
 sort: 2
 ---

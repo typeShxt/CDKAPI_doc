@@ -2,6 +2,7 @@
 title: "Gemini API"
 seoTitle: "Gemini API via CDKAPI: generateContent Setup Guide"
 summary: "Call Gemini models through CDKAPI's Gemini-compatible endpoint: base URL, authentication, cURL example and common error fixes."
+keywords: "gemini api proxy, gemini api, gemini generateContent, gemini api tutorial"
 icon: braces
 sort: 2
 ---

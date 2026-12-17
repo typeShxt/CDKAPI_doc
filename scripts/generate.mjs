@@ -5,6 +5,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { expandModelGroups, loadPricing } from './models-groups.mjs'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const docsiteRoot = path.resolve(here, '..')
@@ -87,7 +88,7 @@ function withHeading(d) {
 const BLOG_TEXT = {
   zh: {
     title: '文章',
-    seoTitle: 'CDKAPI 文章：AI 中转站、模型接入与选型指南 | CDKAPI',
+    seoTitle: 'CDKAPI 文章：AI 中转站与模型接入指南 | CDKAPI',
     summary: 'CDKAPI 文章：讲清 AI API 中转站是什么、怎么选，以及 Claude、GPT、Gemini 等模型的接入思路。',
     intro: '这里是 CDKAPI 的文章，讲背景、原理和选择方法。具体的安装与配置步骤请看[开发者文档](/zh/start/introduction)。',
     by: '作者：',
@@ -154,6 +155,7 @@ ${t.intro}
 }
 
 const categories = JSON.parse(fs.readFileSync(path.join(contentDir, 'categories.json'), 'utf8'))
+const pricing = await loadPricing(docsiteRoot)
 
 fs.rmSync(outDir, { recursive: true, force: true })
 fs.mkdirSync(path.join(outDir, '.generated'), { recursive: true })
@@ -175,7 +177,7 @@ for (const locale of LOCALES) {
     const docs = fs.readdirSync(dir)
       .filter((f) => f.endsWith('.md'))
       .map((f) => {
-        const text = fs.readFileSync(path.join(dir, f), 'utf8')
+        const text = expandModelGroups(fs.readFileSync(path.join(dir, f), 'utf8'), locale, pricing)
         const slug = f.replace(/\.md$/, '')
         if (!SLUG.test(slug)) throw new Error(`invalid document slug: ${locale}/${cat.slug}/${slug}`)
         const title = /^title: (.*)$/m.exec(text)?.[1]?.replace(/^"|"$/g, '') ?? slug

@@ -1,6 +1,8 @@
 ---
 title: "Kimi · Kimi Code 配置"
+seoTitle: "Kimi Code 配置：接入中转站 | CDKAPI"
 summary: "通过 CDKAPI 中转 Kimi 等国产模型：用 CC Switch 或配置文件把 Kimi 接入 Kimi Code，选择 Messages 协议并开始编程。"
+keywords: "kimi code，kimi code 配置，kimi code 安装，国模中转站"
 icon: brands/kimi-color.svg
 sort: 6
 ---

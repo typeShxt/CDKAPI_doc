@@ -1,6 +1,8 @@
 ---
 title: "环境准备与安装排错"
+seoTitle: "环境准备与安装排错：Node.js | CDKAPI"
 summary: "安装 Node.js 与 npm，检查版本与 PATH 是否指向正确的可执行文件，确认配置文件的位置与合并规则，并处理权限、镜像源与命令找不到等常见安装错误。"
+keywords: "node.js 安装，npm，安装报错，path"
 icon: wrench
 sort: 4
 ---

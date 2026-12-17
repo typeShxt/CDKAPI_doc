@@ -2,6 +2,7 @@
 title: "Platform Overview"
 seoTitle: "AI API Gateway: One Key for Claude, GPT and Gemini | CDKAPI"
 summary: "CDKAPI is an AI API gateway: call Claude, GPT, Gemini and more with one key, manage keys, quotas and billing in one place, and get started from beginner tutorials."
+keywords: "ai api gateway, api relay, one key claude gpt gemini, ai api proxy"
 icon: compass
 sort: 0
 ---

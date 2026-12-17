@@ -1,7 +1,8 @@
 ---
 title: "ChatGPT Desktop 桌面配置"
-seoTitle: "ChatGPT Desktop：接入 ChatGPT 中转站 | CDKAPI"
+seoTitle: "ChatGPT Desktop：接入中转站 | CDKAPI"
 summary: "ChatGPT Desktop 接入 CDKAPI 的 ChatGPT 中转站：沿用 Codex 配置体系，用 CC Switch 导入或编辑 config.toml。"
+keywords: "chatgpt 中转站，gpt 中转站，chatgpt desktop，chatgpt 桌面版"
 icon: brands/chatgpt-desktop.png
 sort: 2
 ---

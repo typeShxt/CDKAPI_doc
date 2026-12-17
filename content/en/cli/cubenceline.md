@@ -1,6 +1,8 @@
 ---
 title: "Cubenceline Setup"
+seoTitle: "Cubenceline Setup: Balance in the Claude Code Status Bar | CDKAPI"
 summary: "Install Cubenceline to show your CDKAPI balance and usage in the Claude Code status bar: add the config, restart, and fix a missing or stale readout."
+keywords: "cubenceline, claude code status bar, claude code usage"
 icon: square-terminal
 sort: 9
 ---

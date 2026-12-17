@@ -2,6 +2,7 @@
 title: "Gemini CLI Setup"
 seoTitle: "Gemini CLI Setup: Connect to the Gemini API Gateway | CDKAPI"
 summary: "Install Gemini CLI on Windows, macOS or Linux and point it at CDKAPI: import a profile with CC Switch or write the config by hand, then verify a request."
+keywords: "gemini cli setup, gemini cli install, gemini cli api, gemini cli config"
 icon: brands/gemini-color.svg
 sort: 7
 ---

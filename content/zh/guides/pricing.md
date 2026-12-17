@@ -1,6 +1,8 @@
 ---
 title: "定价说明"
+seoTitle: "定价说明：按量计费、分组倍率与示例 | CDKAPI"
 summary: "看懂 CDKAPI 的按量计费：各模型输入输出单价、token 阶梯、图片与缓存费用、分组倍率，以及账户余额的扣费顺序和一次请求的算账示例。"
+keywords: "claude api pricing，claude code api pricing，api 价格，cdkapi 定价，按量计费"
 icon: receipt
 sort: 2
 ---

@@ -1,6 +1,8 @@
 ---
 title: "Magpie 使用"
+seoTitle: "Magpie 使用指南：模型切换与用量 | CDKAPI"
 summary: "接入 CDKAPI，使用 Claude Code 与 Codex；图解跨客户端选模型、路由组备用、用量统计和本地脱敏。"
+keywords: "magpie，magpie api，模型切换，用量统计"
 icon: brands/magpie.png
 sort: 0
 ---
