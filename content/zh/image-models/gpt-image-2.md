@@ -33,10 +33,6 @@ sort: 0
 | API 地址 | `https://www.cdkapi.com/v1` |
 | API Key | 自己的图片分组 Key，例如 `sk-user-example` |
 
-![Cherry Studio New API 服务商的 API 地址、密钥和同步模型按钮](/img/gpt-image-2/cherry-provider.jpg)
-
-*此处使用 New API，地址带 /v1。*
-
 ### 2. 同步图片模型
 
 点击 **同步模型**，搜索 `gpt-image-2`，将需要的模型添加到列表。已经添加的模型会显示移除按钮，不需要重复添加。
@@ -56,10 +52,6 @@ sort: 0
 *确认是绘画工作区，并选中自己的服务商。*
 
 生成后在图片区域预览和缩放。当前版本此模型的附件入口显示“仅文档”，需要编辑参考图时，使用下面的 API 编辑接口。
-
-![Cherry Studio 使用 gpt-image-2 实际生成的水彩小猫](/img/gpt-image-2/cherry-result.jpg)
-
-*确认图片正常返回后，可到 CDKAPI 使用分析核对费用。*
 
 ## 方式二：自己调用 API
 

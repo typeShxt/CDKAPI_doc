@@ -6,6 +6,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { expandModelGroups, loadPricing } from './models-groups.mjs'
+import { generateDataApi } from './data-api/index.mjs'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const docsiteRoot = path.resolve(here, '..')
@@ -21,7 +22,7 @@ const SITE = {
 
 const SLUG = /^[a-z0-9][a-z0-9-]{0,63}$/
 
-// Sidebar icons come from lucide-static (the set docs.cubence.ai uses). Any
+// Sidebar icons come from lucide-static. Any
 // lucide icon name works in `icon:` frontmatter / categories.json.
 const ICON_DIR = path.join(docsiteRoot, 'node_modules', 'lucide-static', 'icons')
 const iconCache = new Map()
@@ -159,9 +160,16 @@ const pricing = await loadPricing(docsiteRoot)
 
 fs.rmSync(outDir, { recursive: true, force: true })
 fs.mkdirSync(path.join(outDir, '.generated'), { recursive: true })
+const dataApi = await generateDataApi({ rootDir: docsiteRoot, outDir, locales: LOCALES })
+console.log(`data-api: ${dataApi.platforms} platforms, ${dataApi.endpoints} endpoints, ${dataApi.pages} pages`)
 
 const sidebar = {}
-const cardIcons = {}
+const cardIcons = {
+  // Cards that link outside the docs get their icon by URL.
+  'https://cdkapi.com': iconSvg('globe'),
+  'https://qm.qq.com/q/3ObWBrDHWo': iconSvg('users'),
+  'https://t.me/cdkcom': iconSvg('send'),
+}
 const nav = {}
 const blog = {}
 const site = { locales: {} }
@@ -178,6 +186,7 @@ for (const locale of LOCALES) {
       .filter((f) => f.endsWith('.md'))
       .map((f) => {
         const text = expandModelGroups(fs.readFileSync(path.join(dir, f), 'utf8'), locale, pricing)
+          .replace('@@data-api-platforms@@', () => dataApi.tables[locale])
         const slug = f.replace(/\.md$/, '')
         if (!SLUG.test(slug)) throw new Error(`invalid document slug: ${locale}/${cat.slug}/${slug}`)
         const title = /^title: (.*)$/m.exec(text)?.[1]?.replace(/^"|"$/g, '') ?? slug
@@ -192,11 +201,15 @@ for (const locale of LOCALES) {
 
     sidebar[`/${locale}/`].push({
       text: sidebarText(cat.icon, cat.name),
-      collapsed: false,
-      items: docs.map((d) => ({
-        text: sidebarText(d.icon, d.title),
-        link: `/${locale}/${cat.slug}/${d.slug}`,
-      })),
+      // Only the first category (start here) is open by default; the group of the current page still opens itself.
+      collapsed: nav[locale].length > 0,
+      items: [
+        ...docs.map((d) => ({
+          text: sidebarText(d.icon, d.title),
+          link: `/${locale}/${cat.slug}/${d.slug}`,
+        })),
+        ...(cat.slug === 'data-api' ? dataApi.sidebar[locale] : []),
+      ],
     })
     nav[locale].push({ text: cat.name, link: `/${locale}/${cat.slug}/${docs[0].slug}` })
 

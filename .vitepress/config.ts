@@ -21,7 +21,6 @@ const outDir = process.env.DOCS_OUT ? resolve(process.env.DOCS_OUT) : resolve(ro
 const cacheDir = process.env.DOCS_CACHE ? resolve(process.env.DOCS_CACHE) : resolve(root, '.cache')
 
 type LocaleSettings = { title: string; description: string; footer: string }
-type NavItem = DefaultTheme.NavItem
 type SidebarItem = DefaultTheme.SidebarItem
 
 function readGenerated<T>(name: string, fallback: T): T {
@@ -46,21 +45,6 @@ const hasBlog = (locale: string) => (blogLocales[locale]?.length ?? 0) > 0
 const homeLinks = readGenerated<Record<string, { link: string }[]>>('nav.json', {})
 const home = (locale: string) => homeLinks[locale]?.[0]?.link ?? `/${locale}/`
 
-// Top header links. Categories live in the sidebar, not the navbar.
-const utilityNav: Record<string, NavItem[]> = {
-  zh: [
-    { text: '官网', link: 'https://cdkapi.com' },
-    { text: '服务监控', link: 'https://www.cdkapi.com/service-status' },
-    { text: '社群', link: '#' },
-  ],
-  en: [
-    { text: 'Website', link: 'https://cdkapi.com' },
-    { text: 'Service Status', link: 'https://www.cdkapi.com/service-status' },
-    { text: 'Community', link: '#' },
-  ],
-}
-
-const navFor = (locale: string): NavItem[] => [...utilityNav[locale]]
 // An empty sidebar for /<locale>/blog/ makes VitePress render the blog without the docs sidebar.
 const sidebarFor = (locale: string): DefaultTheme.Sidebar => ({
   ...(hasBlog(locale) ? { [`/${locale}/blog/`]: [] } : {}),
@@ -297,7 +281,6 @@ export default defineConfig({
       themeConfig: {
         logo: { light: '/cdkapi-logo-v6.png', dark: '/cdkapi-logo-v6-dark.png', alt: 'CDKAPI' },
         logoLink: home('zh'),
-        nav: navFor('zh'),
         sidebar: sidebarFor('zh'),
         footer: footerFor('zh'),
         outline: { level: [2, 3], label: '本页目录' },
@@ -322,7 +305,6 @@ export default defineConfig({
       themeConfig: {
         logo: { light: '/cdkapi-logo-v6.png', dark: '/cdkapi-logo-v6-dark.png', alt: 'CDKAPI' },
         logoLink: home('en'),
-        nav: navFor('en'),
         sidebar: sidebarFor('en'),
         footer: footerFor('en'),
         outline: { level: [2, 3], label: 'On this page' },

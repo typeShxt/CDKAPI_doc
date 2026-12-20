@@ -92,10 +92,6 @@ CDKAPI 稍后通过配置文件接入,这里跳过。
 
 完成后 BotFather 返回 HTTP API Token(`数字:字符串`),**保管好,泄露后任何人都能控制你的 Bot**。
 
-![复制 BotFather 生成的机器人 Token](/img/openclaw/07-bot-token.png)
-
-*Bot Token*
-
 把 Token 粘回 OpenClaw 向导。
 :::
 
@@ -264,9 +260,5 @@ openclaw pairing approve telegram SX...
 - `/models opus` —— 切到 Claude(等同 `/models cdkapi/claude-opus-5-5`)
 - `/models codex` —— 切到 Codex
 - 发任意消息测试
-
-![在 Telegram 中与机器人对话](/img/openclaw/10-telegram-chat.png)
-
-*Telegram 对话*
 :::
 ::::

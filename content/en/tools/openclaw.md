@@ -92,10 +92,6 @@ In Telegram, search for **@BotFather**, send `/newbot`, follow the prompts to se
 
 BotFather returns an HTTP API token (`digits:string`). **Keep it secret** — anyone with it can drive your bot.
 
-![Copying the bot token from BotFather](/img/openclaw/07-bot-token.png)
-
-*Bot token*
-
 Paste the token back into the OpenClaw wizard.
 :::
 
@@ -264,9 +260,5 @@ Back in Telegram:
 - `/models opus` — switch to Claude (same as `/models cdkapi/claude-opus-5-5`)
 - `/models codex` — switch to Codex
 - Send any message to test
-
-![Chatting with the bot in Telegram](/img/openclaw/10-telegram-chat.png)
-
-*Telegram chat*
 :::
 ::::

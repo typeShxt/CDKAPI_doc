@@ -67,10 +67,6 @@ Open **Code**, create a session, use the folder button below the prompt to selec
 
 Type `hi`, send it, and wait for a reply.
 
-![Claude Desktop responds to hi using Fable 5](/img/guides/desktop-success.jpg)
-
-*A completed reply verifies a real model conversation.*
-
 ## 6. Check usage
 
 Open CDKAPI [Usage analytics → Logs](https://cdkapi.com/usage-logs/common) and match the time, model and key. The client may make additional requests for connection checks or session naming. Even a short prompt can include substantial context and cache writes; use the logs to check actual charges.

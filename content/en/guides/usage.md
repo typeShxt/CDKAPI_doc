@@ -18,8 +18,6 @@ Have the approximate request time, model and key name ready. After a reply arriv
 3. Adjust the page size and browse pages to find the record for the target time and model.
 4. Check the model, time, status, token usage and cost; review the cost and usage details provided on the page.
 
-![Analytics date range, Logs tab, key filter and column headings](/img/guides/usage-filters.jpg)
-
 **Success check:** you locate the matching request and verify its model and cost. If it is missing, broaden the date range, clear the key filter and refresh.
 
 ### Set dates and read the table

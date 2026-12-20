@@ -67,10 +67,6 @@ CC Switch 中 **Claude Desktop** 与 **Claude Code** 是两个独立入口，需
 
 输入 `hi`，发送后等待回复。
 
-![Claude Desktop 使用 Fable 5 回复 hi](/img/guides/desktop-success.jpg)
-
-*收到完整回复，说明实际模型对话已打通。*
-
 ## 6. 核对用量
 
 打开 CDKAPI [使用分析 → 日志](https://cdkapi.com/usage-logs/common)，按请求时间、模型和密钥核对记录。客户端可能额外发起连接检查、会话命名等请求；短消息也可能携带较多上下文和缓存写入，费用以日志为准。

@@ -15,6 +15,12 @@ CDKAPI is an AI API gateway. Use one address and key to access Claude, GPT, Gemi
 
 *CDKAPI homepage: one key calls GPT, Claude, Gemini and other AI models.*
 
+::: links
+- [Website](https://cdkapi.com)
+- [QQ group](https://qm.qq.com/q/3ObWBrDHWo)
+- [Telegram group](https://t.me/cdkcom)
+:::
+
 ## What the platform offers
 
 ::: cards
@@ -58,10 +64,10 @@ The three common command-line tools:
 
 Other ways to connect:
 
-- **Command-line tools**: [CC Switch](/en/cli/cc-switch), [Antigravity CLI](/en/cli/antigravity), [Kimi Code](/en/cli/kimi-code), [Grok Build](/en/cli/grok-build), [Cubenceline](/en/cli/cubenceline)
+- **Command-line tools**: [CC Switch](/en/cli/cc-switch), [Antigravity CLI](/en/cli/antigravity), [Kimi Code](/en/cli/kimi-code), [Grok Build](/en/cli/grok-build)
 - **Other vendors' models inside Claude Code**: [DeepSeek](/en/cli/deepseek-claude-code), [GLM](/en/cli/glm-claude-code)
 - **Desktop clients**: [Claude Desktop](/en/desktop/claude-desktop), [ChatGPT Desktop](/en/desktop/chatgpt-desktop), [Antigravity Desktop](/en/desktop/antigravity-desktop)
-- **Third-party tools**: [Magpie](/en/tools/magpie), [OpenCode CLI](/en/tools/opencode), [DeepSeek Harness · Codex](/en/tools/deepseek-harness), [Cherry Studio](/en/tools/cherry-studio), [OpenClaw](/en/tools/openclaw)
+- **Third-party tools**: [Magpie](/en/tools/magpie), [OpenCode CLI](/en/tools/opencode), [DeepSeek Harness · Codex](/en/tools/deepseek-harness), [Cherry Studio](/en/tools/cherry-studio), [OpenClaw](/en/tools/openclaw), [WorkBuddy](/en/tools/workbuddy)
 - **Image models**: [gpt-image-2](/en/image-models/gpt-image-2)
 - **Structured decisions**: [Jev](/en/tools/jev)
 

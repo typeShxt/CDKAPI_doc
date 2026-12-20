@@ -121,7 +121,8 @@ export function cardsPlugin(md: MarkdownIt, icons: Record<string, string>) {
     (state, startLine, endLine, silent) => {
       if (state.sCount[startLine] - state.blkIndent >= 4) return false
       const lineAt = (n: number) => state.src.slice(state.bMarks[n] + state.tShift[n], state.eMarks[n]).trim()
-      if (!/^:::\s*cards\s*$/.test(lineAt(startLine))) return false
+      const kindMatch = /^:::\s*(cards|links)\s*$/.exec(lineAt(startLine))
+      if (!kindMatch) return false
       if (silent) return true
       let next = startLine + 1
       while (next < endLine && lineAt(next) !== ':::') next++
@@ -134,7 +135,8 @@ export function cardsPlugin(md: MarkdownIt, icons: Record<string, string>) {
       const open = state.push('cdk_cards_open', 'div', 1)
       open.block = true
       open.map = [startLine, next]
-      open.attrSet('class', 'cdk-cards')
+      open.attrSet('class', kindMatch[1] === 'links' ? 'cdk-links' : 'cdk-cards')
+      open.meta = { kind: kindMatch[1] }
       state.md.block.tokenize(state, startLine + 1, next)
       const close = state.push('cdk_cards_close', 'div', -1)
       close.block = true
@@ -149,14 +151,16 @@ export function cardsPlugin(md: MarkdownIt, icons: Record<string, string>) {
   md.core.ruler.push('cdk_cards', (state) => {
     const tokens = state.tokens
     let inside = 0
+    const kinds: string[] = []
     for (let i = 0; i < tokens.length; i++) {
       const t = tokens[i]
-      if (t.type === 'cdk_cards_open') inside++
-      else if (t.type === 'cdk_cards_close') inside--
+      if (t.type === 'cdk_cards_open') { inside++; kinds.push(t.meta?.kind ?? 'cards') }
+      else if (t.type === 'cdk_cards_close') { inside--; kinds.pop() }
       if (!inside) continue
+      const links = kinds[kinds.length - 1] === 'links'
       if (t.type === 'bullet_list_open' || t.type === 'bullet_list_close') {
         t.tag = 'div'
-        if (t.nesting === 1) t.attrSet('class', 'cdk-cards-list')
+        if (t.nesting === 1) t.attrSet('class', links ? 'cdk-links-list' : 'cdk-cards-list')
       }
       if (t.type !== 'list_item_open') continue
 
@@ -176,14 +180,19 @@ export function cardsPlugin(md: MarkdownIt, icons: Record<string, string>) {
       const icon = icons[href.split('#')[0]]
 
       t.tag = 'a'
-      t.attrSet('class', 'cdk-card')
+      t.attrSet('class', links ? 'cdk-link' : 'cdk-card')
+      if (links) {
+        t.attrSet('target', '_blank')
+        t.attrSet('rel', 'noopener noreferrer')
+      }
       t.attrSet('href', href)
       for (let j = i + 1; j < tokens.length; j++) {
         if (tokens[j].type === 'list_item_close') { tokens[j].tag = 'a'; break }
       }
       const html = new state.Token('html_inline', '', 0)
-      html.content =
-        (icon ? `<span class="cdk-card-ico">${icon}</span>` : '') +
+      html.content = links
+        ? (icon ? `<span class="cdk-link-ico">${icon}</span>` : '') + `<span class="cdk-link-title">${title}</span>`
+        : (icon ? `<span class="cdk-card-ico">${icon}</span>` : '') +
         `<span class="cdk-card-title">${title}</span>` +
         (desc ? `<span class="cdk-card-desc">${desc}</span>` : '')
       inline.children = [html]

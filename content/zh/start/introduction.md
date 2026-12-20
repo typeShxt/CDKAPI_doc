@@ -15,6 +15,12 @@ CDKAPI 是 AI API 中转站。用一套地址和密钥接入 Claude、GPT、Gemi
 
 *CDKAPI 官网首页：一个密钥调用 GPT、Claude、Gemini 等 AI 模型。*
 
+::: links
+- [官网](https://cdkapi.com)
+- [QQ 群](https://qm.qq.com/q/3ObWBrDHWo)
+- [TG 群](https://t.me/cdkcom)
+:::
+
 ## 平台能做什么
 
 ::: cards
@@ -58,10 +64,10 @@ Claude Code、Codex、Gemini CLI 等兼容客户端可以直接用，自己的�
 
 其他接入方式：
 
-- **命令行工具**：[CC Switch](/zh/cli/cc-switch)、[Antigravity CLI](/zh/cli/antigravity)、[Kimi Code](/zh/cli/kimi-code)、[Grok Build](/zh/cli/grok-build)、[Cubenceline](/zh/cli/cubenceline)
+- **命令行工具**：[CC Switch](/zh/cli/cc-switch)、[Antigravity CLI](/zh/cli/antigravity)、[Kimi Code](/zh/cli/kimi-code)、[Grok Build](/zh/cli/grok-build)
 - **在 Claude Code 里换别家模型**：[DeepSeek](/zh/cli/deepseek-claude-code)、[GLM](/zh/cli/glm-claude-code)
 - **桌面客户端**：[Claude Desktop](/zh/desktop/claude-desktop)、[ChatGPT Desktop](/zh/desktop/chatgpt-desktop)、[Antigravity Desktop](/zh/desktop/antigravity-desktop)
-- **第三方工具**：[Magpie](/zh/tools/magpie)、[OpenCode CLI](/zh/tools/opencode)、[DeepSeek Harness · Codex](/zh/tools/deepseek-harness)、[Cherry Studio](/zh/tools/cherry-studio)、[OpenClaw](/zh/tools/openclaw)
+- **第三方工具**：[Magpie](/zh/tools/magpie)、[OpenCode CLI](/zh/tools/opencode)、[DeepSeek Harness · Codex](/zh/tools/deepseek-harness)、[Cherry Studio](/zh/tools/cherry-studio)、[OpenClaw](/zh/tools/openclaw)、[WorkBuddy](/zh/tools/workbuddy)
 - **绘图模型**：[gpt-image-2](/zh/image-models/gpt-image-2)
 - **结构化决策**：[Jev](/zh/tools/jev)
 

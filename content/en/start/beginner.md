@@ -102,10 +102,6 @@ Wait for the reply to finish rather than sending repeatedly. If an error appears
 
 **You are ready when:** you see a normal text reply. Then open the [usage log page](https://cdkapi.com/usage-logs/common) and check the model, time, usage and cost of that request. If the record has not appeared yet, refresh a little later.
 
-![Filters on the usage statistics page](/img/guides/usage-filters.jpg)
-
-*After chatting, filter usage records by model and time.*
-
 ## If you get stuck
 
 | What you see | What to do next |

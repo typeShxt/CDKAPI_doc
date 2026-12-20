@@ -33,10 +33,6 @@ Open **Settings → Model services → New API**, configure the fields below and
 | API URL | `https://www.cdkapi.com/v1` |
 | API key | Your image-group key, such as `sk-user-example` |
 
-![New API provider URL, key and model sync control](/img/gpt-image-2/cherry-provider.jpg)
-
-*This New API configuration uses a URL ending in /v1.*
-
 ### 2. Sync image models
 
 Click **Sync models**, search for `gpt-image-2` and add the models you need. Already-added models show a remove control; do not add them again.
@@ -56,10 +52,6 @@ Return to the main window and open **Painting → New image**. Select **gpt-imag
 *Use the painting workspace and your configured provider.*
 
 Preview and zoom the result. This version shows a documents-only attachment control for this model. To edit a reference image, use the API edit endpoint below.
-
-![Watercolor kitten generated with gpt-image-2 in Cherry Studio](/img/gpt-image-2/cherry-result.jpg)
-
-*After receiving the image, check the actual charge in CDKAPI Usage analytics.*
 
 ## Option 2: call the API
 
