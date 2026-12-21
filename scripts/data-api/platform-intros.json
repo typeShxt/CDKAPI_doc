@@ -1,0 +1,42 @@
+{
+  "instagram": {
+    "zh": "Instagram 数据接口覆盖综合搜索、话题标签帖子搜索、Reels 搜索，以及帖子详情、评论和评论回复、用户资料和用户已发布内容。适合做创作者调研、品牌与话题监测和评论分析。",
+    "en": "The Instagram endpoints cover general search, hashtag post search and Reels search, plus post details, comments and replies, user profiles and a user's published posts. Use them for creator research, brand and hashtag monitoring, and comment analysis."
+  },
+  "tiktok": {
+    "zh": "TikTok 数据接口提供帖子搜索、帖子详情、评论和评论回复、用户资料和用户已发布视频。适合做内容趋势跟踪、创作者分析和评论采集。",
+    "en": "The TikTok endpoints provide post search, post details, comments and replies, user profiles and a user's published videos. Use them for content trend tracking, creator analysis and comment collection."
+  },
+  "tiktok-shop": {
+    "zh": "TikTok Shop 数据接口提供商品搜索和商品详情，适合做跨境电商选品和竞品价格调研。",
+    "en": "The TikTok Shop endpoints provide product search and product details, for cross-border product research and competitor price checks."
+  },
+  "amazon": {
+    "zh": "亚马逊数据接口提供商品搜索、商品详情、分类商品、畅销榜和热门评论，适合做选品、价格监测和评论分析。",
+    "en": "The Amazon endpoints provide product search, product details, products by category, best sellers and top reviews. Use them for product research, price monitoring and review analysis."
+  },
+  "twitter": {
+    "zh": "Twitter（X）数据接口提供搜索时间线、帖子详情、帖子评论、用户资料和用户已发布内容，适合做舆情监测和话题跟踪。",
+    "en": "The Twitter (X) endpoints provide search timeline, post details, post comments, user profiles and a user's published posts, for sentiment monitoring and topic tracking."
+  },
+  "youtube": {
+    "zh": "YouTube 数据接口提供综合搜索、视频详情、视频字幕、频道视频和 Shorts、视频评论和子评论，适合做内容研究和评论采集。",
+    "en": "The YouTube endpoints provide general search, video details, video captions, channel videos and Shorts, and video comments with replies. Use them for content research and comment collection."
+  },
+  "facebook": {
+    "zh": "Facebook 数据接口提供帖子搜索、主页帖子、主页 ID 查询、帖子评论和评论回复，适合做公开主页内容监测。",
+    "en": "The Facebook endpoints provide post search, profile posts, profile ID lookup, post comments and comment replies, for monitoring public page content."
+  },
+  "reddit": {
+    "zh": "Reddit 数据接口提供关键词搜索、帖子详情和帖子评论，适合做社区讨论和话题调研。",
+    "en": "The Reddit endpoints provide keyword search, post details and post comments, for community discussion and topic research."
+  },
+  "linkedin": {
+    "zh": "LinkedIn 数据接口提供用户资料、用户已发布内容和帖子评论。",
+    "en": "The LinkedIn endpoints provide user profiles, a user's published posts and post comments."
+  },
+  "imdb": {
+    "zh": "IMDb 数据接口围绕影视条目：基础信息、详情、奖项、票房、评分与影评摘要、榜单排名、流媒体推荐和新闻等。适合做影视数据库和推荐应用。",
+    "en": "The IMDb endpoints are built around titles: base info, details, awards, box office, ratings and critic summaries, chart rankings, streaming picks and news. Use them for film databases and recommendation apps."
+  }
+}

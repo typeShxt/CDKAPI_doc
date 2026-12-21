@@ -68,7 +68,7 @@ export function buildDataApi({ catalog, specs }) {
     for (const l of ['zh', 'en']) {
       const count = new Map()
       for (const e of p.endpoints) count.set(e[l].title, (count.get(e[l].title) ?? 0) + 1)
-      for (const e of p.endpoints) if (count.get(e[l].title) > 1) e[l].title += ` / ${e.slug.replace(/-v\d+$/, '')}`
+      for (const e of p.endpoints) if (count.get(e[l].title) > 1) e[l].title += ` / ${e.slug.replace(/-v\d+$/, '').replace(/^get-/, '')}`
     }
   }
   return list.sort((a, b) => a.slug.localeCompare(b.slug))

@@ -1,6 +1,19 @@
 // Markdown for platform pages and endpoint pages. Raw HTML is disabled in this site,
 // so everything here is markdown plus the site's own ::: tabs containers.
+import fs from 'node:fs'
+
 const BASE = 'https://www.cdkapi.com/data/v1/'
+const INTROS = JSON.parse(fs.readFileSync(new URL('./platform-intros.json', import.meta.url), 'utf8'))
+
+// Search keywords for a platform ("xxx api" style terms people actually type).
+function keywords(platform, locale, title) {
+  const n = platform.name[locale].replace(/\s*[（(].*?[）)]/g, '')
+  const list = locale === 'zh'
+    ? [`${n} api`, `${n} 数据接口`, `${n} 数据采集`, `${n} data api`]
+    : [`${n} api`, `${n} data api`, `${n} scraper api`, `${n} scraping api`]
+  if (title) list.unshift(`${n} ${title}`)
+  return list.join(locale === 'zh' ? '，' : ', ')
+}
 
 const T = {
   zh: {
@@ -36,7 +49,7 @@ const cell = (s) => brand(s).replace(/\r?\n+/g, ' ').replace(/\|/g, '\\|').repla
 const money = (n) => `$${n}`
 const sample = (p) => String(p.default ?? p.enum?.[0] ?? 'VALUE')
 
-const front = (title, summary, sort, seoTitle, extra = '') => `---\ntitle: ${q(title)}\nsummary: ${q(summary)}\n${seoTitle ? `seoTitle: ${q(seoTitle)}\n` : ''}${extra}sort: ${sort}\n---\n\n`
+const front = (title, summary, sort, seoTitle, extra = '', kw = '') => `---\ntitle: ${q(title)}\nsummary: ${q(summary)}\n${seoTitle ? `seoTitle: ${q(seoTitle)}\n` : ''}${kw ? `keywords: ${q(kw)}\n` : ''}${extra}sort: ${sort}\n---\n\n`
 
 function table(head, rows) {
   if (rows.length === 0) return ''
@@ -100,10 +113,10 @@ export function renderEndpoint(ep, platform, locale, sort) {
   const d = ep[locale]
   const pname = platform.name[locale]
   const title = d.title
-  const summary = brand(`${pname} ${title}${locale === 'zh' ? '：' : ': '}${d.summary || (locale === 'zh' ? '请求地址、方法与单次价格。' : 'request URL, method and price per call.')}`).replace(/\s+/g, ' ').slice(0, 118)
+  const summary = brand(`${pname} ${title}${locale === 'zh' ? '：' : ': '}${d.summary || (locale === 'zh' ? '请求地址、请求方法和单次价格，使用同一把 CDKAPI 密钥调用，参数与响应字段见控制台数据接口页面。' : 'request URL, method and price per call, called with the same CDKAPI key. See the console Data API page for parameters and response fields.')}`).replace(/\s+/g, ' ').slice(0, locale === 'zh' ? 105 : 160)
   const short = pname.replace(/\s*[（(].*?[）)]/g, '')
   const seo = `${short} ${title} | CDKAPI`
-  let out = front(title, summary, sort, seo.length > 60 ? `${platform.slug} ${title} | CDKAPI` : seo, debugFront(ep)) + `# ${title}\n\n${d.summary ? `${cell(d.summary)}\n\n` : ''}`
+  let out = front(title, summary, sort, seo.length > 60 ? `${platform.slug} ${title} | CDKAPI` : seo, debugFront(ep), keywords(platform, locale, title)) + `# ${title}\n\n${d.summary ? `${cell(d.summary)}\n\n` : ''}`
   if (ep.deprecated) out += `> ${t.deprecated}\n\n`
   out += `| | |\n| --- | --- |\n| ${t.method} | \`${ep.method}\` |\n| ${t.url} | \`${BASE}${ep.path}\` |\n| ${t.price} | ${money(ep.price)} ${t.perCall} |\n\n`
   if (!ep.matched) return out + `${t.unmatched}\n\n${t.back}\n`
@@ -126,6 +139,6 @@ export function renderPlatform(platform, locale) {
   const t = T[locale]
   const n = platform.name[locale]
   const rows = platform.endpoints.map((e) => [`[${cell(e.zh && e[locale].title)}](/${locale}/data-api/${platform.slug}/${e.slug})`, `\`${e.method}\``, money(e.price)])
-  return front(`${n} ${locale === 'zh' ? '数据 API' : 'Data API'}`, t.pSummary(n, platform.endpoints.length), 0, `${n} ${locale === 'zh' ? '数据 API' : 'Data API'} | CDKAPI`)
-    + `# ${n}\n\n${t.pIntro(n, platform.endpoints.length)}\n\n${table([t.endpoint, t.method, t.price], rows)}\n${t.back}\n`
+  return front(`${n} ${locale === 'zh' ? '数据 API' : 'Data API'}`, t.pSummary(n, platform.endpoints.length), 0, `${n} ${locale === 'zh' ? '数据 API' : 'Data API'} | CDKAPI`, '', keywords(platform, locale))
+    + `# ${n}\n\n${t.pIntro(n, platform.endpoints.length)}\n\n${INTROS[platform.slug]?.[locale] ? `${INTROS[platform.slug][locale]}\n\n` : ''}${table([t.endpoint, t.method, t.price], rows)}\n${t.back}\n`
 }

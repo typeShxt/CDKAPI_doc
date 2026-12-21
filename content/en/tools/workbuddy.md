@@ -1,8 +1,8 @@
 ---
 title: "WorkBuddy Setup"
-seoTitle: "WorkBuddy Setup: Connect to an API Gateway | CDKAPI"
-summary: "Add a CDKAPI custom model in the WorkBuddy desktop app: enter the base URL, key and model name, run a first chat and a file-tool check, and troubleshoot auth and model errors."
-keywords: "workbuddy, workbuddy setup, workbuddy custom model, workbuddy api, workbuddy tutorial"
+seoTitle: "WorkBuddy Custom Model Setup: Connect an API Gateway | CDKAPI"
+summary: "Add a CDKAPI custom model in the WorkBuddy desktop app: enter the base URL, key and model name, then run a first chat and a file-tool check."
+keywords: "workbuddy, workbuddy api, workbuddy custom model, workbuddy setup, workbuddy tencent, codebuddy"
 icon: brands/workbuddy.svg
 sort: 6
 ---

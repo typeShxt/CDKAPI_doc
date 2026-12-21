@@ -1,8 +1,8 @@
 ---
 title: "Data API"
-summary: "Call platform data endpoints under /data/v1/: GET and POST examples, key scope rules, billing and error codes."
-seoTitle: "Data API: Call Platform Data Endpoints under /data/v1/ | CDKAPI"
-keywords: "data api, cdkapi data, data endpoints"
+summary: "CDKAPI Data API: one key for data endpoints on Instagram, TikTok, Amazon, YouTube and 33 platforms in total, with examples, billing rules and business codes."
+seoTitle: "Social Media Data API for Instagram, TikTok and More | CDKAPI"
+keywords: "data api, social media data api, scraping api, data scraping api, instagram api, tiktok api, amazon scraping api"
 sort: 0
 ---
 

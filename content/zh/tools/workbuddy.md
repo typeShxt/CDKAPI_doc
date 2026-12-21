@@ -1,8 +1,8 @@
 ---
 title: "WorkBuddy 接入配置"
-seoTitle: "WorkBuddy 配置：接入中转站 | CDKAPI"
+seoTitle: "WorkBuddy 自定义模型配置 | CDKAPI"
 summary: "在 WorkBuddy 桌面端添加 CDKAPI 自定义模型：填写接口地址、密钥和模型名，完成首次对话与文件工具验证，并排查鉴权失败、模型不可用等问题。"
-keywords: "workbuddy，workbuddy 配置，workbuddy 自定义模型，workbuddy api，workbuddy 教程"
+keywords: "workbuddy，workbuddy 腾讯，workbuddy api，workbuddy 自定义模型，workbuddy 配置，codebuddy"
 icon: brands/workbuddy.svg
 sort: 6
 ---

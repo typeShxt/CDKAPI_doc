@@ -1,8 +1,8 @@
 ---
 title: "数据 API"
-summary: "通过 /data/v1/ 调用平台数据接口：GET 与 POST 示例、业务范围与权限规则、计费方式和常见错误码。"
-seoTitle: "数据 API：/data/v1/ 数据接口 | CDKAPI"
-keywords: "数据 api，data api，cdkapi 数据接口"
+summary: "CDKAPI 数据 API：用一个 Key 调用 Instagram、TikTok、亚马逊、YouTube 等 33 个平台的数据接口，含调用示例、计费规则和业务返回码。"
+seoTitle: "社交媒体数据 API：多平台接口 | CDKAPI"
+keywords: "数据 api，社交媒体数据 api，scraping api，数据抓取 api，instagram api，tiktok api，amazon scraping api"
 sort: 0
 ---
 
