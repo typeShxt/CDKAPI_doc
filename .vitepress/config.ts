@@ -50,6 +50,18 @@ const sidebarFor = (locale: string): DefaultTheme.Sidebar => ({
   ...(hasBlog(locale) ? { [`/${locale}/blog/`]: [] } : {}),
   [`/${locale}/`]: sidebar[`/${locale}/`] ?? [],
 })
+// Top bar links (centered): official site, QQ group, Telegram group. Nav text is rendered as HTML.
+const navIcon = (inner: string) => `<svg class="cdk-top-ico" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`
+const NAV_ICONS = {
+  site: navIcon('<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>'),
+  qq: navIcon('<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>'),
+  tg: navIcon('<path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/>'),
+}
+const topNav = (labels: [string, string, string]): DefaultTheme.NavItem[] => [
+  { text: `${NAV_ICONS.site}<span>${labels[0]}</span>`, link: 'https://cdkapi.com' },
+  { text: `${NAV_ICONS.qq}<span>${labels[1]}</span>`, link: 'https://qm.qq.com/q/3ObWBrDHWo' },
+  { text: `${NAV_ICONS.tg}<span>${labels[2]}</span>`, link: 'https://t.me/cdkcom' },
+]
 const isBlogPost = (rel: string) => /^(zh|en)\/blog\/(?!index\.md$)[^/]+\.md$/.test(rel)
 
 // Canonical path for a source file: "zh/start/introduction.md" -> "/zh/start/introduction".
@@ -281,6 +293,7 @@ export default defineConfig({
       themeConfig: {
         logo: { light: '/cdkapi-logo-v6.png', dark: '/cdkapi-logo-v6-dark.png', alt: 'CDKAPI' },
         logoLink: home('zh'),
+        nav: topNav(['官网', 'QQ 群', 'TG 群']),
         sidebar: sidebarFor('zh'),
         footer: footerFor('zh'),
         outline: { level: [2, 3], label: '本页目录' },
@@ -305,6 +318,7 @@ export default defineConfig({
       themeConfig: {
         logo: { light: '/cdkapi-logo-v6.png', dark: '/cdkapi-logo-v6-dark.png', alt: 'CDKAPI' },
         logoLink: home('en'),
+        nav: topNav(['Website', 'QQ group', 'Telegram']),
         sidebar: sidebarFor('en'),
         footer: footerFor('en'),
         outline: { level: [2, 3], label: 'On this page' },

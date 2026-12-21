@@ -149,6 +149,30 @@
   }
 }
 
+/* Top bar links carry an icon before the label; the console button sits at the far right. */
+.VPNavBarMenuLink :is(.text, span) { display: inline-flex; align-items: center; gap: 6px; }
+.cdk-top-ico { flex: none; }
+.cdk-console-btn {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 16px;
+  padding: 0 16px;
+  height: 34px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  background: var(--vp-c-brand-1);
+  border-radius: 999px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+.cdk-console-btn:hover { background: var(--vp-c-brand-3); }
+.dark .cdk-console-btn { color: #0b1220; }
+@media (max-width: 767px) {
+  .cdk-console-btn { margin-left: 8px; padding: 0 12px; }
+}
+
 /* Center the top nav links in the header bar. */
 @media (min-width: 768px) {
   .VPNavBar .content-body,

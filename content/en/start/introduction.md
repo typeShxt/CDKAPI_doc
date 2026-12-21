@@ -15,12 +15,6 @@ CDKAPI is an AI API gateway. Use one address and key to access Claude, GPT, Gemi
 
 *CDKAPI homepage: one key calls GPT, Claude, Gemini and other AI models.*
 
-::: links
-- [Website](https://cdkapi.com)
-- [QQ group](https://qm.qq.com/q/3ObWBrDHWo)
-- [Telegram group](https://t.me/cdkcom)
-:::
-
 ## What the platform offers
 
 ::: cards

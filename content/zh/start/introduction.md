@@ -15,12 +15,6 @@ CDKAPI 是 AI API 中转站。用一套地址和密钥接入 Claude、GPT、Gemi
 
 *CDKAPI 官网首页：一个密钥调用 GPT、Claude、Gemini 等 AI 模型。*
 
-::: links
-- [官网](https://cdkapi.com)
-- [QQ 群](https://qm.qq.com/q/3ObWBrDHWo)
-- [TG 群](https://t.me/cdkcom)
-:::
-
 ## 平台能做什么
 
 ::: cards
