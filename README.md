@@ -39,4 +39,4 @@ sort: 10
 
 ## 部署
 
-推送到 `main` 后，GitHub Actions（`.github/workflows/docs.yml`）自动构建并发布到 GitHub Pages。首次部署需在仓库 Settings → Pages 中将 Source 设为 GitHub Actions。
+推送到 `main` 后，约 1 分钟内自动构建并发布到 `doc.cdkapi.com`（静态资源目录为 `dist`，见 `wrangler.jsonc`）。
