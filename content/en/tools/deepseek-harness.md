@@ -67,7 +67,7 @@ Click **Fetch model list**, select `gpt-6.1-sol` or another available Codex mode
 
 ## 4. Choose a model and start chatting
 
-Create a session, open the model picker below the prompt, and select `gpt-6.1-sol` under **CDKAPI**. Send `hi` and wait for a reply. Check the matching request in [Usage analytics](https://cdkapi.com/usage-logs/common).
+Create a session, open the model picker below the prompt, and select `gpt-6.1-sol` under **CDKAPI**. Send `hi` and wait for a reply. Check the matching request in [Consumption details](https://cdkapi.com/usage-logs/common).
 
 ![DeepSeek Harness running CDKAPI gpt-6.1-sol with a successful reply to hi](/img/guides/harness-codex-chat.png)
 

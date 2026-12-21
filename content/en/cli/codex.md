@@ -202,7 +202,7 @@ Run `codex --version` after installation. Inside the CLI, use `/status` to inspe
 
 1. Start the client in an empty practice directory and check the model against the key group.
 2. Send `hi` and wait for the full reply.
-3. Inspect the matching time, model, key and status in [CDKAPI Usage](https://cdkapi.com/usage-logs/common). Tests may incur charges.
+3. Inspect the matching time, model, key and status in [Consumption details](https://cdkapi.com/usage-logs/common). Tests may incur charges.
 4. After basic connectivity works, test file or tool features in the practice directory.
 
 **Success check**: a reply arrives and CDKAPI records the matching request. A startup screen alone does not verify integration.

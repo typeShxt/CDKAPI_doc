@@ -48,7 +48,7 @@ CDKAPI 按量计费，不提供月度订阅。您可以按需充值余额，调�
 :::
 
 ::: details 如何查看消费记录？
-进入[用量页面](https://cdkapi.com/usage-logs/common)查看请求日志和扣费；充值交易记录在钱包内查看。详见[用量查询与排错](/zh/guides/usage)。
+进入[消费明细](https://cdkapi.com/usage-logs/common)查看请求日志和扣费；充值交易记录在钱包内查看。详见[用量查询与排错](/zh/guides/usage)。
 :::
 
 ::: details 邀请奖励如何使用？
@@ -92,7 +92,7 @@ CDKAPI 按量计费，不提供月度订阅。您可以按需充值余额，调�
 :::
 
 ::: details 如何查看 API 调用日志？
-进入[用量页面](https://cdkapi.com/usage-logs/common)的日志区域，按时间、密钥或模型筛选，可以核对：
+进入[消费明细](https://cdkapi.com/usage-logs/common)的日志区域，按时间、密钥或模型筛选，可以核对：
 
 - 请求时间
 - 使用的模型

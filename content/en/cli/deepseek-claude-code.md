@@ -74,7 +74,7 @@ Open a terminal in your project and run:
 claude
 ```
 
-Select the model with `/model deepseek-v4-flash`, then send `hi`. After receiving a reply, verify the actual model in [CDKAPI usage analytics](https://cdkapi.com/usage-logs/common).
+Select the model with `/model deepseek-v4-flash`, then send `hi`. After receiving a reply, verify the actual model in [Consumption details](https://cdkapi.com/usage-logs/common).
 
 ## Troubleshooting
 

@@ -74,7 +74,7 @@ sort: 3
 claude
 ```
 
-通过 `/model deepseek-v4-flash` 确认模型，发送 `hi`。收到回复后，在 [CDKAPI 使用分析](https://cdkapi.com/usage-logs/common)核对实际调用的模型。
+通过 `/model deepseek-v4-flash` 确认模型，发送 `hi`。收到回复后，在 [CDKAPI 消费明细](https://cdkapi.com/usage-logs/common)核对实际调用的模型。
 
 ## 遇到问题
 

@@ -67,7 +67,7 @@ sort: 2
 
 ## 4. 选择模型并开始对话
 
-新建会话，点击输入框下方的模型选择器，选择 **CDKAPI** 下的 `gpt-6.1-sol`。输入 `hi` 并发送，收到回复后到[使用分析](https://cdkapi.com/usage-logs/common)核对请求。
+新建会话，点击输入框下方的模型选择器，选择 **CDKAPI** 下的 `gpt-6.1-sol`。输入 `hi` 并发送，收到回复后到[消费明细](https://cdkapi.com/usage-logs/common)核对请求。
 
 ![DeepSeek Harness 使用 CDKAPI 的 gpt-6.1-sol，发送 hi 后收到正常回复](/img/guides/harness-codex-chat.png)
 

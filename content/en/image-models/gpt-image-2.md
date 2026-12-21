@@ -111,7 +111,7 @@ Let curl set the multipart `Content-Type` automatically. After success, run `sav
 
 ## Usage and troubleshooting
 
-Both methods consume account credit. Check the model, time and actual charge in [Usage analytics](https://cdkapi.com/usage-logs/common). See [pricing](/en/guides/pricing).
+Both methods consume account credit. Check the model, time and actual charge in [Consumption details](https://cdkapi.com/usage-logs/common). See [pricing](/en/guides/pricing).
 
 | Issue | Action |
 | --- | --- |

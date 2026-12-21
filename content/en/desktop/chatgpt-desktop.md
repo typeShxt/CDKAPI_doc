@@ -83,7 +83,7 @@ Replace the example key, save and fully restart the app. This example reads the 
 
 1. Start a new local conversation and check the selected model.
 2. Send `hi` and wait for a complete reply.
-3. Check the matching time, model and key in CDKAPI [Usage analytics](https://cdkapi.com/usage-logs/common). A matching record confirms CDKAPI handled the request.
+3. Check the matching time, model and key in CDKAPI [Consumption details](https://cdkapi.com/usage-logs/common). A matching record confirms CDKAPI handled the request.
 
 A working model connection does not guarantee access to every desktop plugin or cloud feature; availability also depends on the client, account and provider.
 

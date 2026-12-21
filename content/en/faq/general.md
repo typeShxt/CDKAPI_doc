@@ -48,7 +48,7 @@ CDKAPI uses pay-as-you-go billing and does not offer monthly subscriptions. Rech
 :::
 
 ::: details How to view consumption records?
-Open [Usage](https://cdkapi.com/usage-logs/common) for request logs and charges. Recharge transactions are in Wallet. See [Usage and troubleshooting](/en/guides/usage).
+Open [Consumption details](https://cdkapi.com/usage-logs/common) for request logs and charges. Recharge transactions are in Wallet. See [Usage and troubleshooting](/en/guides/usage).
 :::
 
 ::: details How do referral rewards work?
@@ -92,7 +92,7 @@ See the public [model catalog](https://cdkapi.com/models) for active model ident
 :::
 
 ::: details How to view API call logs?
-Open the logs section in [Usage](https://cdkapi.com/usage-logs/common), filter by time, key or model, and inspect:
+Open the logs section in [Consumption details](https://cdkapi.com/usage-logs/common), filter by time, key or model, and inspect:
 
 - Request time
 - Model used

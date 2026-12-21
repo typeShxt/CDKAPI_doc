@@ -65,7 +65,7 @@ If the connection is unstable, switch to a backup domain from [Endpoints](/en/gu
 
 *Pick the model you just saved under "Custom models". The screenshot is from an older version and only shows where to click.*
 
-Then check the actual model, request time and key in [Usage analytics](https://cdkapi.com/usage-logs/common).
+Then check the actual model, request time and key in [Consumption details](https://cdkapi.com/usage-logs/common).
 
 ## 4. Check the file tools
 

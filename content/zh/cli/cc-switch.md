@@ -98,7 +98,7 @@ Claude Code 和 Gemini 的导入地址为 `https://www.cdkapi.com`，不带 `/v1
 codex
 ```
 
-发送“请只回复连接成功”。收到回复后，到[使用分析](https://cdkapi.com/usage-logs/common)核对本次请求即可。
+发送“请只回复连接成功”。收到回复后，到[消费明细](https://cdkapi.com/usage-logs/common)核对本次请求即可。
 
 ## 常见问题
 

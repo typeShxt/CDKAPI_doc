@@ -85,7 +85,7 @@ experimental_bearer_token = "sk-user-example"
 
 1. 新建本地会话，确认当前使用配置中的模型。
 2. 发送 `hi`，等待完整回复。
-3. 到 CDKAPI [使用分析](https://cdkapi.com/usage-logs/common)核对时间、模型和所用 Key。看到对应请求记录后，才能确认走的是 CDKAPI。
+3. 到 CDKAPI [消费明细](https://cdkapi.com/usage-logs/common)核对时间、模型和所用 Key。看到对应请求记录后，才能确认走的是 CDKAPI。
 
 模型接入成功不代表所有桌面插件或云端功能都可用；这些能力仍受客户端、账户和服务商支持范围影响。
 

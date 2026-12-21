@@ -62,7 +62,7 @@ Check the endpoint and key first. Confirm the model is available to your group i
 
 ## 4. Start a conversation
 
-Create a new chat, select your model under **CDKAPI**, and send `hi`. Check the matching request in [Usage analytics](https://cdkapi.com/usage-logs/common) after receiving a reply.
+Create a new chat, select your model under **CDKAPI**, and send `hi`. Check the matching request in [Consumption details](https://cdkapi.com/usage-logs/common) after receiving a reply.
 
 ![Cherry Studio using CDKAPI GPT-6.1 Sol with a successful reply to hi](/img/guides/cherry-codex-chat.png)
 

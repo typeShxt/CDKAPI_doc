@@ -106,7 +106,7 @@ capabilities = ["tool_use"]
 kimi
 ```
 
-使用 `/model` 确认选中 CDKAPI 的 Kimi 模型，输入 `hi`。收到回复后，可在 [CDKAPI 使用分析](https://cdkapi.com/usage-logs/common)核对模型与请求记录。
+使用 `/model` 确认选中 CDKAPI 的 Kimi 模型，输入 `hi`。收到回复后，可在 [CDKAPI 消费明细](https://cdkapi.com/usage-logs/common)核对模型与请求记录。
 
 ![Kimi Code 终端显示 kimi-k3 模型，发送 hi 后收到正常回复](/img/guides/kimi-code-chat.png)
 

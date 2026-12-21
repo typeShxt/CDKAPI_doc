@@ -66,4 +66,4 @@ sort: 4
 
 ## 下一步
 
-到[零基础入门](/zh/start/beginner)完成网页对话，或配置客户端后用[用量查询与排错](/zh/guides/usage)验证请求。
+到[零基础入门](/zh/start/beginner)用 Cherry Studio 发出第一条消息，或配置客户端后用[用量查询与排错](/zh/guides/usage)验证请求。

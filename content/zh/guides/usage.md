@@ -9,83 +9,80 @@ sort: 8
 
 # 用量查询与排错
 
-准备好调用的大致时间、使用的模型和密钥名称。收到客户端回复后，或遇到错误时，都可以打开[使用分析的日志页](https://cdkapi.com/usage-logs/common)核对。
+准备好调用的大致时间、使用的模型和密钥名称。收到客户端回复后，或遇到错误时，都可以打开[消费明细](https://cdkapi.com/usage-logs/common)核对。
 
 ## 找到一次调用
 
-1. 在使用分析选择覆盖调用时间的日期范围。
-2. 在 API Key 筛选中选择对应密钥。
-3. 调整每页条数并翻页，查找目标时间与模型的记录。
-4. 核对模型、时间、状态、token 用量和费用，查看页面提供的费用与用量明细。
+1. 点日期按钮，设置「起始时间」和「结束时间」，也可以直接点「今天」「7 天」「本周」「30 天」「本月」，再点「确认」。
+2. 点「展开」，在「令牌名称」里输入对应密钥的名称，也可以按「模型名称」「分组」筛选，再点「搜索」。
+3. 查看表格，翻页找到目标时间与模型的记录。
+4. 点该行的「详情」，核对请求 ID、令牌、分组、响应时间、Token 明细和计费详情。
 
-**完成标志**：找到对应调用记录并核对模型和费用。查不到记录时先扩大日期范围、取消密钥筛选并刷新。
+**完成标志**：找到对应调用记录并核对模型和费用。查不到记录时先扩大日期范围、清空筛选条件并点「重置」。
 
-### 调整日期并看懂表格
+### 看懂表格
 
-点击右上角的日期按钮，分别选择「开始日期」和「结束日期」，让范围覆盖请求发生时间。查不到时先扩大范围，再确认密钥筛选。
+页面顶部的「全部消费」「模型」「数据接口」「其他日志」用来切换日志类型，调用模型时看「模型」或「全部消费」即可。
 
 | 列名 | 用来核对什么 |
 | --- | --- |
-| 时间、密钥 / 分组、模型 | 是否是目标请求，以及实际使用的密钥和分组。 |
-| 输入 / 输出、缓存 | 本次 token 用量；缓存写入与读取分开显示。 |
-| 耗时 / 速度 | 请求耗时、首 token 等待时间和输出速度（页面有数据时）。 |
-| 消耗 | 本次实际扣费；点击金额可展开消耗计算，核对单价、用量及倍率。 |
+| 时间、令牌 / 分组、模型 | 是否是目标请求，以及实际使用的密钥和分组。 |
+| 输入、输出、缓存 | 本次 token 用量；缓存读取与写入在缓存列分开显示。 |
+| 首字 / 耗时、吞吐量 | 首字等待时间、整个请求耗时和输出速度。 |
+| 费用 | 本次实际扣费；点该行的「详情」可查看计费模式、单价、分组倍率和总费用。 |
 
 非成功状态可能在模型信息旁显示状态码。状态码需结合客户端返回的错误文字判断。
 
 ## 通过接口查询余额与额度
 
-使用现有 API Key 发送 `GET` 请求，将示例 `sk-user-example` 替换为自己的完整密钥。`Authorization` 可以直接填写 Key，也支持 `Bearer sk-user-example`。
+使用现有 API Key 发送 `GET` 请求，将示例 `sk-user-example` 替换为自己的完整密钥。`Authorization` 需要带 `Bearer` 前缀。
 
 ```bash
-curl "https://www.cdkapi.com/api/v1/user/subscription-info" \
-  -H "Authorization: sk-user-example" \
+curl "https://www.cdkapi.com/api/usage/token/" \
+  -H "Authorization: Bearer sk-user-example" \
   -H "Accept: application/json"
 ```
 
 | 返回字段 | 含义 |
 | --- | --- |
-| `normal_balance.amount_dollar` | 账户普通余额，单位 USD |
-| `api_key_quota.quota_used_dollar` | 当前密钥已用额度，单位 USD |
-| `api_key_quota.remaining_dollar` | 当前密钥剩余额度，单位 USD；不限额密钥不能仅据此判断可用性 |
-| `subscription_window.five_hour` / `weekly` | 5 小时 / 周订阅窗口的 `used`、`limit`、`remaining`；除以 `1000000` 转为 USD |
-| `reset_at` | 对应窗口重置时间，Unix 秒级时间戳；可能为 `null` |
+| `data.user_quota.total_available` | 账户可用余额，单位是额度；除以 `500000` 转为 USD |
+| `data.user_quota.total_used` | 账户累计已用额度；除以 `500000` 转为 USD |
+| `data.total_used` | 当前密钥累计已用额度；除以 `500000` 转为 USD |
+| `data.total_granted` / `data.total_available` | 当前密钥的总额度与剩余额度；不限额密钥的剩余额度可能为负数，以 `unlimited_quota` 为准 |
+| `data.unlimited_quota` | 为 `true` 表示这把密钥不设额度上限，只受账户余额限制 |
+| `data.name` | 当前密钥名称 |
 
-接口返回的是余额和额度快照，逐条请求的模型、Token 和费用仍在上方的使用日志中查询。普通余额不等于密钥剩余额度；`quota_limit_units` 为 `-1` 表示密钥不限额。
+接口返回的是余额和额度快照，逐条请求的模型、Token 和费用仍在上方的消费明细中查询。账户余额不等于密钥剩余额度；不限额密钥的 `total_available` 没有参考意义，判断可用性看账户余额。
 
 ### 用于客户端的余额查询脚本
 
-支持 `request` / `extractor` 格式的客户端可使用下面的脚本。将示例 Key 替换为自己的 Key；`extra` 显示订阅窗口的“已用 / 上限”，没有订阅额度时显示提示。
+支持 `request` / `extractor` 格式的客户端可使用下面的脚本。将示例 Key 替换为自己的 Key；`remaining` 显示账户可用余额，不限额密钥的 `extra` 显示账户已用额度。
 
 ```
 ({
   request: {
-    url: "https://www.cdkapi.com/api/v1/user/subscription-info",
+    url: "https://www.cdkapi.com/api/usage/token/",
     method: "GET",
     headers: {
       Accept: "application/json",
-      Authorization: "sk-user-example",
+      Authorization: "Bearer sk-user-example",
       "Content-Type": "application/json",
     },
   },
   extractor: function (response) {
-    const windows = response.subscription_window;
-    const fiveHour = windows.five_hour;
-    const weekly = windows.weekly;
-    const usd = (units) => (units / 1000000).toFixed(2);
-
+    const usd = (q) => (q / 500000).toFixed(2);
     return {
-      remaining: response.normal_balance.amount_dollar,
+      remaining: usd(response.data.user_quota.total_available),
       unit: "USD",
-      extra: fiveHour.limit > 0 || weekly.limit > 0
-        ? `订阅[5h $${usd(fiveHour.used)}/$${usd(fiveHour.limit)} | week $${usd(weekly.used)}/$${usd(weekly.limit)}]`
-        : "无有效订阅额度",
+      extra: response.data.unlimited_quota
+        ? `账户已用 $${usd(response.data.user_quota.total_used)}`
+        : `密钥已用 $${usd(response.data.total_used)}`,
     };
   },
 });
 ```
 
-`remaining` 显示普通余额，不把订阅额度混加进去。返回 `401` 时检查密钥是否完整；返回 `403` 时检查密钥及账户状态。
+`remaining` 显示账户可用余额。返回 `401` 时检查密钥是否完整、`Bearer` 前缀是否遗漏。
 
 ## 费用为什么与预期不同
 

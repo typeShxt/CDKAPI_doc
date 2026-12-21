@@ -184,7 +184,7 @@ GEMINI_MODEL=gemini-4-argon
 
 1. 在空的练习目录启动客户端，确认所选模型与密钥分组匹配。
 2. 输入“请只回复连接成功，不调用工具、不修改文件”，等待完整回复。
-3. 打开 CDKAPI [用量页面](https://cdkapi.com/usage-logs/common)，核对请求时间、模型、Key 和状态；测试也可能计费。
+3. 打开 CDKAPI [消费明细](https://cdkapi.com/usage-logs/common)，核对请求时间、模型、Key 和状态；测试也可能计费。
 4. 确认基础连接后，再在练习目录使用文件或工具功能。
 
 **完成标志**：收到回复，并能在 CDKAPI 找到对应请求。只出现启动界面不代表接入成功。

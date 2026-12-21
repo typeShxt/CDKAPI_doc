@@ -96,7 +96,7 @@ Return to the list, click **Switch** on the CDKAPI card, and check that it shows
 codex
 ```
 
-Send “Reply only: connection successful.” After receiving a reply, check the matching request in [usage analytics](https://cdkapi.com/usage-logs/common).
+Send “Reply only: connection successful.” After receiving a reply, check the matching request in [Consumption details](https://cdkapi.com/usage-logs/common).
 
 ## Common questions
 

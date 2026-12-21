@@ -27,7 +27,7 @@ Dynamic image billing is capped at the requested area when an explicit size is s
 
 ## Balance and recharge
 
-Recharge is **1 CNY for 1 USD of credit**; the checkout page shows the amount paid. Account balance is measured in credit while model rates are in CNY, so the units differ; reconcile against the charge records in [Usage logs](https://cdkapi.com/usage-logs/common).
+Recharge is **1 CNY for 1 USD of credit**; the checkout page shows the amount paid. Account balance is measured in credit while model rates are in CNY, so the units differ; reconcile against the charge records in [Consumption details](https://cdkapi.com/usage-logs/common).
 
 You can review request usage and charges in the console. A positive balance does not guarantee uninterrupted service, nor access to every model.
 
@@ -66,7 +66,7 @@ With an explicit requested size, dynamic billing is capped at the requested area
 
 ## Reconcile a charge
 
-1. Go to the [Usage page](https://cdkapi.com/usage-logs/common), choose the request time range and locate the request by model and key.
+1. Go to the [Consumption details](https://cdkapi.com/usage-logs/common), choose the request time range and locate the request by model and key.
 2. Open cost details to check input, output, cache or image usage.
 3. Check the group the key was using at the time, plus the applicable tier and time rules.
 4. Separate recharge transactions from request charges: recharges are in [Wallet](/en/guides/wallet), request charges in [Usage logs](/en/guides/usage).

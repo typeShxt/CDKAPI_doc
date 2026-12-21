@@ -61,7 +61,7 @@ sort: 6
 
 *在“自定义模型”分组里选择刚保存的模型。截图是旧版界面，仅示意位置。*
 
-收到回复后，到[使用分析](https://cdkapi.com/usage-logs/common)核对实际模型、请求时间和密钥。
+收到回复后，到[消费明细](https://cdkapi.com/usage-logs/common)核对实际模型、请求时间和密钥。
 
 ## 4. 验证文件工具
 

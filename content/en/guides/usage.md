@@ -9,83 +9,80 @@ sort: 8
 
 # Usage and troubleshooting
 
-Have the approximate request time, model and key name ready. After a reply arrives or when an error occurs, open the [Analytics logs page](https://cdkapi.com/usage-logs/common) to check.
+Have the approximate request time, model and key name ready. After a reply arrives or when an error occurs, open [Consumption details](https://cdkapi.com/usage-logs/common) to check.
 
 ## Find a request
 
-1. In Analytics, choose a date range covering the request time.
-2. Select the relevant key in the API Key filter.
-3. Adjust the page size and browse pages to find the record for the target time and model.
-4. Check the model, time, status, token usage and cost; review the cost and usage details provided on the page.
+1. Click the date button and set the start and end time, or pick Today, 7 days, This week, 30 days or This month, then click Confirm.
+2. Click Expand, enter the key's name in Token Name (you can also filter by Model Name or Group), then click Search.
+3. Browse the table to find the record for the target time and model.
+4. Click Details on that row to check the request ID, token, group, response time, token breakdown and billing details.
 
-**Success check:** you locate the matching request and verify its model and cost. If it is missing, broaden the date range, clear the key filter and refresh.
+**Success check:** you locate the matching request and verify its model and cost. If it is missing, broaden the date range, clear the filters and click Reset.
 
-### Set dates and read the table
+### Read the table
 
-Click the date button at the top right and select Start date and End date separately so the range covers the request time. When a record is missing, broaden the range first, then check the key filter.
+The tabs at the top, All Consumption, Model, Data APIs and Other Logs, switch the log type. For model calls, use Model or All Consumption.
 
 | Column | What to verify |
 | --- | --- |
-| Time, key / group, model | Whether this is your request, and which key and group it actually used. |
-| Input / output, cache | Token usage; cache writes and reads are shown separately. |
-| Duration / speed | Request duration, time to first token and output speed (when the page has data). |
-| Cost | Actual charge for this request. Click the amount to expand the calculation and inspect rates, usage and multipliers. |
+| Time, Token / Group, Model | Whether this is your request, and which key and group it actually used. |
+| Input, Output, Cache | Token usage; cache reads and writes are shown separately in the Cache column. |
+| First token / Duration, Throughput | Time to first token, total request duration and output speed. |
+| Cost | Actual charge for this request. Click Details on the row to see the billing mode, rates, group multiplier and total. |
 
 Non-success status codes may appear beside model information. Interpret them together with the error text returned by the client.
 
 ## Query balance and quota through the API
 
-Send a `GET` request with an existing API key. Replace `sk-user-example` with your complete key. `Authorization` accepts the key directly or `Bearer sk-user-example`.
+Send a `GET` request with an existing API key. Replace `sk-user-example` with your complete key. `Authorization` must use the `Bearer` prefix.
 
 ```bash
-curl "https://www.cdkapi.com/api/v1/user/subscription-info" \
-  -H "Authorization: sk-user-example" \
+curl "https://www.cdkapi.com/api/usage/token/" \
+  -H "Authorization: Bearer sk-user-example" \
   -H "Accept: application/json"
 ```
 
 | Response field | Meaning |
 | --- | --- |
-| `normal_balance.amount_dollar` | Account normal balance in USD |
-| `api_key_quota.quota_used_dollar` | This key's used quota in USD |
-| `api_key_quota.remaining_dollar` | This key's remaining quota in USD; for an unlimited key, availability cannot be judged from this field alone |
-| `subscription_window.five_hour` / `weekly` | 5-hour / weekly subscription `used`, `limit` and `remaining`; divide by `1000000` for USD |
-| `reset_at` | Window reset time as a Unix timestamp in seconds; may be `null` |
+| `data.user_quota.total_available` | Account available balance in quota units; divide by `500000` for USD |
+| `data.user_quota.total_used` | Account total used quota; divide by `500000` for USD |
+| `data.total_used` | This key's total used quota; divide by `500000` for USD |
+| `data.total_granted` / `data.total_available` | This key's total and remaining quota; for an unlimited key the remaining value can be negative, so use `unlimited_quota` instead |
+| `data.unlimited_quota` | `true` means this key has no quota ceiling and is limited only by the account balance |
+| `data.name` | Name of the current key |
 
-The endpoint returns a balance and quota snapshot. Individual request models, tokens and charges are still found in the usage logs above. Account normal balance is not the key's remaining quota; `quota_limit_units: -1` means the key has no quota ceiling.
+The endpoint returns a balance and quota snapshot. Individual request models, tokens and charges are still found in the usage details above. Account balance is not the key's remaining quota; for an unlimited key `total_available` is not meaningful, so judge availability by the account balance.
 
 ### Client balance-query script
 
-Clients supporting the `request` / `extractor` format can use this script. Replace the sample key. `extra` shows subscription usage as “used / limit”, or a message when no subscription quota is active.
+Clients supporting the `request` / `extractor` format can use this script. Replace the sample key. `remaining` shows the account available balance; for an unlimited key, `extra` shows the account's used quota.
 
 ```
 ({
   request: {
-    url: "https://www.cdkapi.com/api/v1/user/subscription-info",
+    url: "https://www.cdkapi.com/api/usage/token/",
     method: "GET",
     headers: {
       Accept: "application/json",
-      Authorization: "sk-user-example",
+      Authorization: "Bearer sk-user-example",
       "Content-Type": "application/json",
     },
   },
   extractor: function (response) {
-    const windows = response.subscription_window;
-    const fiveHour = windows.five_hour;
-    const weekly = windows.weekly;
-    const usd = (units) => (units / 1000000).toFixed(2);
-
+    const usd = (q) => (q / 500000).toFixed(2);
     return {
-      remaining: response.normal_balance.amount_dollar,
+      remaining: usd(response.data.user_quota.total_available),
       unit: "USD",
-      extra: fiveHour.limit > 0 || weekly.limit > 0
-        ? `Subscription [5h $${usd(fiveHour.used)}/$${usd(fiveHour.limit)} | week $${usd(weekly.used)}/$${usd(weekly.limit)}]`
-        : "No active subscription quota",
+      extra: response.data.unlimited_quota
+        ? `Account used $${usd(response.data.user_quota.total_used)}`
+        : `Key used $${usd(response.data.total_used)}`,
     };
   },
 });
 ```
 
-`remaining` shows normal balance without adding subscription quota. For `401`, check the complete key; for `403`, check key and account status.
+`remaining` shows the account available balance. For `401`, check that the key is complete and that the `Bearer` prefix is present.
 
 ## Why the cost differs from expectations
 

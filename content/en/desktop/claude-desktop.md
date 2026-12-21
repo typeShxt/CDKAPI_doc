@@ -69,7 +69,7 @@ Type `hi`, send it, and wait for a reply.
 
 ## 6. Check usage
 
-Open CDKAPI [Usage analytics → Logs](https://cdkapi.com/usage-logs/common) and match the time, model and key. The client may make additional requests for connection checks or session naming. Even a short prompt can include substantial context and cache writes; use the logs to check actual charges.
+Open CDKAPI [Consumption details](https://cdkapi.com/usage-logs/common) and match the time, model and key. The client may make additional requests for connection checks or session naming. Even a short prompt can include substantial context and cache writes; use the logs to check actual charges.
 
 ![Example Fable 5 usage records from Claude Desktop](/img/guides/desktop-usage.jpg)
 

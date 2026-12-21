@@ -71,4 +71,4 @@ Never include full keys in screenshots, support chats, group chats or public cod
 
 ## Next step
 
-Use the [Beginner Guide](/en/start/beginner) for a web conversation, or configure your client and verify requests with [Usage and troubleshooting](/en/guides/usage).
+Follow the [Beginner Guide](/en/start/beginner) to send your first message from Cherry Studio, or configure your client and verify requests with [Usage and troubleshooting](/en/guides/usage).

@@ -44,7 +44,7 @@ Model requests sent from a client also consume account credits. Creating an acco
 2. Use email or one of the providers shown on the page. Follow the verification, invitation-code and policy prompts. The [quick start](/en/start/quick-start) explains the registration fields.
 3. After signing in, open the [dashboard](https://cdkapi.com/dashboard/overview).
 
-**You are ready when:** you can see the dashboard menu and open Wallet Management. If you still see a sign-in page, finish signing in before continuing.
+**You are ready when:** you can see the dashboard menu and open My Wallet. If you still see a sign-in page, finish signing in before continuing.
 
 ![Account registration page](/img/guides/account-register.png)
 
@@ -52,7 +52,7 @@ Model requests sent from a client also consume account credits. Creating an acco
 
 ## Step 2 check your credits
 
-Open [Wallet Management](https://cdkapi.com/wallet) and check your available account credits. If you need more, pick an amount preset under **Add funds**, check **Amount due** and the payment method, then click **Recharge now**.
+Open [My Wallet](https://cdkapi.com/wallet) and check your current balance. If you need more, pick an amount preset under **Add Funds**, check **Amount to pay** and the payment method, then click **Recharge now**.
 
 **You are ready when:** the wallet shows available credits. If a payment has not appeared yet, check the order status or contact support before making another payment.
 
@@ -100,7 +100,7 @@ hi
 
 Wait for the reply to finish rather than sending repeatedly. If an error appears, note it and use the table below.
 
-**You are ready when:** you see a normal text reply. Then open the [usage log page](https://cdkapi.com/usage-logs/common) and check the model, time, usage and cost of that request. If the record has not appeared yet, refresh a little later.
+**You are ready when:** you see a normal text reply. Then open the [Consumption details](https://cdkapi.com/usage-logs/common) and check the model, time, usage and cost of that request. If the record has not appeared yet, refresh a little later.
 
 ## If you get stuck
 

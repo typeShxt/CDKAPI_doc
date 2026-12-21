@@ -23,17 +23,17 @@ New to AI tools? Start with the [beginner guide](/en/start/beginner) — no soft
 ::: step Register an Account
 Open [registration](https://cdkapi.com/sign-up), choose email or an available provider, and complete verification, invitation and agreement requirements. Existing users can [sign in](https://cdkapi.com/sign-in).
 
-**Success check:** you reach the dashboard and can open Wallet. For detailed steps and password recovery, see [Account registration and login](/en/guides/account).
+**Success check:** you reach the dashboard and can open My Wallet. For detailed steps and password recovery, see [Account registration and login](/en/guides/account).
 :::
 
 ::: step Check account credits
-Open [Wallet Management](https://cdkapi.com/wallet) to check available credits. If you need more, select **Recharge** on the wallet page and review the checkout details before paying.
+Open [My Wallet](https://cdkapi.com/wallet) to check your current balance. If you need more, choose an amount under **Add Funds**, click **Recharge now** and review **Amount to pay** and the payment method before paying.
 
 Requests consume account credits; a key quota is only a usage cap for that one key, and raising it does not add balance. For payment methods, crediting and redemption codes, see [Wallet and balance](/en/guides/wallet).
 :::
 
 ::: step Create an API Key
-Open [API Keys](https://cdkapi.com/keys), click Create Key, enter a name, set a quota and choose a group supporting your model and client protocol. The form defaults to Unlimited; uncheck it and enter a limit to cap this key.
+Open [API Keys](https://cdkapi.com/keys), click **Create API Key**, enter a name and choose a group supporting your model and client protocol. **Unlimited Quota** is on by default; turn it off and enter a limit to cap this key.
 
 Each key binds to one group, and the group determines the available models and the billing multiplier. If you are not sure which group carries your model, check [Models and groups](/en/guides/models) or [Model Plaza](https://cdkapi.com/pricing).
 
@@ -57,7 +57,7 @@ For other clients and image models, see Official Clients and Client Integrations
 
 ## Verify your first request
 
-Send a short question once the client is configured. After receiving a normal reply, open [Usage Analytics logs](https://cdkapi.com/usage-logs/common) and check the request time, model, usage and cost.
+Send a short question once the client is configured. After receiving a normal reply, open [Consumption details](https://cdkapi.com/usage-logs/common) and check the request time, model, usage and cost.
 
 If no reply arrives, follow [Usage and troubleshooting](/en/guides/usage) to check your balance, key and group, then read the FAQ for your client.
 

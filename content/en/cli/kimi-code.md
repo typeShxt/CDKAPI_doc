@@ -106,7 +106,7 @@ Open a terminal in your project and run:
 kimi
 ```
 
-Use `/model` to select the CDKAPI Kimi model, then send `hi`. After receiving a reply, check the model and request in [CDKAPI usage analytics](https://cdkapi.com/usage-logs/common).
+Use `/model` to select the CDKAPI Kimi model, then send `hi`. After receiving a reply, check the model and request in [Consumption details](https://cdkapi.com/usage-logs/common).
 
 ![Kimi Code terminal using kimi-k3 with a successful reply to hi](/img/guides/kimi-code-chat.png)
 

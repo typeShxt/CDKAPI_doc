@@ -128,7 +128,7 @@ Check that the bottom bar shows **GPT-6.1 Sol (CDKAPI)**, then send `hi`. To swi
 
 *The OpenCode CLI interface: enter your task at the bottom and select a model.*
 
-Open CDKAPI [usage analytics](https://cdkapi.com/usage-logs/common) to check the model and tokens for your request. The image below shows a separate connection test; CDKAPI logs determine actual charges.
+Open CDKAPI [Consumption details](https://cdkapi.com/usage-logs/common) to check the model and tokens for your request. The image below shows a separate connection test; CDKAPI logs determine actual charges.
 
 ![CDKAPI usage log showing a gpt-6.1-sol request and token counts](/img/guides/opencode-cdkapi-usage.jpg)
 

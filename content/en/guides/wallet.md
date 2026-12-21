@@ -9,7 +9,7 @@ sort: 3
 
 # Wallet and balance
 
-First [sign in](/en/guides/account), then open [Wallet](https://cdkapi.com/wallet). Model requests consume account credit.
+First [sign in](/en/guides/account), then open [My Wallet](https://cdkapi.com/wallet). Model requests consume account credit.
 
 ## Two kinds of limit
 
@@ -18,7 +18,7 @@ First [sign in](/en/guides/account), then open [Wallet](https://cdkapi.com/walle
 | Account balance | Available credit that pays for requests. Check it in Wallet after a recharge is credited. |
 | Key quota limit | The cumulative spending ceiling for one key. Raising it does not add account credit. |
 
-An “unlimited” key only means no quota ceiling is set on that key; it does not mean free requests or unlimited account balance. See [Pricing](/en/guides/pricing) for billing rules.
+A key with **Unlimited Quota** turned on only means no quota ceiling is set on that key; it does not mean free requests or unlimited account balance. See [Pricing](/en/guides/pricing) for billing rules.
 
 ## Recharge steps
 

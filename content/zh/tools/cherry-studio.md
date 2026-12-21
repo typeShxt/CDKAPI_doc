@@ -62,7 +62,7 @@ GPT 模型选择 **Responses**。本例只填写 **OpenAI Responses**，上方�
 
 ## 4. 开始对话
 
-回到对话页，新建对话并选择 **CDKAPI** 下的模型，发送 `hi`。收到回复后，到[使用分析](https://cdkapi.com/usage-logs/common)核对本次请求。
+回到对话页，新建对话并选择 **CDKAPI** 下的模型，发送 `hi`。收到回复后，到[消费明细](https://cdkapi.com/usage-logs/common)核对本次请求。
 
 ![Cherry Studio 使用 CDKAPI 的 GPT-6.1 Sol，发送 hi 后收到正常回复](/img/guides/cherry-codex-chat.png)
 
