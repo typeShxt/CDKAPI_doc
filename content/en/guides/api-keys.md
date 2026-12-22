@@ -23,7 +23,7 @@ Prepare your [account credit](/en/guides/wallet) and choose a [model and group](
 
 **Success check:** the key appears in the list with the right scope, group and status. The name is the only required field.
 
-The list shows name, key, status, quota (USD), group, IP restrictions, created time and expiry. The quota is a separate USD ceiling from your account balance. Empty IP restrictions or expiry means no limit.
+The list shows name, key, status, quota (￥), group, IP restrictions, created time and expiry. The quota is shown in CNY and is a ceiling separate from your account balance. Empty IP restrictions or expiry means no limit.
 
 ![CDKAPI key creation dialog with scope, name, group, expiry and quota](/img/guides/create-api-key.png)
 

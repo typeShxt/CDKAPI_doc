@@ -95,7 +95,7 @@ Take the API address from [API Info on the dashboard overview](https://cdkapi.co
 
 ## How pricing works
 
-Text is billed by tokens, with separate input, output and cache rates; image models bill by image count or dimensions. Model Plaza shows **CNY prices that already include the group multiplier**. Verify actual charges in [usage logs](/en/guides/usage).
+Text is billed by tokens, with separate input, output and cache rates; `gpt-image` models cost ￥0.1 per image. Model Plaza shows **CNY prices that already include the group multiplier**. Verify actual charges in [usage logs](/en/guides/usage).
 
 ## Troubleshooting
 

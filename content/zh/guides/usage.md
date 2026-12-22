@@ -45,9 +45,9 @@ curl "https://www.cdkapi.com/api/usage/token/" \
 
 | 返回字段 | 含义 |
 | --- | --- |
-| `data.user_quota.total_available` | 账户可用余额，单位是额度；除以 `500000` 转为 USD |
-| `data.user_quota.total_used` | 账户累计已用额度；除以 `500000` 转为 USD |
-| `data.total_used` | 当前密钥累计已用额度；除以 `500000` 转为 USD |
+| `data.user_quota.total_available` | 账户可用余额，单位是额度；除以 `500000` 转为人民币（￥） |
+| `data.user_quota.total_used` | 账户累计已用额度；除以 `500000` 转为人民币（￥） |
+| `data.total_used` | 当前密钥累计已用额度；除以 `500000` 转为人民币（￥） |
 | `data.total_granted` / `data.total_available` | 当前密钥的总额度与剩余额度；不限额密钥的剩余额度可能为负数，以 `unlimited_quota` 为准 |
 | `data.unlimited_quota` | 为 `true` 表示这把密钥不设额度上限，只受账户余额限制 |
 | `data.name` | 当前密钥名称 |
@@ -70,13 +70,13 @@ curl "https://www.cdkapi.com/api/usage/token/" \
     },
   },
   extractor: function (response) {
-    const usd = (q) => (q / 500000).toFixed(2);
+    const yuan = (q) => (q / 500000).toFixed(2);
     return {
-      remaining: usd(response.data.user_quota.total_available),
-      unit: "USD",
+      remaining: yuan(response.data.user_quota.total_available),
+      unit: "CNY",
       extra: response.data.unlimited_quota
-        ? `账户已用 $${usd(response.data.user_quota.total_used)}`
-        : `密钥已用 $${usd(response.data.total_used)}`,
+        ? `账户已用 ￥${yuan(response.data.user_quota.total_used)}`
+        : `密钥已用 ￥${yuan(response.data.total_used)}`,
     };
   },
 });

@@ -18,12 +18,9 @@ The public [pricing page](https://cdkapi.com/pricing) lists CNY rates and token 
 | Billing item | Unit |
 | --- | --- |
 | Input, output, cache read and cache write | CNY per 1 million tokens |
-| Fixed image billing | CNY per returned image |
-| Dynamic image billing | CNY per 1,048,576 pixels of returned image area |
+| GPT image generation (`gpt-image` models) | ￥0.1 per returned image |
 
 Rates on Model Plaza cards are **CNY prices that already include the group multiplier**; do not apply the multiplier a second time. The discount has two parts: the exchange-rate discount (1 ÷ exchange rate for USD-priced models, 1 for CNY-priced models) multiplied by the group multiplier. Check your selected model and group on [Model Plaza](https://cdkapi.com/pricing) before calling.
-
-Dynamic image billing is capped at the requested area when an explicit size is supplied; if returned dimensions cannot be read, requested-size billing applies.
 
 ## Balance and recharge
 
@@ -59,10 +56,7 @@ Prices and tiers change; do not use prices on today's page to reconstruct an ear
 
 ## Image cost examples
 
-- **Per image**: at a hypothetical ￥0.04 per image, two returned images have a base cost of ￥0.08 before applicable rules. Use the actual returned count.
-- **Per area**: at a hypothetical ￥0.03 per 1,048,576 pixels, one returned 1536 × 1024 image with requested area not smaller than returned area has a base cost of `1536 × 1024 ÷ 1,048,576 × ￥0.03 = ￥0.045`.
-
-With an explicit requested size, dynamic billing is capped at the requested area; if returned size cannot be read, it falls back to the requested size. Images may carry other restrictions; confirm the model's billing mode and do not mix per-image and per-area rates.
+`gpt-image` models are billed per returned image at ￥0.1 each, regardless of image size. A request that returns 2 images costs ￥0.2. These models use the GPT image group (「GPT 生图」).
 
 ## Reconcile a charge
 

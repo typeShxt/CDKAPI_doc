@@ -111,7 +111,7 @@ curl --fail-with-body https://www.cdkapi.com/v1/images/edits -H "Authorization: 
 
 ## 用量与常见问题
 
-两种方式都会消耗账户额度。生成或编辑完成后，在[消费明细](https://cdkapi.com/usage-logs/common)核对模型、时间和实际费用，价格说明见[定价说明](/zh/guides/pricing)。
+两种方式都按返回张数计费，每张 ￥0.1，与尺寸无关。生成或编辑完成后，在[消费明细](https://cdkapi.com/usage-logs/common)核对模型、时间和实际费用，价格说明见[定价说明](/zh/guides/pricing)。
 
 | 问题 | 处理 |
 | --- | --- |

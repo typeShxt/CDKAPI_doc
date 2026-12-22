@@ -45,9 +45,9 @@ curl "https://www.cdkapi.com/api/usage/token/" \
 
 | Response field | Meaning |
 | --- | --- |
-| `data.user_quota.total_available` | Account available balance in quota units; divide by `500000` for USD |
-| `data.user_quota.total_used` | Account total used quota; divide by `500000` for USD |
-| `data.total_used` | This key's total used quota; divide by `500000` for USD |
+| `data.user_quota.total_available` | Account available balance in quota units; divide by `500000` for CNY (￥) |
+| `data.user_quota.total_used` | Account total used quota; divide by `500000` for CNY (￥) |
+| `data.total_used` | This key's total used quota; divide by `500000` for CNY (￥) |
 | `data.total_granted` / `data.total_available` | This key's total and remaining quota; for an unlimited key the remaining value can be negative, so use `unlimited_quota` instead |
 | `data.unlimited_quota` | `true` means this key has no quota ceiling and is limited only by the account balance |
 | `data.name` | Name of the current key |
@@ -70,13 +70,13 @@ Clients supporting the `request` / `extractor` format can use this script. Repla
     },
   },
   extractor: function (response) {
-    const usd = (q) => (q / 500000).toFixed(2);
+    const yuan = (q) => (q / 500000).toFixed(2);
     return {
-      remaining: usd(response.data.user_quota.total_available),
-      unit: "USD",
+      remaining: yuan(response.data.user_quota.total_available),
+      unit: "CNY",
       extra: response.data.unlimited_quota
-        ? `Account used $${usd(response.data.user_quota.total_used)}`
-        : `Key used $${usd(response.data.total_used)}`,
+        ? `Account used ￥${yuan(response.data.user_quota.total_used)}`
+        : `Key used ￥${yuan(response.data.total_used)}`,
     };
   },
 });
